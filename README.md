@@ -35,6 +35,10 @@
 
 Setiap perubahan desain sebaiknya memperbarui ID wilayah/NPC/quest terkait dan status scope. Tidak perlu membangun semua konten sebelum menguji apakah loop inti menyenangkan.
 
-## Narrative expansion draft v0.2
+## Draft terbaru: v0.3 — Combat & Exploration
+
+[Baca desain terbaru Arcane Vale v0.3](docs/v0.3/README.md), dengan fokus eksplorasi/combat, 56 encounter design profiles, dan Avarn sebagai legendary final boss. Versi v0.2 tetap sebagai histori; jangan gunakan versi sebelumnya jika berbeda dengan v0.3.
+
+## Narrative expansion draft v0.2 (arsip)
 
 [Baca draft perluasan dunia, 8 wilayah, alur lengkap, ending dan dialog NPC](docs/v0.2/README.md). Versi v0.2 adalah proposal review di branch tersendiri; dokumen v0.1 di atas tetap sebagai baseline dan belum diganti.
