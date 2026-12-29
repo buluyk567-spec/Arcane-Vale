@@ -34,3 +34,7 @@
 **Yang dibangun terlebih dahulu:** prototipe combat kecil, kemudian satu kota (Luminara Harbor), satu zona luar, Sunken Archive, satu arc selesai, 2 senjata baseline, fishing dasar, inventory/gear, forge sederhana. Detail versi penuh adalah backlog, bukan syarat MVP.
 
 Setiap perubahan desain sebaiknya memperbarui ID wilayah/NPC/quest terkait dan status scope. Tidak perlu membangun semua konten sebelum menguji apakah loop inti menyenangkan.
+
+## Narrative expansion draft v0.2
+
+[Baca draft perluasan dunia, 8 wilayah, alur lengkap, ending dan dialog NPC](docs/v0.2/README.md). Versi v0.2 adalah proposal review di branch tersendiri; dokumen v0.1 di atas tetap sebagai baseline dan belum diganti.
