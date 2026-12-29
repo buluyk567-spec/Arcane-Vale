@@ -1,1 +1,36 @@
-# Arcane-Vale
+# Arcane Vale
+
+**Story-driven fantasy action RPG di Roblox** — jelajahi dunia yang mulai kehilangan jalur perjalanan kunonya, pulihkan Starway bersama Adventurer's Guild, dan jalani kehidupan seorang petualang sesuai pilihanmu.
+
+> Status: konsep / pre-production v0.1 · 29 Desember 2026. Belum ada implementasi gameplay di repo ini.
+> Fondasi: dokumen konsep Aetheria dari pemilik proyek, dikembangkan menjadi Arcane Vale. Seluruh nama, detail cerita, angka, dan scope adalah usulan yang dapat diubah.
+
+## Dokumen desain
+
+| Dokumen | Isi |
+|---|---|
+| [Game Design Document](docs/GDD.md) | Fondasi genre, combat, progression, life skills, kota, dungeon, multiplayer, dan ekonomi |
+| [World Atlas](docs/WORLD_ATLAS.md) | Lima wilayah, peta konektivitas, visual, landmark, budaya, resource, musuh, dungeon dan misteri |
+| [NPC Directory](docs/NPC_DIRECTORY.md) | Tokoh, pekerjaan, desain visual, hubungan, rutinitas, fasilitas, tugas |
+| [Quest Catalog](docs/QUEST_CATALOG.md) | Rangkaian main quest, side quest, job board, objective, reward, dependency dan hasil |
+| [Production Scope](docs/PRODUCTION_SCOPE.md) | Vertical slice, batas scope, prioritas, penerimaan dan ekspansi |
+
+## Identitas
+
+- Adventure fantasy yang hangat dan misterius, bukan dunia dark fantasy sepanjang waktu.
+- Kota aman, wilderness berbahaya, dungeon terstruktur; dunia terbuka per wilayah.
+- Combat responsif, weapon-based dan classless; solo-friendly, kooperatif jika siap.
+- Ekonomi dan life skill opsional: fishing, mining, gathering, crafting, cooking, alchemy.
+- Cerita: *The Vanishing Routes*. Petualang memperbaiki jalur Starway sembari mengungkap siapa yang memutusnya dan mengapa.
+
+## Urutan wilayah (baseline draft)
+
+1. **Luminara Coast** — pelabuhan, mercusuar dan arsip terendam.
+2. **Eldermarch** — lembah perdagangan, ladang, dan jalan raya yang hilang.
+3. **Sylvanreach** — hutan ajaib, kampung di akar pohon dan sumber kehidupan.
+4. **Ironpeak** — pegunungan pengrajin, rel angkut dan tambang berapi.
+5. **Skyglass Vale** — lembah di atas awan, observatorium dan klimaks Starway.
+
+**Yang dibangun terlebih dahulu:** prototipe combat kecil, kemudian satu kota (Luminara Harbor), satu zona luar, Sunken Archive, satu arc selesai, 2 senjata baseline, fishing dasar, inventory/gear, forge sederhana. Detail versi penuh adalah backlog, bukan syarat MVP.
+
+Setiap perubahan desain sebaiknya memperbarui ID wilayah/NPC/quest terkait dan status scope. Tidak perlu membangun semua konten sebelum menguji apakah loop inti menyenangkan.
