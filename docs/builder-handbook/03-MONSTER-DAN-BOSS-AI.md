@@ -63,7 +63,7 @@ Death/default cleanup juga dapat mengakhiri state apa pun. Diagram ini penyederh
 | Feint / delayed attack | Pura-pura menyerang atau menunda hit; tetap memiliki petunjuk animasi yang bisa dipelajari. |
 | Limited tracking | Boss boleh menyesuaikan arah selama persiapan terbatas, berhenti mengikuti setelah titik komitmen. |
 | Telegraph / attack tell | Petunjuk pose, efek, audio atau arena sebelum serangan; beda jenis hit sebaiknya terbaca jelas. |
-| Punish window | Celah yang cukup untuk pemain menyerang boss setelah dodge/parry atau boss meleset. |
+| Punish window | Celah yang cukup untuk pemain menyerang boss setelah dash keluar hitbox/parry atau boss meleset. |
 | Attack commitment | Boss tidak boleh langsung membatalkan active/recovery demi parry, kecuali aturan khusus yang jelas. |
 | Stagger resistance / super armor | Beberapa aksi tahan interupsi; tetap bisa terkena damage, kecuali aturan lain. |
 | Posture break | Saat ambang tekanan pertahanan tercapai, boss terbuka. Atur cara posture naik, pulih, dan hasil break. |
@@ -81,7 +81,7 @@ Bayangkan boss membawa pedang panjang. Phase 1 menguji timing; phase 2 menambah 
 1. **Idle/position:** boss memilih jurus ketika berada dalam jangkauan; tidak memukul dari jauh.
 2. **Wind-up:** bahu dan pedang ditarik 0,50 s. Boss boleh menghadap target saat persiapan, lalu berhenti tracking sebelum hit.
 3. **Hit:** tebasan 0,18 s. Jika terkena perfect parry yang sah, sisa combo batal, boss stagger contoh 1,20 s.
-4. **Branch:** jika serangan meleset akibat dodge mundur, dan dash follow-up legal serta belum terulang, AI dapat memakai gap-closing slash. Jika block, serangan berat lanjutan mungkin dipilih. Setelah combo maksimal 3, boss recovery contoh 1,00 s.
+4. **Branch:** jika serangan meleset akibat dash mundur, dan dash follow-up legal serta belum terulang, AI dapat memakai gap-closing slash. Jika block, serangan berat lanjutan mungkin dipilih. Setelah combo maksimal 3, boss recovery contoh 1,00 s.
 5. **Defensive decision:** boss dapat memilih block/parry saat posisi netral. Contoh reaction delay 0,35 s, parry window 0,18 s, cooldown 5 s, skor aksi tergantung jarak dan cooldown. Jangan menjamin selalu sukses; serangan pemain bisa kena saat boss lambat, off-angle atau sedang recovery. Tidak parry di active/recovery biasa. Jangan memperpanjang window diam-diam.
 6. **Phase:** saat HP di bawah 50%, catat permintaan fase baru, masuk pada titik aman, jalankan transisi sekali, tambah jurus. Bersihkan hitbox lama, jangan membunuh pemain tanpa kesempatan membaca transisi.
 
@@ -107,7 +107,7 @@ Saring semua aksi ilegal **sebelum** memberi skor. Pilih kandidat secara determi
 - Reset jika tidak ada pemain valid; cleanup summon, projectile, telegraph dan koneksi.
 
 ## Contoh prompt khusus boss
-> Buat satu boss duelist untuk arena test, bukan boss final Avarn dulu. Gunakan FSM untuk validasi state dan utility scoring untuk memilih aksi legal. Sediakan moveset original melee + gap closer + heavy + parry/counter dan combo bercabang maksimum 3. Boss memiliki reaction delay terhadap aksi pemain yang sudah teramati, parry window, cooldown, limited tracking, attack commitment dan punish window setelah combo. Perfect parry pemain membatalkan combo yang dapat diparry dan masuk stagger. Boss tidak parry saat active atau recovery normal. Buat fase kedua setelah ambang HP, transisi sekali, telegraph jelas, reset saat party mati. Pisahkan config dari AI. Debug panel harus memperlihatkan state, target, move ID, alasan keputusan, cooldown, hitbox, posture dan fase. Uji kasus spam attack/dodge/parry, target hilang, phase trigger, mati/respawn dan latensi. Pakai angka placeholder yang mudah dituning dan laporkan batasnya.
+> Buat satu boss duelist untuk arena test, bukan boss final Avarn dulu. Gunakan FSM untuk validasi state dan utility scoring untuk memilih aksi legal. Sediakan moveset original melee + gap closer + heavy + parry/counter dan combo bercabang maksimum 3. Boss memiliki reaction delay terhadap aksi pemain yang sudah teramati, parry window, cooldown, limited tracking, attack commitment dan punish window setelah combo. Perfect parry pemain membatalkan combo yang dapat diparry dan masuk stagger. Boss tidak parry saat active atau recovery normal. Buat fase kedua setelah ambang HP, transisi sekali, telegraph jelas, reset saat party mati. Pisahkan config dari AI. Debug panel harus memperlihatkan state, target, move ID, alasan keputusan, cooldown, hitbox, posture dan fase. Uji kasus spam attack/dash/parry, target hilang, phase trigger, mati/respawn dan latensi. Pakai angka placeholder yang mudah dituning dan laporkan batasnya.
 
 ## Kalau hanya mau memperbaiki satu perilaku
 | Gejala | Instruksi yang lebih tepat |

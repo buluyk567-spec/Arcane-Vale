@@ -21,7 +21,7 @@ Read applicable official API references during implementation. This is an **arch
 
 ### Build order (P0)
 1. One simple dummy, one original weapon and one strike; show hitbox overlay and logs. Verify 1 hit, miss, and wall cases.
-2. Add light combo, input buffering and cancel rules, then guard/parry and movement dash/dodge. Dodge i-frames explicit; dash not necessarily invulnerable.
+2. Add light combo, input buffering and cancel rules, then guard/parry and movement dash. Dash is positional mobility without automatic invulnerability; no standalone dodge mechanic.
 3. Add stagger/poise or posture only as agreed. Specify legal states, timed effect and reset behavior. Prevent stun-lock/unbounded follow-up.
 4. Polish individually: animation contact, hit reaction, layered original SFX, trail/burst, optional slight local hitstop, optional camera impulse. Compare with effects turned off. Make cues and target readable at low frame rates. Do not slow the entire server for one player's perfect parry.
 5. Second weapon only after these fundamentals work. Skill/ultimate use the same action definitions, with camera restore and cast cancellation. Add mobile/gamepad binding if intended.
@@ -30,7 +30,7 @@ Read applicable official API references during implementation. This is an **arch
 - Active duration matches visual contact at multiple framerates; repeated overlap does not double damage.
 - Attack misses correctly; illegal client requests fail; interruption, block and parry outcomes consistent.
 - Combo input during valid buffer continues, outside it doesn't; strongest moves have commitment and recovery.
-- Dash/dodge through obstacles rejected; i-frame/parry window only intended time; support network simulation and clear server outcome.
+- Dash through obstacles rejected; no automatic dash invulnerability; validate parry window; support network simulation and clear server outcome.
 - Effect cleanup on death/respawn/reset; camera and movement restore; compare device frame time with FX off/on.
 - Owner playtest question: can the player recognize both hit and miss, control the character, read incoming danger and feel impact? Report subjective feedback separately from functional tests.
 
@@ -51,9 +51,9 @@ Phase thresholds: record pending transition on server, wait for a safe transitio
 
 ### Tests
 - Close, far, LOS blocked, target dead/removed, outside leash; reset to stable idle.
-- Spam dodge/attack/heal/parry, look for false perfect reactions. Log observed action and elapsed reaction delay.
+- Spam dash/attack/heal/parry, look for false perfect reactions. Log observed action and elapsed reaction delay.
 - Boss uses no blocked moves or infinite chain; attack commitment and recovery enforce a real punish window.
-- Player dodge and parry behave differently for specified moves; phase triggers once when multiple hits cross threshold.
+- Player dash/spacing and parry behave differently for specified moves; phase triggers once when multiple hits cross threshold.
 - Add/zone cleanup, arena exit, two clients if co-op requested. Replay after boss defeat/reset without duplicate rewards.
 - At scale, measure NPC decision/path/animation costs, not just average FPS. Compare suspended far AI vs active.
 

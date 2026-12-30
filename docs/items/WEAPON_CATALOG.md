@@ -1,7 +1,7 @@
 # Weapon Catalog — 13 identitas, tanpa rarity
 [Kembali](README.md) | [Rune](RUNE_SYSTEM.md) | [Grimoire](GRIMOIRE.md)
 
-Semua weapon set sama-sama P=100; tidak ada Common Sword, Mythic Sword, weapon tier, levelling upgrade, atau model elemen. Pemain bisa memilih tipe berdasar cara bermain. Setiap weapon tetap satu model neutral + attachment, satu rig gerak (idle/walk/sprint/jump/dodge/parry bila cocok, wield/stow, chain, heavy, skill, finisher), satu konfigurasi attack timing dan satu socket. Sword & Shield dan dual/paired weapons adalah satu set, bukan dua socket. Bow tetap ranged fisik, Grimoire satu-satunya magic. Semua bisa pakai rune atau tanpa rune; no mandatory rune/class check boss.
+Semua weapon set sama-sama P=100; tidak ada Common Sword, Mythic Sword, weapon tier, levelling upgrade, atau model elemen. Pemain bisa memilih tipe berdasar cara bermain. Setiap weapon tetap satu model neutral + attachment, satu rig gerak (idle/walk/sprint/jump/dash/parry bila cocok, wield/stow, chain, heavy, skill, finisher), satu konfigurasi attack timing dan satu socket. Sword & Shield dan dual/paired weapons adalah satu set, bukan dua socket. Bow tetap ranged fisik, Grimoire satu-satunya magic. Semua bisa pakai rune atau tanpa rune; no mandatory rune/class check boss.
 
 ## Perbandingan
 | ID | Senjata / nama dasar | Kelebihan & kelemahan | Reach (studs) | Raw chain P/s* |
@@ -27,7 +27,7 @@ Semua weapon set sama-sama P=100; tidak ada Common Sword, Mythic Sword, weapon t
 - Model/stance: bilah baja sederhana, pegangan kulit; tangan bebas; pedang satu tangan, tangan bebas.
 - Role: serbaguna, cepat belajar; bagus duel jarak dekat; tidak paling unggul pada aspek tunggal.
 - Light combo: diagonal cut (0.55P) → return cut (0.55P) → short thrust (0.64P) → horizontal finisher (0.75P). Durasi total 2.5s.
-- Heavy: Forward Cleave; charge ringan, tebas satu arah (1.25P); guard/defense: weapon parry dan block lemah; dodge.
+- Heavy: Forward Cleave; charge ringan, tebas satu arah (1.25P); guard/defense: weapon parry dan block lemah; dash.
 - Signature: Flow: satu langkah directional setelah finisher yang sukses; tidak menambah i-frame atau free attack.
 - Skill 1/2/3: Cross Step — lunge pendek dan cut; Rising Edge — tebas naik dengan posture sedang; Measured Guard — stance pendek mempersiapkan counter jika valid block/parry.
 - Ultimate: Path of Steel — rangkaian tebas cepat berakhir thrust; telegraph/recovery.
@@ -42,7 +42,7 @@ Semua weapon set sama-sama P=100; tidak ada Common Sword, Mythic Sword, weapon t
 - Signature: Resolve: perfect parry memberi 1 charge untuk counter; maksimum 2, habis 6s.
 - Skill 1/2/3: Harbor Riposte — counter saat guard/parry sukses; tanpa auto-aim; Breakwater Bash — shield rush pendek, putus guard; Circle Guard — stance pertahanan singkat, hanya frontal.
 - Ultimate: Lantern Vow — dua tebasan protektif lalu tusukan cahaya; target bisa keluar dari jangkauan.
-- Counter: musuh flanking, heavy unblockable; dodge tetap perlu.
+- Counter: musuh flanking, heavy unblockable; dash tetap perlu.
 - Blueprint: W02 setelah M04; training blueprint via guild after region gate; no loot rarity; free first trial then craft.
 
 ### Greatsword (GS) — Waybreaker
@@ -60,7 +60,7 @@ Semua weapon set sama-sama P=100; tidak ada Common Sword, Mythic Sword, weapon t
 - Model/stance: dua dagger ramping sepasang; dua dagger, attachment tangan terpisah.
 - Role: hit and run, gerak cepat; pendek, posture rendah, tiap strike kecil.
 - Light combo: jab kanan (0.34P) → cut kiri (0.34P) → cross cut (0.4P) → pivot stab (0.44P) → twin withdraw (0.62P). Durasi total 2.15s.
-- Heavy: Twin Pierce; kedua bilah masuk satu strike registry (0.95P); guard/defense: dodge/deflect singkat; tidak block kontinu.
+- Heavy: Twin Pierce; kedua bilah masuk satu strike registry (0.95P); guard/defense: dash/deflect singkat; tidak block kontinu.
 - Signature: Tempo: setiap 3 strike valid tanpa miss memberi langkah lincah berikutnya, tidak tambah proc rate.
 - Skill 1/2/3: Slipcut — sidestep lalu cut pada target dalam jangkauan; Twin Pin — dua stab cepat, interrupt ringan; Backdraft — retreat slash, tanpa teleport lewat tembok.
 - Ultimate: Silver Wake — empat sapuan cepat dengan arah terkunci tiap bagian, last hit recovery.
@@ -104,11 +104,11 @@ Semua weapon set sama-sama P=100; tidak ada Common Sword, Mythic Sword, weapon t
 - Model/stance: sarung tangan ringan fingerless kain arang, balut pergelangan krem dan jahitan kompas teal; tangan kosong jika cosmetic hide dijalankan, hitbox tetap sama; sepasang glove kain/kulit fingerless, simbol rune netral di pergelangan; optional hide mesh tetap equip WP-FI; hands/feet visual anchors.
 - Role: Agile hand-to-hand duelist; punches, kicks, footwork, hit-and-run.
 - Light combo: quick lead punch (0.32P) → return punch (0.35P) → stepping kick (0.44P) → turning palm strike (0.43P) → sweeping kick finisher (0.65P). Durasi total 2.2s.
-- Heavy: Crescent Heel; wind-up terlihat lalu tendangan berat; recovery tidak bisa dihapus (1.12P); guard/defense: timed forearm deflect/parry jika window sah; weak block, global dodge; no permanent i-frames.
-- Signature: Footwork: perfect dodge atau chain finisher valid memberi 1 Flow token max 1 selama 4s. Gunakan untuk directional recovery step pendek setelah langkah yang diizinkan, tidak memberi i-frame/damage/cancel active strike, cooldown 6s; no teleport/no stacking.
+- Heavy: Crescent Heel; wind-up terlihat lalu tendangan berat; recovery tidak bisa dihapus (1.12P); guard/defense: timed forearm deflect/parry jika window sah; weak block, global dash; no permanent i-frames.
+- Signature: Footwork: perfect parry atau chain finisher valid memberi 1 Flow token max 1 selama 4s. Gunakan untuk directional recovery step pendek setelah langkah yang diizinkan, tidak memberi i-frame/damage/cancel active strike, cooldown 6s; no teleport/no stacking.
 - Skill 1/2/3: Swift Crossing — langkah menyamping legal dengan pukulan tunggal; tetap punya startup/recovery; Crescent Rush — dua contact asli (palm dan kick), satu rune proc maksimal per cast; Quiet Reversal — setelah perfect parry valid, satu tendangan counter ke target yang masih dalam reach; miss/expiry tidak auto-hit.
 - Ultimate: Four Winds Form — rangkaian singkat hand-foot original dengan finisher spinning kick dan impact ring lokal; target boleh keluar, bukan grab/cutscene lock; no rune proc.
-- Counter: range pendek, armor berat dan crowd flanking; tidak bisa mengunci lawan dengan hitstun; gunakan spacing, dodge, punish.
+- Counter: range pendek, armor berat dan crowd flanking; tidak bisa mengunci lawan dengan hitstun; gunakan spacing, dash, punish.
 - Blueprint: W02 setelah M04; training blueprint via guild after region gate; no loot rarity; free first trial then craft.
 - Rarity: tidak ada; base P=100, 1 rune socket.
 
@@ -118,7 +118,7 @@ Semua weapon set sama-sama P=100; tidak ada Common Sword, Mythic Sword, weapon t
 - Model/stance: bilah kecil dan rantai artikulasi terkontrol; bilah sabit pendek dengan rantai energi visual segment; tidak fisika tiap link.
 - Role: kontrol jarak menengah, sapuan fleksibel; butuh retract dan posisi.
 - Light combo: lempar arc (0.65P) → tarik bilah (0.55P) → sweep rendah (0.7P) → putar balik (0.85P). Durasi total 2.9s.
-- Heavy: Extended Sweep; arc luas, recovery setelah tarik (1.35P); guard/defense: deflect ringan, dodge utama.
+- Heavy: Extended Sweep; arc luas, recovery setelah tarik (1.35P); guard/defense: deflect ringan, dash utama.
 - Signature: Tension: posisi bilah extended/retracted mengubah move legal; tarik kembali sebelum heavy kedua.
 - Skill 1/2/3: Tether Arc — lempar bilah dalam arc terukur; Reel Step — tarik bilah dan step ke arah aman; tanpa pull boss; Ring Sweep — coverage crowd, recovery panjang.
 - Ultimate: Orbit Break — dua putaran bilah terarah lalu retract; tidak continuous hit.
@@ -129,7 +129,7 @@ Semua weapon set sama-sama P=100; tidak ada Common Sword, Mythic Sword, weapon t
 - Model/stance: sabit perang, tangkai kayu-baja; gagang dua tangan dan bilah sabit besar off-axis.
 - Role: area sweep dan crowd; lambat dan sebagian damage tersebar antar target.
 - Light combo: wide sweep (0.85P) → reverse hook (0.8P) → vertical reap (1.1P). Durasi total 3s.
-- Heavy: Crescent Reap; sapuan lebar, wind-up terbaca (1.5P); guard/defense: dodge; deflect shaft terbatas.
+- Heavy: Crescent Reap; sapuan lebar, wind-up terbaca (1.5P); guard/defense: dash; deflect shaft terbatas.
 - Signature: Arc coverage: jumlah target per swing dibatasi 4; bonus posture bila edge kena, tidak mendobel damage.
 - Skill 1/2/3: Crescent Pull — hook kecil common di tanah, boss hanya damage ringan; Gathering Arc — sapuan setengah lingkaran; Waning Step — backstep reap.
 - Ultimate: Full Moon Crossing — dua crescent saling silang lalu penutup satu hit.
@@ -140,7 +140,7 @@ Semua weapon set sama-sama P=100; tidak ada Common Sword, Mythic Sword, weapon t
 - Model/stance: busur lengkung kayu, quiver; busur dan quiver kosmetik, projectile visual sendiri.
 - Role: ranged fisik dan precision charge; perlu aim, line of sight, lemah saat dijepit.
 - Light combo: quick shot (0.7P) → aimed shot (0.75P) → draw shot (1.1P). Durasi total 2.8s.
-- Heavy: Full Draw; charge, projectile server sweeps (1.55P); guard/defense: tidak parry; dodge/mobile re-position.
+- Heavy: Full Draw; charge, projectile server sweeps (1.55P); guard/defense: tidak parry; dash/mobile re-position.
 - Signature: Draw: hold membuka penetrasi posture (bukan melewati tembok); release awal legal tapi damage lebih rendah.
 - Skill 1/2/3: Piercing Line — charged arrow, max 2 target sejajar jika valid; Scatter Flight — fan 3 arrows tetapi hit registry target per cast; Trail Step — short evade lalu quick shot.
 - Ultimate: Northstar Volley — marked volley pada radius kecil; ring telegraph; capped strikes.
@@ -151,10 +151,10 @@ Semua weapon set sama-sama P=100; tidak ada Common Sword, Mythic Sword, weapon t
 - Model/stance: pistol revolver fantasi, profil kompak kuningan matte dengan garis kompas, grip kayu gelap; mekanisme fiksi dan rune neutral; satu pistol revolver fantasi mekanis original, kuningan matte, pegangan gelap dan ornamen kompas Ironpeak; fictional charge cells, bukan replika firearm nyata.
 - Role: Physical mid-range skirmisher; shoot, strafe, reload and precise punish.
 - Light combo: quick shot (0.85P) → paced shot (0.85P) → focused finisher shot (1.1P). Durasi total 2.1s.
-- Heavy: Measured Shot; charge satu tembakan ber-posture sedang dan recovery jelas (1.35P); guard/defense: dodge dan spacing; no block/parry requirement, no automatic ranged parry.
-- Signature: Six charged shots max (fictional gameplay resource). Setiap direct basic/heavy menghabiskan 1. Manual reload 1.8s, tidak auto refill saat swap; commit setelah recovery. Reload interrupted by valid dodge/hit keeps previous ammo, no partial duplicate. No real-world ammo crafting or paid ammo. 2 chains × 2.1s + reload 1.8s = 6s total..
+- Heavy: Measured Shot; charge satu tembakan ber-posture sedang dan recovery jelas (1.35P); guard/defense: dash dan spacing; no block/parry requirement, no automatic ranged parry.
+- Signature: Six charged shots max (fictional gameplay resource). Setiap direct basic/heavy menghabiskan 1. Manual reload 1.8s, tidak auto refill saat swap; commit setelah recovery. Reload interrupted by valid dash/hit keeps previous ammo, no partial duplicate. No real-world ammo crafting or paid ammo. 2 chains × 2.1s + reload 1.8s = 6s total..
 - Skill 1/2/3: Copper Step — satu charged shot setelah langkah pendek legal, tetap bisa miss; cost 1; Split Chime — dua direct shot berurutan dengan recovery, cost 2, max 1 rune proc seluruh cast; Anchor Shot — satu focused shot untuk posture pada recovery lawan; cost 1, no boss stun guarantee.
-- Ultimate: Last Meridian — two bounded cinematic shots with telegraph and recovery, cost 2 charges + normal ultimate gauge, no rune proc and no dodge-lock on target.
+- Ultimate: Last Meridian — two bounded cinematic shots with telegraph and recovery, cost 2 charges + normal ultimate gauge, no rune proc and no movement-lock on target.
 - Counter: reload openings, shorter range than Bow, direct hit line-of-sight, no wall penetration, short target pressure and crowd.
 - Blueprint: W04 setelah M10; Ironpeak guild training blueprint after region gate; no loot rarity; free trial then craft.
 - Rarity: tidak ada; base P=100, 1 rune socket.
@@ -165,7 +165,7 @@ Semua weapon set sama-sama P=100; tidak ada Common Sword, Mythic Sword, weapon t
 - Model/stance: buku bersampul teal terbuka, halaman parchment; grimoire terbuka melayang dekat tangan kiri; tangan kanan menggambar sigil; halaman, tanpa staff.
 - Role: fleksibel (serang, kontrol, proteksi); cast interruption, Focus, jangkauan dan slot terbatas.
 - Light combo: short glyph bolt (0.65P) → wide glyph flick (0.7P) → concentrated glyph bolt (1.15P). Durasi total 2.6s.
-- Heavy: Focused Inscription; charge bolt tunggal, interruption risk (1.35P); guard/defense: dodge + selected ward; no physical parry; boss punish windows remain reachable.
+- Heavy: Focused Inscription; charge bolt tunggal, interruption risk (1.35P); guard/defense: dash + selected ward; no physical parry; boss punish windows remain reachable.
 - Signature: Ink/Focus 100 shared; 3 slotted spells + 1 ultimate; regen 10/s setelah 1.2s tanpa cast berbayar; max 2 active marks, no stacked library or extra rune proc.
 - Skill 1/2/3: Ink Lance — direct precision bolt; Seal Burst — target-ground AoE telegraph; Script Ward — short personal barrier, no invulnerability.
 - Ultimate: Atlas Unfolded — bounded sequence of ground sigils, same timing with all runes.
@@ -179,7 +179,7 @@ Semua weapon set sama-sama P=100; tidak ada Common Sword, Mythic Sword, weapon t
 - Weapon skin/model tambahan bukan scope aktif. Hadiah blueprint boss lama tetap bernama sama, dialihkan ke title/motif kosmetik non-weapon, material atau akses crafting/training, bukan weapon asset baru. Tidak perlu membuat pedang Legendary/Mythic. Weapon definition ID tidak berubah berdasarkan rune atau region.
 - Basic combat, skills, ultimate damage/collision/timing sama untuk WP-SW tanpa rune dan WP-SW dengan Fire, Ice, Holy dan sebagainya. Hanya efek rune setelah direct hit sah yang berbeda; aura visual mengikuti anchor weapon. Tidak ada varian skill per element (Grimoire spell library dipilih independen).
 
-Kontrol awal M1 light, heavy, dodge, dash, parry/guard, 3 skill dan ultimate; binding aktual mengikuti controller proyek. Same UI across families; mobile/touch fallback. Animasi dibuat original; prinsip fighting-game spacing/momentum dari Shadow Fight dan diferensiasi weapon class Monster Hunter.
+Kontrol awal M1 light, heavy, dash, parry/guard, 3 skill dan ultimate; binding aktual mengikuti controller proyek. Same UI across families; mobile/touch fallback. Animasi dibuat original; prinsip fighting-game spacing/momentum dari Shadow Fight dan diferensiasi weapon class Monster Hunter.
 
 ## Referensi penambahan Fist dan Revolver (original, bukan salinan)
 - [Elden Ring: Shadow of the Erdtree hands-on — PlayStation Blog](https://blog.playstation.com/2024/06/04/elden-ring-shadow-of-the-erdtree-hands-on-report/): hand-to-hand sebagai weapon class dengan pukulan dan tendangan.

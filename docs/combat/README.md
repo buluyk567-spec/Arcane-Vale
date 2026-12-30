@@ -2,7 +2,7 @@
 
 [Beranda](../../README.md) · [GDD](../GDD.md)
 
-Combat adalah pengalaman inti. Pemain bebas memakai gaya senjata, membaca telegraph, menggunakan dodge/defense dan menemukan celah. Lore memberi alasan untuk bertarung, bukan menggantikan pertarungan.
+Combat adalah pengalaman inti. Pemain bebas memakai gaya senjata, membaca telegraph, menggunakan dash/defense dan menemukan celah. Lore memberi alasan untuk bertarung, bukan menggantikan pertarungan.
 
 | Dokumen | Kegunaan |
 |---|---|

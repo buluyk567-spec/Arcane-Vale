@@ -10,7 +10,7 @@ Contoh pemain menekan tombol serang: client membaca input → sistem combat meme
 | Keyword | Arti sederhana dan kapan dipakai |
 |---|---|
 | Game loop / core loop | Siklus kegiatan utama. Jelajah → fight → reward → upgrade → jelajah wilayah berikutnya. |
-| Gameplay mechanic | Satu aturan yang bisa dimainkan, seperti dodge, crafting atau parry. |
+| Gameplay mechanic | Satu aturan yang bisa dimainkan, seperti dash, crafting atau parry. |
 | Prototype / proof of concept | Versi sangat kecil untuk membuktikan ide bisa berjalan; boleh menggunakan aset kotak. |
 | Test place / sandbox | Tempat percobaan terpisah agar map utama tidak rusak. |
 | Vertical slice | Potongan kecil dengan kualitas mendekati target akhir: eksplorasi, combat, cerita, reward dan save saling terhubung. |

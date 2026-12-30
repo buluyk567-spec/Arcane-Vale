@@ -9,10 +9,10 @@ Grimoire adalah satu-satunya senjata magic. Secara visual satu buku terbuka mela
 - [The Elder Scrolls Online — Arcanist](https://www.elderscrollsonline.com/en-us/classes): buku/rune magic dengan variasi offense/defense/restorative, inspirasi fleksibilitas, tidak menyalin desain visual atau kemampuan.
  
 ## Baseline combat
-Light: short glyph bolt (0.65P), wide glyph flick (0.70P), concentrated bolt (1.15P), 2.6s chain. Heavy Focused Inscription (1.35P), charge, interruption risk. Dodge global; tidak punya physical parry atau shield stability. Cast lock: movement terbatas saat startup, dodge cancel jika state legal, interruption membatalkan cast; refund Focus hanya bila belum commit, cooldown mulai commit. Basic free resource and reliable; no melee compulsory puzzle. Grimoire attack range 22 studs (skills target 22 max except short move), line-of-sight/collision and telegraph.
+Light: short glyph bolt (0.65P), wide glyph flick (0.70P), concentrated bolt (1.15P), 2.6s chain. Heavy Focused Inscription (1.35P), charge, interruption risk. Dash global; tidak punya physical parry atau shield stability. Cast lock: movement terbatas saat startup, dash cancel jika state legal, interruption membatalkan cast; refund Focus hanya bila belum commit, cooldown mulai commit. Basic free resource and reliable; no melee compulsory puzzle. Grimoire attack range 22 studs (skills target 22 max except short move), line-of-sight/collision and telegraph.
 
 ## Spell library & loadout
-P0/P1 default **Ink Lance + Seal Burst + Script Ward**; satu universal ultimate Atlas Unfolded. Later five optional spells unlock through ordinary training/story when core stable. At SAFE workbench choose 3 from library, plus fixed ultimate. One offensive spell minimum (direct hit), default always available; no mid-combat spell swapping, scroll wheel access to 8 active spells or additional rune sockets. Unlocks are breadth, not weapon tier. Every build still has basic/heavy and dodge.
+P0/P1 default **Ink Lance + Seal Burst + Script Ward**; satu universal ultimate Atlas Unfolded. Later five optional spells unlock through ordinary training/story when core stable. At SAFE workbench choose 3 from library, plus fixed ultimate. One offensive spell minimum (direct hit), default always available; no mid-combat spell swapping, scroll wheel access to 8 active spells or additional rune sockets. Unlocks are breadth, not weapon tier. Every build still has basic/heavy and dash.
 
 | Spell | Role | Behavior | Focus | CD | Cast / recovery | Direct coefficient |
 |---|---|---|---:|---:|---|---:|

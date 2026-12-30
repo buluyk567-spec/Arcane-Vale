@@ -34,7 +34,7 @@ Kontrol diberikan begitu kaki pemain menyentuh dermaga. Ikuti papan guild melewa
 
 ### SC-02 / M02 — The First Step
 
-Halaman latihan berbau kayu dan garam. Rowan menurunkan topinya dan menunjuk dummy bergores. Ia tidak memberi pidato soal keberanian. Ia meminta pemain melihat bagaimana musuh berancang-ancang sebelum menyerang. Latihan light/heavy, dodge, dan block/parry untuk senjata yang mendukung berlangsung singkat.
+Halaman latihan berbau kayu dan garam. Rowan menurunkan topinya dan menunjuk dummy bergores. Ia tidak memberi pidato soal keberanian. Ia meminta pemain melihat bagaimana musuh berancang-ancang sebelum menyerang. Latihan light/heavy, dash, dan block/parry untuk senjata yang mendukung berlangsung singkat.
 
 **Rowan:** "Lihat bahu lawan, bukan cuma bilahnya. Kalau kau panik, kau akan kehabisan tenaga."
 - "Aku akan belajar membaca gerakannya." → "Bagus. Bertarung itu memilih waktu yang tepat."
@@ -316,7 +316,7 @@ M25; C08 mulai terisi.
 
 ### SC-21 / M25 — A Path Through Rain
 
-Kestrel menunjukkan tiga penanda aliran dan safe beacon. Di Rainveil Steps, relay patrol dengan perilaku elite Thunderclad-like menghadang. Gerak beratnya tertelegraph; player memilih dodge dan punish saat overload atau heavy stagger. Setelah encounter, selaraskan tiga simbol penanda dan aktifkan beacon sebelum Broken Conductor.
+Kestrel menunjukkan tiga penanda aliran dan safe beacon. Di Rainveil Steps, relay patrol dengan perilaku elite Thunderclad-like menghadang. Gerak beratnya tertelegraph; player memilih dash keluar area serangan dan punish saat overload atau heavy stagger. Setelah encounter, selaraskan tiga simbol penanda dan aktifkan beacon sebelum Broken Conductor.
 **Kestrel:** "Jangan langsung memutus pusat. Relays kita harus siap menerima daya lebih dahulu."
 - "Kita nyalakan relay dulu." → "Tepat. Dengan begitu, aliran punya tempat untuk berpindah."
 - "Ada cara yang lebih cepat?" → "Ada, tapi bukan yang aman. Cara ini memberi semua wilayah kesempatan bertahan."
@@ -364,7 +364,7 @@ Di Echo Terraces, Soren menunjukkan lensa-lensa besar yang mengarah ke Atlas Spi
 - "Kau yakin?" → "Aku sudah menguji diagram dengan relay lain. Kali ini kita punya bukti."
 - "Apa yang harus kubantu?" → "Lewati guardian, selaraskan tiga lensa, pastikan ketiga relay menyala."
 
-Dua encounter menahan bridge; Echo Sentry dan Prism Mote menguji timing, Lost Atlas Construct menguji heavy/dodge. Player align tiga lensa dengan F01–04 dan R06–08. Bridge terbentuk, kompas memancarkan tujuh titik. 
+Dua encounter menahan bridge; Echo Sentry dan Prism Mote menguji timing, Lost Atlas Construct menguji heavy/dash. Player align tiga lensa dengan F01–04 dan R06–08. Bridge terbentuk, kompas memancarkan tujuh titik. 
 **Soren:** "Jalur aman. Aku akan menjaga relay dari sini. Tidak ada lensa yang bisa memenangkan duel untukmu, tetapi jaringan akan bertahan selama kau melawannya."
 **Objective:** masuk D05. Checkpoint dan prompt final, tidak perlu party. 
 

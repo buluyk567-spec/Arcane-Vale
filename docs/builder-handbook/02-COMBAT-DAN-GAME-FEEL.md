@@ -16,7 +16,7 @@ Bayangkan tebasan pedang yang benar-benar mengenai lawan: pose persiapan mudah d
 | Startup / wind-up | Persiapan sebelum hit; juga memberi kesempatan membaca serangan. |
 | Active frames / hit window | Rentang waktu ketika serangan mampu mengenai target. |
 | Recovery / endlag | Waktu setelah aksi sebelum aksi berikutnya. Recovery menciptakan risiko jika salah timing. |
-| Cancel window | Rentang waktu aksi boleh dipotong oleh aksi lain; misalnya dodge di recovery akhir, bukan sepanjang heavy. |
+| Cancel window | Rentang waktu aksi boleh dipotong oleh aksi lain; misalnya dash di recovery akhir, bukan sepanjang heavy. |
 | Attack commitment | Serangan yang sudah dilepas harus menyelesaikan bagian tertentu; tidak bisa selalu menghindari konsekuensinya. |
 | Finisher | Serangan penutup combo atau eksekusi khusus ketika keadaan mengizinkan. |
 | Animation marker | Penanda timeline seperti HitStart, HitEnd, Footstep, RecoveryEnd; tidak boleh menjadi satu-satunya sumber kebenaran damage server. |
@@ -36,7 +36,7 @@ Bayangkan tebasan pedang yang benar-benar mengenai lawan: pose persiapan mudah d
 | Hitstun / stagger | Kehilangan kemampuan bertindak sementara. Stagger sering berarti pertahanan terbuka/terhuyung. |
 | Knockback / knockdown | Terdorong atau jatuh; batasi kekuatan dan arah untuk menjaga arena. |
 | Super armor | Ketahanan terhadap interupsi tertentu selama aksi, bukan berarti kebal damage. |
-| Invulnerability / i-frames | Rentang waktu kebal damage yang ditentukan dengan jelas; biasa dipakai pada bagian dodge. |
+| Invulnerability / i-frames | Rentang waktu kebal damage yang ditentukan dengan jelas; bukan bagian dari dash Arcane Vale; tidak ada aksi dodge terpisah. |
 | Poise / posture | Poise: daya tahan terhadap interupsi. Posture: meter tekanan pertahanan menuju stance break. Tentukan jika game memakai keduanya atau hanya satu. |
 | Guard break / stance break | Pertahanan gagal sehingga target terbuka; tentukan apakah akibat heavy, posture penuh atau stamina habis. |
 | Damage calculation | Aturan damage berdasarkan weapon, skill, defense, buff, status dan hasil block; server menghitung hasil. |
@@ -46,7 +46,6 @@ Bayangkan tebasan pedang yang benar-benar mengenai lawan: pose persiapan mudah d
 ### Mobilitas dan defensif
 | Keyword | Arti, penggunaan |
 |---|---|
-| Dodge | Menghindari serangan dengan gerakan dan (opsional) i-frames terbatas. |
 | Dash | Perpindahan cepat untuk mobilitas; tidak otomatis kebal hit. |
 | Block / guard | Menahan serangan, biasanya ada pengurangan damage, biaya stamina/posture atau sudut hadap. |
 | Parry | Menangkis serangan dengan timing; hasil bisa membuka counter atau stagger. |
@@ -88,7 +87,7 @@ Angka hanya contoh, ubah setelah melihat animasi asli. Marker harus diatur setel
 Definisikan tiap skill: input; animasi; startup/active/recovery; target; biaya; cooldown; damage/status; cancel; movement; VFX/SFX; kondisi gagal; reset. Ultimate cinematic perlu menjaga posisi, kamera yang bisa dipulihkan, timing server dan kondisi musuh mati/keluar. Jangan membuat pemain terkunci selamanya jika cutscene terganggu.
 
 ## Contoh prompt siap modifikasi
-> Buat satu moveset pedang original dengan 4 light attack, 1 heavy, dash, dodge dan parry. Gunakan weapon config dan action state machine. Atur startup/active/recovery, input buffer, combo window, hitbox debug, hit registry, parryable flag, perfect parry window dalam detik, cooldown dan cancel rules eksplisit. Pisahkan damage sah di server dari VFX/SFX client. Parry sukses memicu stagger target yang valid, hitstop visual singkat, audio cue dan follow-up window. Pastikan dodge hanya punya i-frames pada bagian yang disebutkan. Jangan tambahkan seluruh weapon catalog. Laporkan tuning dan cara test.
+> Buat satu moveset pedang original dengan 4 light attack, 1 heavy, dash dan parry. Gunakan weapon config dan action state machine. Atur startup/active/recovery, input buffer, combo window, hitbox debug, hit registry, parryable flag, perfect parry window dalam detik, cooldown dan cancel rules eksplisit. Pisahkan damage sah di server dari VFX/SFX client. Parry sukses memicu stagger target yang valid, hitstop visual singkat, audio cue dan follow-up window. Pastikan dash tidak memberi i-frame otomatis dan tidak ada dodge/roll action. Jangan tambahkan seluruh weapon catalog. Laporkan tuning dan cara test.
 
 ## Jika hasil jelek, minta apa?
 - Tebasan meleset visual: tampilkan hitbox/sapuan saat debug dan sejajarkan hit window dengan kontak senjata.

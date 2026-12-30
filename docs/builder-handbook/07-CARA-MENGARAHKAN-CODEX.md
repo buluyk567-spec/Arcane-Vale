@@ -45,7 +45,7 @@ Jangan mengaku sudah menguji di Studio bila belum benar-benar dijalankan.
 | “Pedangnya lemas, tidak berasa” | anticipation, impact, hitstop visual, hit reaction, audio cue, follow-through |
 | “Pedang kena tetapi damage telat” | active window, animation marker, hitbox, latency/server validation |
 | “Pemain terlalu kaku setelah menyerang” | recovery, cancel window, animation blend, input buffer |
-| “Boss ngikutin arah dodge terus” | limited tracking, commitment point, hitbox debug |
+| “Boss ngikutin arah dash terus” | limited tracking, commitment point, hitbox debug |
 | “Boss susah karena terlalu tebal” | damage/HP curve, posture, punish window, move variety |
 | “Boss curang, langsung parry tiap klik” | observable action, reaction delay, valid states, cooldown, facing check |
 | “Monster nyangkut” | navigation/waypoint, path blocked, separation, stuck detection |

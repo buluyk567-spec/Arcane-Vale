@@ -1,5 +1,5 @@
 # Design audit & open decisions
-30 Desember 2026 · [Back to roadmap](ROADMAP.md)
+31 Desember 2026 · [Back to roadmap](ROADMAP.md)
 
 ## Audit results
 Canonical storyline, 8 named regions/cities/towers/dungeons, 26 main quests and 26 scenes, 35 named characters, 20 side quests and 20 scenes, 8 guild jobs, 24 optional encounters, 32 common + 8 elite + 16 bosses. All 16 bosses have in-game story scenes. Endgame Avarn and M17 are retained. 13 neutral weapon definitions, 24 unique affinity runes, 189 distinct item IDs, 12 wings. No weapon rarity; 8/6/6/4 rune rarity distribution. Full visual reference, top-down maps and normalized layout now in repo. 
@@ -10,6 +10,9 @@ Previous contradictory starter weapon/blueprint references replaced with Sword a
 - Combat input/state/timing starting sheet; reusable AI specification with punish windows.
 - RPG economy/loot/housing/life skill boundaries and UI/save/endgame outline.
 - Visual lighting/asset pipeline, flight/mount/airship staged transport, P0→P8 plan.
+
+## Owner decision — 31 Desember 2026
+- Remove standalone Dodge, perfect dodge, C binding and its prototype i-frame/timing/resource values. Keep dash (Shift) for positional mobility without automatic invulnerability and weapon-compatible parry/guard (F). Dash tuning uses the owner's asset and playtest; boss attacks must remain avoidable by spacing/dash without invulnerability. Future Fist Flow trigger uses valid perfect parry or chain finisher; former mobility armor dodge-cost reductions provisionally apply to dash stamina cost only if the chosen dash charges stamina. These dependent substitutions are draft balancing, not approved final values.
 
 ## Important decisions still provisional / future deliverables
 | Area | What is intentionally not final | When |
@@ -23,4 +26,4 @@ Previous contradictory starter weapon/blueprint references replaced with Sword a
 | Optional systems | mount costs/stats, furniture catalog, deeper cooking/alchemy/fishing, guild/auction/event/raid; none blocks main story | only after owner approves |
 | Rune balance | owner previously wanted higher rarity to feel stronger; current accepted design prioritizes distinctive effects and richer VFX without automatic power multiplier. Keep Rare viable; confirm before changing design | after Fire/Water test |
 
-All new tuning proposals (control mapping, movement/parry/dodge/feedback numbers, prices/currency/rank concept, mount names and room sequence) are **draft defaults, not owner-approved final balance**. Validate with Indra before committing runtime or future expansions. No Studio playtest, engine integration, APK, assets imported, performance result or final test claims. 
+All new tuning proposals (control mapping, movement/dash/parry/feedback numbers, prices/currency/rank concept, mount names and room sequence) are **draft defaults, not owner-approved final balance**. Validate with Indra before committing runtime or future expansions. No Studio playtest, engine integration, APK, assets imported, performance result or final test claims. 

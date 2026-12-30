@@ -6,7 +6,7 @@
 
 Prepare at safe town → travel and discover landmark → readable encounter with varied enemies → inspect a meaningful clue / short world interaction → combat encounter that changes tactics → mini/objective or dungeon boss → guaranteed story progress + personal gear/material → return/camp/next region. 
 Optional detour: secret chamber, elite pocket, field boss, loot/cache, local NPC quest. No mandatory repeated farming to unlock next main mission. 
-Combat-feel priority: responsiveness, animation weight, readable opponent body, hit confirmation, distinct sound, VFX contrast, dodge/parry/stagger, varied weapon moves. Narrative moments are a reward for progress, not long barriers before gameplay.
+Combat-feel priority: responsiveness, animation weight, readable opponent body, hit confirmation, distinct sound, VFX contrast, dash/parry/stagger, varied weapon moves. Narrative moments are a reward for progress, not long barriers before gameplay.
 
 ## Action balance targets (initial playtest hypotheses)
 
@@ -19,10 +19,10 @@ Combat-feel priority: responsiveness, animation weight, readable opponent body, 
 
 ## Combat rules / game feel
 
-- Player options: light chain (prototype 3–4 inputs), heavy break/stagger, dodge with invulnerability tuned, block/parry for supported weapons, sprint, lock-on optional, skills/mastery. Stamina/weapon resource encourages deliberate timing, not constant waiting. P1 Sword (without shield) and Grimoire benchmark mobile and PC per [Readme](../items/README.md).
-- Sword: one-handed balanced attacks, parry/counter, modest guard. Grimoire: only magic weapon, neutral ranged spells/area control, shared Focus and slotted spell library; dodge/ward, no physical parry requirement. Runes modify effects/VFX, not base attacks. Sword & Shield remains roadmap with stronger guard/counter. Other future weapons distinct by reach/recovery/role. No exclusive class mechanic to finish a boss.
+- Player options: light chain (prototype 3–4 inputs), heavy break/stagger, dash for repositioning without automatic invulnerability, block/parry for supported weapons, sprint, lock-on optional, skills/mastery. Stamina/weapon resource encourages deliberate timing, not constant waiting. P1 Sword (without shield) and Grimoire benchmark mobile and PC per [Readme](../items/README.md).
+- Sword: one-handed balanced attacks, parry/counter, modest guard. Grimoire: only magic weapon, neutral ranged spells/area control, shared Focus and slotted spell library; dash/ward, no physical parry requirement. Runes modify effects/VFX, not base attacks. Sword & Shield remains roadmap with stronger guard/counter. Other future weapons distinct by reach/recovery/role. No exclusive class mechanic to finish a boss.
 - Input buffer and responsiveness; hit-stop short local-only, camera shake adjustable, clear hit/blocked/critical/parry SFX, local time perception effects cannot slow whole multiplayer server. Server authoritative hitbox/validation with accessible timing; anti exploit not described as client claims trusted. No giant screen-filling effects over enemy wind-up.
-- Learnability: attack buildup -> threat -> recovery, same telegraph language across commons and bosses; fair visual/audio cues with shape, not only color. Parry window forgiving enough for latency; dodge equally viable. Weapon mastery earned via normal fight, no grind to basic skills.
+- Learnability: attack buildup -> threat -> recovery, same telegraph language across commons and bosses; fair visual/audio cues with shape, not only color. Parry window forgiving enough for latency; dash/spacing equally viable through readable telegraphs and fair hitboxes. Weapon mastery earned via normal fight, no grind to basic skills.
 - Monstertype = movement archetype, defense/offense, telegraph, visual silhouette, lore. Mix archetypes, introduce one new effect per encounter where possible. Avoid one-hit kills unless deliberately opt-in high difficulty later with clear warning.
 - Combat rewards support player experimentation, not lock player to one weapon or grind a mandatory rare drop. Story rewards guaranteed; drop variety optional. Gear cosmetic or sidegrade optional field boss.
 
@@ -84,7 +84,7 @@ Main bosses carry emotional/narrative significance and distinct mechanics. Elite
 
 ## MVP and acceptance test
 
-1. P0 prototype first: basic weapon movement/attacks, parry/dodge, enemy telegraph, stagger, near/far feedback, camera, one common + one mini boss reused. Test responsiveness before art/story.
+1. P0 prototype first: basic weapon movement/attacks, parry/dash, enemy telegraph, stagger, near/far feedback, camera, one common + one mini boss reused. Test responsiveness before art/story.
 2. P1 W01 only: E101–E103, D01, M01–M04; E104/EL101/FB01 later. Ensure dungeon + shore encounters feel distinct, 2 weapons functional at all required phases. Solo story accessible, optional party scaling later. 
 3. Playtest: Are players excited to fight again? Can players identify the next hit from animation? Does each enemy have different role? Do they use exploration between combat? Can players finish without mandatory grind? Is narrative concise while emotionally meaningful? 
 4. Check target 30 fps low-spec/mobile with common+boss VFX and multiple players as applicable; not a guarantee, profile device. Use data-driven CombatConfig/MonsterConfig/BossPatternConfig, tags for attack class, telegraph shape, cooldown, recovery, stage threshold, drops, level range, NPC clue hooks. 

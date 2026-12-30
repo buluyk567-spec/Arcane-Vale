@@ -5,7 +5,7 @@
 Scope discipline: **the first milestone is not the whole game**. Owner approves each major expansion; do not use catalog size as deadline. 
 | Phase | Deliverable | Gate before next |
 |---|---|---|
-| P0 Combat Lab | Small graybox, R15 baseline, third-person input, Sword + Grimoire, dummy, one simple common, controlled boss behavior, movement, combo, hit, dodge, sword parry/ward, stamina/Focus/posture | Contact, hit registry, feel, fairness, clear reset; owner approves |
+| P0 Combat Lab | Small graybox, R15 baseline, third-person input, Sword + Grimoire, dummy, one simple common, controlled boss behavior, movement, combo, hit, dash, sword parry/ward, stamina/Focus/posture | Contact, hit registry, feel, fairness, clear reset; owner approves |
 | P0.5 RPG foundation | Equipment, inventory, basic loot (IDs), quest state, save test | Valid transaction, no duplicates, no corrupt test save |
 | P1a Luminara graybox | City, shore, safe/adv/challenge, 3-room D01, 6 NPC, E101–103, B01 | Complete M01–M04 on foot without rune/wings/optional quest, scale and collision tested |
 | P1b Luminara slice | Low-poly kit + lighting + core HUD, journal/cinematic scenes, S02 forge and S03 fishing; S01/S04 polish | Narrative, game feel, loot, performance, checkpoint, no mandatory grind |
@@ -18,7 +18,7 @@ Scope discipline: **the first milestone is not the whole game**. Owner approves 
 **P1 hard scope:** Sword and Grimoire neutral, one weapon model each, 3 common and 1 boss, 4 main, 6 NPC. P0 no sprawling map. Story and world all documented; implement only authorized current phase.
 
 ## Acceptance checklist
-- [ ] First action, hit, dodge/parry and hit reaction observable with real animation, 1 hit per target/action, cleanup/death/latency.
+- [ ] First action, hit, dash/parry and hit reaction observable with real animation, 1 hit per target/action, cleanup/death/latency.
 - [ ] All required boss phases fair for both starter weapons, no forced parry or rune; zero optional grind required.
 - [ ] Region map main routes, safe boundaries, checkpoints, quest gate, dungeon entry/exit, no collision bypass; readable on foot.
 - [ ] M01–M04 story (including skip), clear objective, quest journal/clue, reward once, reconnect/unload safe, NPC options different.

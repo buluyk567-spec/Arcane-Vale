@@ -80,7 +80,7 @@ Contoh perintah revisi: “Animasi sword heavy kurang berbobot. Perpanjang antic
 ## Pipeline produksi satu senjata
 1. Tentukan identitas senjata, bentuk, ukuran, grip, target rig.
 2. Buat model original, material seperlunya, pivot/snapping ke tangan benar.
-3. Buat idle/hold, walk, run, 4 light, heavy, dodge/guard yang diperlukan; skill menyusul setelah fondasi.
+3. Buat idle/hold, walk, sprint, 4 light, heavy, dash/guard yang diperlukan; skill menyusul setelah fondasi.
 4. Uji deformation, eksport satu animasi/rig, cek skala dan orientasi Roblox Studio.
 5. Setelah import, pastikan permission animation dan playback benar; atur marker, timing logika, hitbox debug.
 6. Buat trail, audio dan reaksi setelah kontak benar; jangan menutup bug dengan efek.

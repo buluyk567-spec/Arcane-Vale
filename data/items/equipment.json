@@ -39,8 +39,8 @@
       "source": "B02 Hollow Tollkeeper blueprint",
       "look": "kain marun, plate kuningan ringan, motif rambu",
       "role": "mobility",
-      "two": "ground run +2%",
-      "four": "dodge stamina cost -5%",
+      "two": "ground movement +2%",
+      "four": "dash stamina cost -5%",
       "def": 0.95,
       "hp": 1
     },
@@ -96,7 +96,7 @@
       "look": "kain layar biru putih, windglass",
       "role": "caster/mobile",
       "two": "focus regeneration +4% jika punya Focus",
-      "four": "dodge stamina cost -6%",
+      "four": "dash stamina cost -6%",
       "def": 0.92,
       "hp": 1
     },
@@ -1260,7 +1260,7 @@
       "name": "Orchard Infusion",
       "rarity": "U",
       "region": "W02",
-      "effect": "ground run +3% 8min; travel effect, tidak combat/flight",
+      "effect": "ground sprint +3% 8min; travel effect, tidak combat/flight",
       "source": "local merchant / cooking atau alchemy recipe setelah region dibuka; tier M post M16"
     },
     {

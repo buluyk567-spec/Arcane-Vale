@@ -14,7 +14,7 @@ Ini bukan cerita game, bukan spesifikasi fitur wajib, dan bukan instruksi otomat
 | Bab | Yang akan kamu pahami |
 |---|---|
 | [01 — Dasar membangun game](01-DASAR-DAN-ARSITEKTUR.md) | Struktur proyek, client/server, framework, state, data, Git, cara minta perubahan |
-| [02 — Combat & game feel](02-COMBAT-DAN-GAME-FEEL.md) | Combo, hitbox, parry, dash, dodge, skill, timing, VFX/SFX |
+| [02 — Combat & game feel](02-COMBAT-DAN-GAME-FEEL.md) | Combo, hitbox, parry, dash, skill, timing, VFX/SFX |
 | [03 — Monster dan boss AI](03-MONSTER-DAN-BOSS-AI.md) | FSM, Utility AI, moveset, respons, combo bercabang, fase, kelemahan, arena dan balancing |
 | [04 — World building & transportasi](04-WORLD-DAN-TRANSPORTASI.md) | Biome, zona, level design, landmark, safe hub, dungeon, streaming, mount, kapal udara |
 | [05 — Blender, animasi dan visual](05-BLENDER-ANIMASI-VISUAL.md) | Mesh, rig, skinning, weight, keyframe, export, pencahayaan, efek |

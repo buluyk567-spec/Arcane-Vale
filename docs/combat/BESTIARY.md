@@ -4,8 +4,8 @@
 
 ## Prinsip enemy design
 
-- Setiap region mempunyai kombinasi peran **melee pressure, ranged/poke, guard/tank, mobile/control**. Encounter campuran memberi alasan berganti senjata, mengatur posisi, dodge/parry atau memanfaatkan stagger; tidak semua monster harus memiliki setiap mekanik.
-- Serangan yang bisa di-parry ditandai wind-up dan SFX yang konsisten. Serangan berat/area dengan tanda merah-oranye/bentuk berbeda harus dodge/positioning; warna bukan satu-satunya indikator. Grimoire/Bow atau senjata tanpa parry punya alternatif evade/stagger, tidak terkunci class.
+- Setiap region mempunyai kombinasi peran **melee pressure, ranged/poke, guard/tank, mobile/control**. Encounter campuran memberi alasan berganti senjata, mengatur posisi, dash/parry atau memanfaatkan stagger; tidak semua monster harus memiliki setiap mekanik.
+- Serangan yang bisa di-parry ditandai wind-up dan SFX yang konsisten. Serangan berat/area dengan tanda merah-oranye/bentuk berbeda harus dash/positioning; warna bukan satu-satunya indikator. Grimoire/Bow atau senjata tanpa parry punya alternatif evade/stagger, tidak terkunci class.
 - Common memberi 1–3 pola; elite memakai rig dasar dengan 1 variasi dan telegraph jelas. Jangan sekadar memperbesar HP. Common rendah tidak menjadi damage sponge saat pemain kembali dengan gear bagus.
 - Reward personal: material lore-fit dan EXP/mastery; quest item wajib guaranteed, drop tambahan RNG yang tidak memblokir cerita. Tier loot bukan stat final. Optional boss hadiah kosmetik/blueprint alternatif, tidak memaksa grind.
 - Telegraph berdasar animasi/siluet, audio cue, dan marker area; jangan mengenalkan serangan dari luar kamera tanpa tanda. AI berhenti di batas aman, leash balik, tidak mengejar sampai safe zone.
@@ -18,9 +18,9 @@
 | ID / monster | Peran / penampilan | Gaya serang dan counter | Drop / habitat |
 |---|---|---|---|
 | E101 **Sandscuttler** | Melee fauna, kepiting fantasi seukuran pinggang dengan cangkang oval pasir, penjepit teal asimetris, mata kecil bercahaya | Mengangkat capit lalu tebas pendek; setelah miss perut terbuka; parry capit atau strafe | Shell chip, copper trace; Saltwind Shore |
-| E102 **Brine Wisp** | Ranged elemental, gumpalan air biru dengan 3 serpih garam melayang dan inti amber | Mengumpulkan air ke inti, menembak 1–2 bolt; animasi cast berhenti ketika terkena stagger; side dodge/projectile deflect bila skill mendukung | Brine mote, tideglass dust; Fishing Cove / D01 |
+| E102 **Brine Wisp** | Ranged elemental, gumpalan air biru dengan 3 serpih garam melayang dan inti amber | Mengumpulkan air ke inti, menembak 1–2 bolt; animasi cast berhenti ketika terkena stagger; side dash/projectile deflect bila skill mendukung | Brine mote, tideglass dust; Fishing Cove / D01 |
 | E103 **Reefbound Marauder** | Guard construct, humanoid batu koral ringkas, helm kerang dan bilah jangkar kecil, pelat dada berlapis | Blok frontal, sweep tertelegraf dan follow-up lambat. Heavy untuk mengikis poise atau serang sisi setelah sweep | Coral plate, driftwood core; Broken Pier / D01 |
-| E104 **Skimfin** | Mobile, ikan amfibi fantasi dengan sirip lebar dan kaki berselaput, biru-hijau, garis quartz di ekor | Lompatan rendah dan dash berbelok satu kali; telegraph ekor menekuk; dodge lalu punish ketika mendarat | Fin fiber, dried salt; tide pools (later) |
+| E104 **Skimfin** | Mobile, ikan amfibi fantasi dengan sirip lebar dan kaki berselaput, biru-hijau, garis quartz di ekor | Lompatan rendah dan dash berbelok satu kali; telegraph ekor menekuk; dash keluar hitbox lalu punish ketika mendarat | Fin fiber, dried salt; tide pools (later) |
 | EL101 **Breakwater Brute** | Elite marauder berlapis batu karang, jangkar kecil, lentera dada retak | Charge singkat pantai → pukul tanah berlingkar; core terbuka setelah charge miss atau heavy stagger. Tidak kebal dari belakang | Breakwater seal; coastal outcrop (later) |
 
 **Encounter mix:** Sandscuttler + Wisp mengenalkan prioritas target; shield Marauder + Wisp meminta flank/counter. E104 memperkaya tempo tanpa DPS check. W01 D01 memakai E101–103, boss Tidebound Sentinel.
@@ -46,9 +46,9 @@
 | ID / monster | Peran / penampilan | Gaya serang dan counter | Drop / habitat |
 |---|---|---|---|
 | E301 **Mossling** | Melee plant spirit, bulat seperti akar berjalan dengan lengan ranting, mata bening dan lumut tebal | Menggulung lengan lalu jab, dua swing lambat; dapat diparry, stagger rendah | Moss fiber; forest roots |
-| E302 **Thornback Boar** | Guard/charger fauna, tubuh pendek berlapis duri daun, moncong kayu, kaki kokoh | Menggesek tanah sebelum charge garis; gagal charge membuka sisi tubuh; dodge tegak lurus | Thorn bristle; wood clearing |
+| E302 **Thornback Boar** | Guard/charger fauna, tubuh pendek berlapis duri daun, moncong kayu, kaki kokoh | Menggesek tanah sebelum charge garis; gagal charge membuka sisi tubuh; dash tegak lurus | Thorn bristle; wood clearing |
 | E303 **Spore Sprite** | Ranged/control, jamur melayang dengan tudung lavender, partikel titik kecil | Memuntahkan spora melengkung, AOE kecil terlihat pada tanah; core terbuka saat cast | Spore pearl; Moonfern Falls |
-| E304 **Canopy Weaver** | Mobile flanking, serangga berkaki empat mirip daun, sayap semi-transparan, abdomen amber | Melompat dari tunggul rendah, tanda bayangan di tanah sebelum landing, satu web slow singkat; interrupt atau dodge | Leaf silk; canopy path |
+| E304 **Canopy Weaver** | Mobile flanking, serangga berkaki empat mirip daun, sayap semi-transparan, abdomen amber | Melompat dari tunggul rendah, tanda bayangan di tanah sebelum landing, satu web slow singkat; interrupt atau dash keluar area | Leaf silk; canopy path |
 | EL301 **Rootbound Stalker** | Elite Mossling tinggi ramping, akar spiral di punggung, satu mata cyan, claws kayu | Menghilang di balik akar yang terlihat lalu lunge tertelegraf; setelah missed lunge akar tersangkut dan dapat dihukum | Root seal, heartbark; Singing Stones |
 
 **Mix:** Thornback membuka formasi, Mossling menekan, Sprite memaksa bergerak. Jangan kombinasikan banyak slow dan charge sekaligus. D03 merilis gema akar, berbeda dari fauna normal.
@@ -62,7 +62,7 @@
 | E401 **Slatecrawler** | Melee, reptil fantasi rendah dengan lempeng batu biru, cakar tembaga dan kristal kecil | Claw dua hit, gulung batu singkat; perut terlihat setelah roll miss. Parry claw | Slate scale; ore shelf |
 | E402 **Cinder Wisp** | Ranged, inti ember mengambang dibingkai pecahan arang, bara membentuk cincin | Charge orange glow → bolt api, satu ember patch bertanda; stagger saat ring terbuka | Cinder dust; vent |
 | E403 **Rusted Hauler** | Guard construct berbentuk pengangkut ore, dua lengan piston, punggung bak logam | Angkat piston, overhead slam, arm guard; heavy stagger atau punish sendi samping | Rusted cog, iron ore; tram |
-| E404 **Frostmantle Skater** | Mobile, kadal salju bersirip seperti papan seluncur, ekor kristal frost | Slide lurus dengan garis frost, belok pendek lalu berhenti; dodge lateral dan punish setelah skid | Frost scale; pass |
+| E404 **Frostmantle Skater** | Mobile, kadal salju bersirip seperti papan seluncur, ekor kristal frost | Slide lurus dengan garis frost, belok pendek lalu berhenti; dash lateral dan punish setelah skid | Frost scale; pass |
 | EL401 **Emberhide Ram** | Elite fauna, tanduk tembaga seperti lingkaran, bulu kelabu, garis panas sepanjang punggung | Triple stomp bertanda, charge ring pendek, stun saat membentur pillar; hindari charge tanpa wajib exploit | Ember seal; ridge |
 
 **Mix:** ranged wisp menekan dari belakang hauler, skater membuka posisi. Jangan spawn melintasi jurang mematikan. D04 construct berkaitan dengan kontrak kristal.
@@ -73,7 +73,7 @@
 
 | ID / monster | Peran / penampilan | Gaya serang dan counter | Drop / habitat |
 |---|---|---|---|
-| E601 **Ash Mote** | Ranged echo, gumpalan abu seperti kain compang, dua ember kecil, inti kristal retak | Tangan/kabut mengumpul sebelum bolt slow; interrupt cast atau dodge tegak lurus | Ashmoss, echo dust; causeway |
+| E601 **Ash Mote** | Ranged echo, gumpalan abu seperti kain compang, dua ember kecil, inti kristal retak | Tangan/kabut mengumpul sebelum bolt slow; interrupt cast atau dash tegak lurus | Ashmoss, echo dust; causeway |
 | E602 **Mourning Hound** | Mobile fauna/echo, anjing fantasi kurus dari stone-bone plates, mane abu, lentera kecil di leher | Menunduk sebelum lunge, follow-up menggigit jika target dekat, stagger saat landing. Tidak ada jumpscare spawn | Fossil resin; Mourner's Walk |
 | E603 **Husk Lantern** | Guard construct berkerudung, rangka kayu, lentera dada bronze dan shield papan nama | Shield saat lentera terang, sweep dengan tongkat; core terbuka ketika menjatuhkan shield setelah serang | Lantern glass; basin |
 | E604 **Cairnwing** | Melee/mobile, makhluk bersayap pendek menyerupai fragmen pari tulang fantasi, tiga panel rusuk seperti kipas | Menutup sayap → kipasan energi setengah lingkaran; mendarat dan claw satu kali. Shadow marker sebelum dive rendah | Cairn shard; ribs overlook |
@@ -89,7 +89,7 @@
 |---|---|---|---|
 | E701 **Cloudray** | Mobile fauna, pari langit kecil berbadan kapas dan sirip biru berbintang, mengambang rendah | Menukik pada tanda bayangan, sapuan sirip, berhenti sebentar. Tidak mengejar target melewati pagar | Cloud cotton; Sunmeadow |
 | E702 **Gale Sprite** | Ranged elemental, pusaran angin dengan scarf seperti pita dan inti emas | Memutar pita → blade air satu arah, cone knockback ringan tanpa mendorong jatuh map; interrupt cast | Windglass; sky meadow |
-| E703 **Vineglider** | Melee/control, creature berkaki ramping seperti seedpod hijau dengan sayap daun, dua akar tangan | Lash dua hit, root patch kecil tertelegraph; parry lash atau dodge ke sisi | Sunleaf fiber; Driftgarden |
+| E703 **Vineglider** | Melee/control, creature berkaki ramping seperti seedpod hijau dengan sayap daun, dua akar tangan | Lash dua hit, root patch kecil tertelegraph; parry lash atau dash ke sisi | Sunleaf fiber; Driftgarden |
 | E704 **Anchor Crablet** | Guard, construct kepiting dari kayu putih dan gears kain, carried counterweight shell | Menjatuhkan counterweight, block sementara, core terlihat dari belakang | Anchor pin; causeway |
 | EL701 **Drift Sentinel** | Elite anchor construct torso bulat, tiga layar mini dan foot-weight | Rotating sweep berbentuk arc, pull ringan ke center dengan safe gap, recovery panjang setelah weight jatuh | Drift seal; outer garden |
 
@@ -105,7 +105,7 @@
 | E802 **Boltwing** | Mobile, burung fantasi seperti layang-layang metal ringan, sayap bercorak conductor, ekor panjang | Menukik dengan shadow circle besar, dua talon swipe; punish saat landing | Storm silk; sheltered ridge |
 | E803 **Shielded Relay Golem** | Guard, construct batu gelap dengan panel isolator putih, conductor di bahu | Menyalakan shield, slam setelah 1 detik wind-up; side/rear atau heavy poise, exposed core | Copper coil; broken relay |
 | E804 **Rainveil Strider** | Melee/control, empat kaki panjang, body mirip hood kaca hujan, spear-like forelimb | Jab jarak sedang, sweep terarah, meninggalkan rain mark sementara tanpa blind visual; parry jab | Rainstone; steps |
-| EL801 **Thunderclad** | Elite golem dengan twin conductor shoulder dan cape kain isolator, silhouette lebar | Charge pulse → dua circle ground marker, dodge lalu punish overload; guard breaks after heavy | Tempest seal; Broken Conductor |
+| EL801 **Thunderclad** | Elite golem dengan twin conductor shoulder dan cape kain isolator, silhouette lebar | Charge pulse → dua circle ground marker, dash keluar hitbox lalu punish overload; guard breaks after heavy | Tempest seal; Broken Conductor |
 
 **Mix:** Golem + Mote lane pressure, Strider melee, Boltwing flank. Cooldown hazard kilat tidak tumpang tindih dengan attack boss secara tidak adil.
 
@@ -115,7 +115,7 @@
 
 | ID / monster | Peran / penampilan | Gaya serang dan counter | Drop / habitat |
 |---|---|---|---|
-| E501 **Echo Sentry** | Melee construct humanoid ramping, armor kaca matte, tiga ring compass kecil dan visor satu garis | Dua tebasan arc terpisah; telegraph ring berputar sebelum dash. Parry tebasan, dodge dash | Echo alloy; terrace |
+| E501 **Echo Sentry** | Melee construct humanoid ramping, armor kaca matte, tiga ring compass kecil dan visor satu garis | Dua tebasan arc terpisah; telegraph ring berputar sebelum dash. Parry tebasan, dash ke luar jalur serangan | Echo alloy; terrace |
 | E502 **Prism Mote** | Ranged, kristal prism bersegi dengan orbit tiga lens, inti cyan | Split bolt dua arah dengan ruang aman; indikator arah tetap terlihat; interrupt core charge | Skyglass shard; lens station |
 | E503 **Lost Atlas Construct** | Guard, torso batu putih persegi, empat armillary panel, core emas | Front shield, rectangular slam, rear core terbuka ketika shield turun | Atlas cog; bridge |
 | E504 **Horizon Lancer** | Mobile/range melee, guardian kecil dengan spear segmented glass, mantle ring, sepatu floating | Thrust terukur, phase step pendek terlihat lewat marker tujuan, punish sesudah dua gerakan | Star quartz; observatory approach |

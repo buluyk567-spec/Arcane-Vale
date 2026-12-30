@@ -10,16 +10,18 @@ One main weapon set (paired weapon or shield bundled), Head, Chest, Hands, Legs,
 - Set bonuses activate at 2 and 4 pieces; both when 4 pieces. 5 pieces still available for fashion/role but no forced full set. Mixed 2+2 allowed. Aggregate passive stat caps from equipment bonuses and food: ground speed +12%, skill damage/posture +15% independently, resource cost reduction max 20%, recovery/healing bonus max 20%; define actual additive stacking in config. Do not apply these to i-frames, rune cooldown, animation speed or wing flight energy/speed. Accessory lower-tier can compete via distinctive utility; no exclusive mandatory reward.
 - No auto-heal in combat from food besides stated consumable effect. Consumables categorized by shared cooldown independent of slots; potion heal and resource distinct, one food buff active, no stack food. Buff/debuff clear rules on death and scene loads defined server-side; avoid granting unintended in-combat cure of scripted puzzle/boss mechanics.
 
+Former Dodge-cost set bonuses are provisional Dash stamina-cost reductions, only if the chosen dash uses stamina. Confirm effect during mobility playtest; no free charge or new invulnerability.
+
 ## Armor set catalog — 9 sets, 45 parts
 | Code | Set | Tier / region / unlock | Source and look | Role | 2-piece | 4-piece |
 | --- | --- | --- | --- | --- | --- | --- |
 | GI | Guild Issue | Common / W01 / M01 | starter merchant / Guild; gear awal gratis yang tidak mensyaratkan quest opsional; kain krem, kulit cokelat, trim teal | starter | none | none |
 | TW | Tideforged | Common / W01 / M04 | B01 Tidebound Sentinel blueprint; basic gear sebelum M04 dari merchant; sandstone blue bronze dan kain teal | balanced | stamina regen +3% | guard stamina cost -5% |
-| RW | Roadwarden | Uncommon / W02 / M07 | B02 Hollow Tollkeeper blueprint; kain marun, plate kuningan ringan, motif rambu | mobility | ground run +2% | dodge stamina cost -5% |
+| RW | Roadwarden | Uncommon / W02 / M07 | B02 Hollow Tollkeeper blueprint; kain marun, plate kuningan ringan, motif rambu | mobility | ground movement +2% | dash stamina cost -5% |
 | HR | Heartroot | Rare / W03 / M10 | B03 Verdant Colossus blueprint; kayu hidup, lumut, kain lavender | sustain | max HP +3% | healing received +5% |
 | ES | Embersteel | Epic / W04 / M13 | B04 Furnace Warden blueprint; forge metal abu gelap, orange glow kecil, insulating fabric | posture | posture damage +3% | heavy stamina cost -5% |
 | MG | Mournguard | Epic / W06 / M20 | B06 Bell-Eater blueprint; obsidian bronze dengan amber memorial | defensive | stagger resistance +4% pada hit ringan | damage saat guard sah -3% relatif |
-| WW | Windweave | Legendary / W07 / M23 | B07 Windkeeper blueprint; kain layar biru putih, windglass | caster/mobile | focus regeneration +4% jika punya Focus | dodge stamina cost -6% |
+| WW | Windweave | Legendary / W07 / M23 | B07 Windkeeper blueprint; kain layar biru putih, windglass | caster/mobile | focus regeneration +4% jika punya Focus | dash stamina cost -6% |
 | SL | Stormlink | Legendary / W08 / M26 | B08 Tempest Conductor blueprint; copper conductors dan plate isolasi putih navy | skill | basic direct skill damage +3% | normal skill resource cost -5% |
 | WR | Remnant of the Free Way | Mythic / W05 / M16 | tambahan recipe armor setelah B05 via archive, tidak mengganti Warden's Remnant entitlement; kaca putih matte dan kompas terbuka, tidak memakai armor Avarn yang sama | endgame balanced | max HP +4% | stamina regen +5% |
 
@@ -104,7 +106,7 @@ The optional field boss reward existing name/cosmetic/material remains. New list
 | CON-02 | Seabreeze Tonic | Common | W01 | restore 15% max stamina selama 3s; 25s resource-category cooldown |
 | CON-03 | Saltwind Meal | Common | W01 | max stamina +3% 10min; food slot |
 | CON-04 | Courier's Stew | Uncommon | W02 | max HP +3% 10min; food slot |
-| CON-05 | Orchard Infusion | Uncommon | W02 | ground run +3% 8min; travel effect, tidak combat/flight |
+| CON-05 | Orchard Infusion | Uncommon | W02 | ground sprint +3% 8min; travel effect, tidak combat/flight |
 | CON-06 | Moonfern Salve | Rare | W03 | heal 25% max HP selama 4s; 25s healing-category cooldown |
 | CON-07 | Spore Antidote | Rare | W03 | hapus 1 poison common/elite non-scripted; 30s cleanse category |
 | CON-08 | Briar Focus Tea | Rare | W03 | recover focus 15% jika punya Focus; 25s resource category |

@@ -40,7 +40,7 @@ ID M14–17 tetap final agar referensi lama aman. Urutan tampil UI gunakan story
 - **Combat & eksplorasi:** demo dummy opsional di Yard; tidak menunda registrasi dengan tutorial yang panjang.
 
 ### M02 — The First Step | Rowan (N02)
-- **Mulai:** Training Yard SAFE; latihan light/heavy, dodge, block/parry jika senjata mendukung. Rowan memperagakan winding up dengan dummy. Masuk Saltwind Shore, kalahkan dua Sandscuttler, inspeksi Broken Pier; lihat tag kapal Elin tetapi belum tahu siapa.
+- **Mulai:** Training Yard SAFE; latihan light/heavy, dash, block/parry jika senjata mendukung. Rowan memperagakan winding up dengan dummy. Masuk Saltwind Shore, kalahkan dua Sandscuttler, inspeksi Broken Pier; lihat tag kapal Elin tetapi belum tahu siapa.
 - Rowan: "Lawan yang kuat itu bukan alasan untuk menyerang lebih dulu. Coba baca gerakannya."
   - "Aku akan berlatih sampai bisa." → "Bagus. Cepat itu hadiah dari latihan, bukan dari panik."
   - "Kalau aku gagal?" → "Bangun lagi. Itulah gunanya halaman latihan."
@@ -250,7 +250,7 @@ ID M14–17 tetap final agar referensi lama aman. Urutan tampil UI gunakan story
   - "Kekuatanmu bukan alasan untuk menguasai semua orang." → "Ketika kekacauan datang, mereka semua akan memohon padaku."
   - "Aku akan menghentikanmu." → "Datanglah. Mari lihat apakah gelar petualang itu lebih dari sebuah lambang."
 - **Final legendary boss B05 — Avarn, the First Warden (combat langsung 3 fase):**
-  1. Legendary Duel — Avarn menggunakan bilah Terminus, tebasan bertahap, feint/guard, lunge, parry/dodge/recovery. Pemain harus menembus pertahanannya.
+  1. Legendary Duel — Avarn menggunakan bilah Terminus, tebasan bertahap, feint/guard, lunge, parry/dash/recovery. Pemain harus menembus pertahanannya.
   2. Sovereign of Roads — kekuatan Starway menghasilkan lane cuts, perpindahan yang terlihat, echo tebasan tertunda, crown pulse; relay menjamin ada safe gap dan membuka recovery, bukan menang otomatis. 
   3. The Crown Falls — Avarn memecahkan mahkota dan menyatukan daya ke bilah; fast duel terukur, overhead finisher telegraph dan long recovery. Skill pemain menentukan hasil. Tidak ada wajib perfect parry, QTE, atau puzzle pengganti pertarungan.
 - **Final defeat:** Avarn tersungkur, tidak mampu merebut junction yang energinya sudah tersebar. Ia berkata, "Kau akan kehilangan seseorang lagi. Lalu kau akan mengerti." 

@@ -24,7 +24,7 @@
       "chainSec": 2.5,
       "heavy": "Forward Cleave; charge ringan, tebas satu arah",
       "heavyCoeff": 1.25,
-      "guard": "weapon parry dan block lemah; dodge",
+      "guard": "weapon parry dan block lemah; dash",
       "unique": "Flow: satu langkah directional setelah finisher yang sukses; tidak menambah i-frame atau free attack",
       "skills": [
         [
@@ -94,7 +94,7 @@
         "Lantern Vow",
         "dua tebasan protektif lalu tusukan cahaya; target bisa keluar dari jangkauan"
       ],
-      "counter": "musuh flanking, heavy unblockable; dodge tetap perlu",
+      "counter": "musuh flanking, heavy unblockable; dash tetap perlu",
       "profile": [
         4,
         5,
@@ -174,7 +174,7 @@
       "chainSec": 2.15,
       "heavy": "Twin Pierce; kedua bilah masuk satu strike registry",
       "heavyCoeff": 0.95,
-      "guard": "dodge/deflect singkat; tidak block kontinu",
+      "guard": "dash/deflect singkat; tidak block kontinu",
       "unique": "Tempo: setiap 3 strike valid tanpa miss memberi langkah lincah berikutnya, tidak tambah proc rate",
       "skills": [
         [
@@ -374,8 +374,8 @@
       "chainSec": 2.2,
       "heavy": "Crescent Heel; wind-up terlihat lalu tendangan berat; recovery tidak bisa dihapus",
       "heavyCoeff": 1.12,
-      "guard": "timed forearm deflect/parry jika window sah; weak block, global dodge; no permanent i-frames",
-      "unique": "Footwork: perfect dodge atau chain finisher valid memberi 1 Flow token max 1 selama 4s. Gunakan untuk directional recovery step pendek setelah langkah yang diizinkan, tidak memberi i-frame/damage/cancel active strike, cooldown 6s; no teleport/no stacking",
+      "guard": "timed forearm deflect/parry jika window sah; weak block, global dash; no permanent i-frames",
+      "unique": "Footwork: perfect parry atau chain finisher valid memberi 1 Flow token max 1 selama 4s. Gunakan untuk directional recovery step pendek setelah langkah yang diizinkan, tidak memberi i-frame/damage/cancel active strike, cooldown 6s; no teleport/no stacking",
       "skills": [
         [
           "Swift Crossing",
@@ -394,7 +394,7 @@
         "Four Winds Form",
         "rangkaian singkat hand-foot original dengan finisher spinning kick dan impact ring lokal; target boleh keluar, bukan grab/cutscene lock; no rune proc"
       ],
-      "counter": "range pendek, armor berat dan crowd flanking; tidak bisa mengunci lawan dengan hitstun; gunakan spacing, dodge, punish",
+      "counter": "range pendek, armor berat dan crowd flanking; tidak bisa mengunci lawan dengan hitstun; gunakan spacing, dash, punish",
       "profile": [
         5,
         2,
@@ -451,7 +451,7 @@
       "chainSec": 2.9,
       "heavy": "Extended Sweep; arc luas, recovery setelah tarik",
       "heavyCoeff": 1.35,
-      "guard": "deflect ringan, dodge utama",
+      "guard": "deflect ringan, dash utama",
       "unique": "Tension: posisi bilah extended/retracted mengubah move legal; tarik kembali sebelum heavy kedua",
       "skills": [
         [
@@ -499,7 +499,7 @@
       "chainSec": 3,
       "heavy": "Crescent Reap; sapuan lebar, wind-up terbaca",
       "heavyCoeff": 1.5,
-      "guard": "dodge; deflect shaft terbatas",
+      "guard": "dash; deflect shaft terbatas",
       "unique": "Arc coverage: jumlah target per swing dibatasi 4; bonus posture bila edge kena, tidak mendobel damage",
       "skills": [
         [
@@ -547,7 +547,7 @@
       "chainSec": 2.8,
       "heavy": "Full Draw; charge, projectile server sweeps",
       "heavyCoeff": 1.55,
-      "guard": "tidak parry; dodge/mobile re-position",
+      "guard": "tidak parry; dash/mobile re-position",
       "unique": "Draw: hold membuka penetrasi posture (bukan melewati tembok); release awal legal tapi damage lebih rendah",
       "skills": [
         [
@@ -595,8 +595,8 @@
       "chainSec": 2.1,
       "heavy": "Measured Shot; charge satu tembakan ber-posture sedang dan recovery jelas",
       "heavyCoeff": 1.35,
-      "guard": "dodge dan spacing; no block/parry requirement, no automatic ranged parry",
-      "unique": "Six charged shots max (fictional gameplay resource). Setiap direct basic/heavy menghabiskan 1. Manual reload 1.8s, tidak auto refill saat swap; commit setelah recovery. Reload interrupted by valid dodge/hit keeps previous ammo, no partial duplicate. No real-world ammo crafting or paid ammo. 2 chains × 2.1s + reload 1.8s = 6s total.",
+      "guard": "dash dan spacing; no block/parry requirement, no automatic ranged parry",
+      "unique": "Six charged shots max (fictional gameplay resource). Setiap direct basic/heavy menghabiskan 1. Manual reload 1.8s, tidak auto refill saat swap; commit setelah recovery. Reload interrupted by valid dash/hit keeps previous ammo, no partial duplicate. No real-world ammo crafting or paid ammo. 2 chains × 2.1s + reload 1.8s = 6s total.",
       "skills": [
         [
           "Copper Step",
@@ -613,7 +613,7 @@
       ],
       "ultimate": [
         "Last Meridian",
-        "two bounded cinematic shots with telegraph and recovery, cost 2 charges + normal ultimate gauge, no rune proc and no dodge-lock on target"
+        "two bounded cinematic shots with telegraph and recovery, cost 2 charges + normal ultimate gauge, no rune proc and no movement-lock on target"
       ],
       "counter": "reload openings, shorter range than Bow, direct hit line-of-sight, no wall penetration, short target pressure and crowd",
       "profile": [
@@ -661,7 +661,7 @@
       "chainSec": 2.6,
       "heavy": "Focused Inscription; charge bolt tunggal, interruption risk",
       "heavyCoeff": 1.35,
-      "guard": "dodge + selected ward; no physical parry; boss punish windows remain reachable",
+      "guard": "dash + selected ward; no physical parry; boss punish windows remain reachable",
       "unique": "Ink/Focus 100 shared; 3 slotted spells + 1 ultimate; regen 10/s setelah 1.2s tanpa cast berbayar; max 2 active marks, no stacked library or extra rune proc",
       "skills": [
         [
