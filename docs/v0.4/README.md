@@ -19,6 +19,6 @@
 - [Combat & Exploration](../v0.3/COMBAT_EXPLORATION.md) — gameplay loop, action feel, puzzle/investigation.
 - [Story Walkthrough](../v0.3/STORY_WALKTHROUGH.md), [NPC Dialogues](../v0.3/NPC_DIALOGUES.md), [Side Quest Catalog](../v0.3/SIDE_QUESTS.md) — objective IDs, data NPC, quest definitions dan flags; v0.4 menambah scene dialogue dan delivery, tidak mengubah progression.
 
-Versi v0.4 adalah desain terbaru pada branch review historis `design/v0.2-story-review`, dengan v0.3 dan v0.2 tetap tersimpan. Branch main belum dimutasi. Target P0/P1 tetap satu arena lalu W01 Luminara, 2 senjata, E101–103, D01 B01, M01–M04. Random encounters P1 hanya RE01/RE02 setelah vertical slice stabil; RE03 opsional polish. Semua yang lain roadmap.
+Versi v0.4 adalah desain naratif canonical pada branch review historis `design/v0.2-story-review`, dengan v0.3 dan v0.2 tetap tersimpan. Branch main belum dimutasi. Target P0/P1 tetap satu arena lalu W01 Luminara, 2 senjata (Sword dan Grimoire sesuai [v0.6](../v0.6/README.md)), E101–103, D01 B01, M01–M04. Random encounters P1 hanya RE01/RE02 setelah vertical slice stabil; RE03 opsional polish. Semua yang lain roadmap.
 
 **Prinsip:** pemain tidak harus membaca repo, tidak harus memakai narrator voiceover, tidak perlu menyelesaikan optional event, dan tidak akan kehilangan ending karena dialog skip atau menolak permintaan bantuan. Lore yang dibutuhkan diketahui melalui main gameplay dan journal otomatis.
