@@ -35,7 +35,11 @@
 
 Setiap perubahan desain sebaiknya memperbarui ID wilayah/NPC/quest terkait dan status scope. Tidak perlu membangun semua konten sebelum menguji apakah loop inti menyenangkan.
 
-## Draft terbaru: v0.3 — Combat & Exploration
+## Draft terbaru: v0.4 — Story Inside the Game
+
+[Baca screenplay naratif dan sistem encounter v0.4](docs/v0.4/README.md): 26 main mission, cerita 16 boss yang muncul dalam gameplay, 20 side quest narrative scenes, 24 random encounter opsional. Mekanik combat v0.3 tetap canonical; v0.4 menambah delivery cerita.
+
+## v0.3 — Combat & Exploration (fondasi mekanik)
 
 [Baca desain terbaru Arcane Vale v0.3](docs/v0.3/README.md), dengan fokus eksplorasi/combat, 56 encounter design profiles, dan Avarn sebagai legendary final boss. Versi v0.2 tetap sebagai histori; jangan gunakan versi sebelumnya jika berbeda dengan v0.3.
 
