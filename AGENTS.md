@@ -4,7 +4,7 @@
 ## Required reading by task
 - [Game Design Document](docs/GDD.md), [Production Roadmap](docs/production/ROADMAP.md) and [Design Audit](docs/production/DESIGN_AUDIT.md).
 - World: [atlas and visual maps](docs/world/README.md), [layout JSON](data/world/layout_data.json). World IDs stable; normalized coordinates are schematic, not Roblox studs. Do not trace concept art literally. 
-- Combat/AI: [Combat](docs/combat/README.md), including prototype action states and enemy/boss rules.
+- Combat/AI: [Combat](docs/combat/README.md), including [Control Map](docs/combat/CONTROL_MAP.md), [input binding data](data/combat/input_bindings.json), prototype action states and enemy/boss rules. Do not infer new keybindings independently.
 - Story: [Story](docs/story/README.md), use quest IDs and screenplay together; preserve all canonical choices, flags and emotional ending.
 - Equipment: [Items](docs/items/README.md) and [data/items](data/items/README.md). Exactly 13 no-rarity weapons including Fist and Revolver; Grimoire only magic. 24 fixed-affinity runes; no tier ladder/Staff/weapon rarity. One base model/moveset per family, one shared RuneResolver and VFX template/preset system. Read [modular integration](docs/items/MODULAR_INTEGRATION.md) and [owner audit](docs/builder-handbook/08-RUNE-REUSE-DAN-AUDIT.md).
 - RPG/UI/save: [RPG Systems](docs/systems/RPG_SYSTEMS.md), [player experience and save](docs/systems/PLAYER_UI_AND_SAVE.md).

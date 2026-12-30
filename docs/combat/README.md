@@ -7,7 +7,8 @@ Combat adalah pengalaman inti. Pemain bebas memakai gaya senjata, membaca telegr
 | Dokumen | Kegunaan |
 |---|---|
 | [Core combat & exploration](COMBAT_EXPLORATION.md) | Loop, game feel, pacing, puzzle, investigasi, encounter |
-| [Prototype combat specification](COMBAT_SPEC.md) | Input, action states, timing/tuning awal, hit, parry, dash, skill/ultimate |
+| [Control Map — keyboard & mouse](CONTROL_MAP.md) | Default hotkey, movement, combat slots, HUD, input context dan rebind |
+| [Prototype combat specification](COMBAT_SPEC.md) | Action states, timing/tuning awal, hit, parry, dash, skill/ultimate |
 | [Bestiary](BESTIARY.md) | 32 common + 8 elite: visual, habitat, serangan, counter, reward |
 | [Boss encounters](BOSS_ENCOUNTERS.md) | 8 dungeon boss + 8 field boss: lore, fisik, arena, fase |
 | [AI implementation specification](AI_SPEC.md) | AI reusable, response, attack selection, phase, fairness, data |

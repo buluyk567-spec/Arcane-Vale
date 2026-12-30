@@ -1,9 +1,9 @@
 # Player experience, UI, save and co-op
 
-[Combat controls](../combat/COMBAT_SPEC.md) · [Narrative delivery](../story/IN_GAME_NARRATIVE_DELIVERY.md) · [Roadmap](../production/ROADMAP.md)
+[Control Map](../combat/CONTROL_MAP.md) · [Combat spec](../combat/COMBAT_SPEC.md) · [Narrative delivery](../story/IN_GAME_NARRATIVE_DELIVERY.md) · [Roadmap](../production/ROADMAP.md)
 
 ## Interface information architecture (draft, original design)
-- Explore HUD: health/stamina bottom left, Focus if equipped Grimoire; one weapon and equipped rune indicator; 3 skill + ultimate cooldown row; objective tracker right; interact/context prompt; compact compass with destination/POI and no early spoiler. Boss health/posture at top only during encounter, clear telegraph and parry/dodge feedback; readable on phone with larger hit area. Avoid full-screen effects over cues.
+- Explore HUD: health/stamina bottom left, Focus if equipped Grimoire; one weapon and equipped rune indicator; 3 skill + ultimate cooldown row with resolved keybinds (not hard-coded labels); objective tracker right; interact/context prompt; compact compass with destination/POI and no early spoiler. Boss health/posture at top only during encounter, clear telegraph and parry/dodge feedback; readable on phone with larger hit area. Avoid full-screen effects over cues.
 - Inventory tabs: weapon, rune, armor/accessories, wings, materials and consumables. Neutral weapon preview + equip rune/stat/VFX preview without extra variant item. Locked content shows requirement only if relevant and unlocked build milestone. Confirm craft price and output; cannot equip invalid ownership/zone. 
 - Journal: main objective WHY/WHERE/NEXT, side/job/encounter status, discovered region map, boss lore, clues/letters, completed scenes replay if permitted. Essential information automatically unlocked even if cutscene skipped.
 - Dialogue: portrait/name text, 1–3 choices with actual different response, back/close, contextual quest list/services, skip for nonessential, no repeated full battle intro on retry.

@@ -5,26 +5,15 @@
 **Usulan tuning P0, bukan frame data final.** Sword dan Grimoire saja. Semua weapon P=100 sebagai unit balancing. Setiap timing, angka HP, damage, resource dan key binding harus diuji dengan avatar aktual, bukan dijanjikan sebelum playtest.
 
 ## Input dan kamera
-| Aksi | PC usulan | Touch/controller |
-|---|---|---|
-| Move / aim | WASD / mouse, third person; shift-lock-like camera otomasi saat combat, toggle saat eksplorasi | stick virtual / right stick |
-| Light / Heavy | LMB / RMB | dua aksi terpisah |
-| Guard/parry atau ward | F hold/tap sesuai weapon | context defense |
-| Dodge/dash | Shift + arah (ground), bila arah kosong backstep; sprint hold Ctrl saat di luar combat | dodge/sprint context |
-| Lock-on | Q toggle, pilih target sah | lock toggle |
-| Skill 1–3 / Ultimate | 1,2,3 / R | empat tombol |
-| Interact / inventory / journal | E / I / J | context, menu |
-| Wings | G deploy; Space ascend, Ctrl descend, Shift boost airborne | flight context |
-
-Input dapat dikonfigurasi; jangan Shift-lock dan dash rebut tombol. Input mode state yang berwenang menangani prioritas input; saat cinematic, dialogue atau mount/flight, hanya izin context actions. Seluruh game dapat dimainkan tanpa lock-on. Grimoire menggunakan ward/evade, tidak mendapat physical parry; Sword menahan guard ringan/precision parry. Skill Ward memakai Focus dan cooldown yang sama, bukan tombol gratis tambahan.
+Default PC lengkap dan mode rules: [Control Map](CONTROL_MAP.md) · [Input binding JSON](../../data/combat/input_bindings.json). **Dash (Left Shift)** adalah mobilitas tanpa i-frame otomatis; **Dodge (C)** adalah evade dengan finite i-frame. Jangan menggabungkan keduanya. Custom combat camera shift-lock-like otomatis saat combat, V toggle saat eksplorasi; Q lock-on opsional. Grimoire tidak mendapat physical parry/guard gratis: ward hanya melalui slot skill aktif. Semua binding masih draft untuk playtest, bukan runtime.
 
 ## State dan pipeline
-- Grounded Free → Windup → Active → Recovery → Free; Block/Parry, Dodge, Casting, Staggered, Dead, Interacting, Cinematic, Mounted/Flying (later) sebagai states eksklusif sesuai action rules. Satu action ID; combo queue satu input dengan expiry; tidak ada state lock permanen.
+- Grounded Free → Windup → Active → Recovery → Free; Block/Parry, Dash, Dodge, Casting, Staggered, Dead, Interacting, Cinematic, Mounted/Flying (later) sebagai states eksklusif sesuai action rules. Satu action ID; combo queue satu input dengan expiry; tidak ada state lock permanen.
 - Cancel hanya di window yang didefinisikan. Default tidak cancel active; dodge cancel recovery akhir bila sah; stagger/death/cutscene/travel invalidate timer dan hitbox, clear input buffer, restore control. Perfect parry terhadap parryable move menginterupsi musuh dan membuka finite punish.
 - Client menampilkan anticipation dan visual responsif, server validasi action, equipped ID, stamina/Focus, time/range/LOS/hit registry/cooldown, applies damage, posture and rune proc; render client dari event validated. One strike/target per action, kecuali explicit multi-hit definition. Server tidak menerima arbitrary target/damage. Jangan menciptakan hitbox part permanen per swing.
 - Damage hipotesis = P × coefficient × defense factor; formula defense dan bonus cap [Equipment](../items/EQUIPMENT_AND_LOOT.md). P=100 adalah unit angka tuning, bisa dikalikan satu scalar global setelah uji. No rune effect changes base animation/move coefficients.
 - Posture terpisah HP, serangan heavy dan perfect parry lebih efektif; meter turun di luar pressure; break hanya sekali per window, musuh tidak perma-stun. Unblockable cue bentuk+audio; dodge menjamin alternatif tanpa parry.
-- Sprint/dash bukan teleport; periksa dinding/ledges/zone. Latency compensation bounded, jangan percaya waktu dari client tanpa envelope. Hitstop dan slow-mo hanya feedback lokal, tidak mengubah waktu server atau pemain lain. 
+- Sprint/dash/dodge bukan teleport; periksa dinding/ledges/zone. Latency compensation bounded, jangan percaya waktu dari client tanpa envelope. Hitstop dan slow-mo hanya feedback lokal, tidak mengubah waktu server atau pemain lain. 
 
 ## Move sheet P0
 Per-move fields: ActionId, supportedWeapon, input, state, startup, active, recovery, buffer/cancel gate, hitbox type & relative anchors, coeff, resource, posture delta, flags (parryable/blockable), hit count cap, range, LOS, marker names, animation asset ref (later), SFX/VFX cue (later). Semua phase diukur dari animasi final tetapi server tetap authority.

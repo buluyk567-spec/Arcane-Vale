@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "status": "draft PC keyboard/mouse defaults; design only, not runtime or playtested",
+  "sourceDoc": "docs/combat/CONTROL_MAP.md",
+  "bindings": [
+    {
+      "id": "Move",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ],
+      "trigger": "axis",
+      "contexts": [
+        "exploration",
+        "combat"
+      ],
+      "phase": "P0",
+      "note": "W forward, A left, S backward, D right; hold for continuous movement, camera-relative."
+    },
+    {
+      "id": "CameraLook",
+      "keys": [
+        "MouseDelta"
+      ],
+      "trigger": "axis",
+      "contexts": [
+        "exploration",
+        "combat",
+        "flight"
+      ],
+      "phase": "P0",
+      "note": "Third-person camera; custom combat orientation."
+    },
+    {
+      "id": "WalkModifier",
+      "keys": [
+        "LeftAlt"
+      ],
+      "trigger": "hold",
+      "contexts": [
+        "exploration",
+        "combat"
+      ],
+      "phase": "P0",
+      "note": "Walk when movement is held; default movement is run."
+    },
+    {
+      "id": "Sprint",
+      "keys": [
+        "LeftControl"
+      ],
+      "trigger": "hold",
+      "contexts": [
+        "exploration"
+      ],
+      "phase": "P0",
+      "note": "Sprint only outside combat, while moving and legal."
+    },
+    {
+      "id": "Jump",
+      "keys": [
+        "Space"
+      ],
+      "trigger": "press",
+      "contexts": [
+        "exploration",
+        "combat"
+      ],
+      "phase": "P0"
+    },
+    {
+      "id": "Dash",
+      "keys": [
+        "LeftShift"
+      ],
+      "trigger": "press",
+      "contexts": [
+        "exploration",
+        "combat"
+      ],
+      "phase": "P0",
+      "note": "Direction from movement input, forward if neutral; quick mobility, no automatic i-frames."
+    },
+    {
+      "id": "Dodge",
+      "keys": [
+        "C"
+      ],
+      "trigger": "press",
+      "contexts": [
+        "exploration",
+        "combat"
+      ],
+      "phase": "P0",
+      "note": "Direction from movement input, backstep if neutral; finite i-frames per combat tuning."
+    },
+    {
+      "id": "CombatCameraToggle",
+      "keys": [
+        "V"
+      ],
+      "trigger": "toggle",
+      "contexts": [
+        "exploration"
+      ],
+      "phase": "P0",
+      "note": "Custom shift-lock-like view only in exploration; combat view activates automatically."
+    },
+    {
+      "id": "LockOn",
+      "keys": [
+        "Q"
+      ],
+      "trigger": "toggle",
+      "contexts": [
+        "exploration",
+        "combat"
+      ],
+      "phase": "P0",
+      "note": "Only when a valid target exists; optional."
+    },
+    {
+      "id": "LightAttack",
+      "keys": [
+        "MouseButton1"
+      ],
+      "trigger": "press",
+      "contexts": [
+        "exploration",
+        "combat"
+      ],
+      "phase": "P0",
+      "note": "Chain input, legal weapon readiness and combat gates."
+    },
+    {
+      "id": "HeavyAttack",
+      "keys": [
+        "MouseButton2"
+      ],
+      "trigger": "pressOrHoldIfSupported",
+      "contexts": [
+        "exploration",
+        "combat"
+      ],
+      "phase": "P0",
+      "note": "Heavy / charge only if the weapon supports it."
+    },
+    {
+      "id": "Defense",
+      "keys": [
+        "F"
+      ],
+      "trigger": "pressThenHoldIfSupported",
+      "contexts": [
+        "exploration",
+        "combat"
+      ],
+      "phase": "P0",
+      "note": "Press for a weapon's timed parry/deflect if supported; hold for guard if supported. No physical parry on Grimoire."
+    },
+    {
+      "id": "Skill1",
+      "keys": [
+        "One"
+      ],
+      "trigger": "press",
+      "contexts": [
+        "exploration",
+        "combat"
+      ],
+      "phase": "P0"
+    },
+    {
+      "id": "Skill2",
+      "keys": [
+        "Two"
+      ],
+      "trigger": "press",
+      "contexts": [
+        "exploration",
+        "combat"
+      ],
+      "phase": "P0"
+    },
+    {
+      "id": "Skill3",
+      "keys": [
+        "Three"
+      ],
+      "trigger": "press",
+      "contexts": [
+        "exploration",
+        "combat"
+      ],
+      "phase": "P0"
+    },
+    {
+      "id": "Ultimate",
+      "keys": [
+        "R"
+      ],
+      "trigger": "press",
+      "contexts": [
+        "exploration",
+        "combat"
+      ],
+      "phase": "P0"
+    },
+    {
+      "id": "Interact",
+      "keys": [
+        "E"
+      ],
+      "trigger": "press",
+      "contexts": [
+        "exploration"
+      ],
+      "phase": "P1",
+      "note": "NPC, loot, door, terminal, transport; only current valid prompt."
+    },
+    {
+      "id": "Inventory",
+      "keys": [
+        "I"
+      ],
+      "trigger": "toggle",
+      "contexts": [
+        "exploration",
+        "combat"
+      ],
+      "phase": "P0.5",
+      "note": "Only open when context allows; does not pause the server."
+    },
+    {
+      "id": "Journal",
+      "keys": [
+        "J"
+      ],
+      "trigger": "toggle",
+      "contexts": [
+        "exploration",
+        "combat"
+      ],
+      "phase": "P1"
+    },
+    {
+      "id": "Map",
+      "keys": [
+        "M"
+      ],
+      "trigger": "toggle",
+      "contexts": [
+        "exploration",
+        "combat"
+      ],
+      "phase": "P1",
+      "note": "Open discovered map section of journal."
+    },
+    {
+      "id": "Reload",
+      "keys": [
+        "T"
+      ],
+      "trigger": "press",
+      "contexts": [
+        "exploration",
+        "combat"
+      ],
+      "phase": "later",
+      "note": "Revolver only if approved; do not override Ultimate R."
+    },
+    {
+      "id": "WingToggle",
+      "keys": [
+        "G"
+      ],
+      "trigger": "toggle",
+      "contexts": [
+        "exploration",
+        "flight"
+      ],
+      "phase": "later",
+      "note": "After M04 and only permitted flight context."
+    },
+    {
+      "id": "FlightMove",
+      "keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ],
+      "trigger": "axis",
+      "contexts": [
+        "flight"
+      ],
+      "phase": "later"
+    },
+    {
+      "id": "FlightAscend",
+      "keys": [
+        "Space"
+      ],
+      "trigger": "hold",
+      "contexts": [
+        "flight"
+      ],
+      "phase": "later"
+    },
+    {
+      "id": "FlightDescend",
+      "keys": [
+        "LeftControl"
+      ],
+      "trigger": "hold",
+      "contexts": [
+        "flight"
+      ],
+      "phase": "later"
+    },
+    {
+      "id": "FlightBoost",
+      "keys": [
+        "LeftShift"
+      ],
+      "trigger": "hold",
+      "contexts": [
+        "flight"
+      ],
+      "phase": "later"
+    }
+  ],
+  "contextRules": [
+    "Input action and semantic action ID are distinct from device keys.",
+    "Only active context may dispatch actions; cinematic/dialogue/menu/text input suppress gameplay actions, death/respawn clears held and buffered inputs.",
+    "Flight context replaces ground bindings; no attacks, dodge, or skills while flying.",
+    "Honor rebind conflicts within overlapping contexts; render actual resolved bindings in HUD.",
+    "P0 is Sword and Grimoire only. Future bindings are reserved design defaults, not authorization to implement."
+  ],
+  "reservedSystemInputs": [
+    "Escape",
+    "Slash"
+  ]
+}

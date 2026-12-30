@@ -18,7 +18,8 @@ Arcane Vale adalah petualangan menjelajahi delapan wilayah, menguasai gaya berta
 | Combat, monster, boss AI dan game feel | [Combat & Enemy Design](docs/combat/README.md) |
 | Weapon, rune, grimoire, armor, sayap dan item | [Equipment & Rune](docs/items/README.md) |
 | Level/progres, ekonomi, profesi, housing dan postgame | [RPG Systems](docs/systems/RPG_SYSTEMS.md) |
-| HUD, kontrol, fitur online dan penyimpanan | [Player Experience & Save](docs/systems/PLAYER_UI_AND_SAVE.md) |
+| Default hotkey (PC) dan arahan sistem input | [Control Map](docs/combat/CONTROL_MAP.md) |
+| HUD, fitur online dan penyimpanan | [Player Experience & Save](docs/systems/PLAYER_UI_AND_SAVE.md) |
 | Urutan produksi, scope pertama dan test | [Development Roadmap](docs/production/ROADMAP.md) |
 | Hasil audit, keputusan sementara dan celah yang perlu diuji | [Design Audit](docs/production/DESIGN_AUDIT.md) |
 | Belajar cara mengarahkan Codex (khusus Indra) | [Builder Handbook](docs/builder-handbook/README.md) |
