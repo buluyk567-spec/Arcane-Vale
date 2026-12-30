@@ -1,0 +1,12 @@
+{
+  "status": "draft untested prototype tuning; not runtime or final frame data",
+  "weapons": ["WP-SW", "WP-TM"],
+  "sharedBasePower": 100,
+  "avatar": {"maxHP": 100, "staminaMax": 100, "walkStudsPerSec": 10, "runStudsPerSec": 16, "sprintStudsPerSec": 21, "staminaRegenPerSec": 18, "staminaRegenDelaySec": 0.8},
+  "dodge": {"startupSec": 0.12, "invulnerabilitySec": 0.18, "recoverySec": 0.27, "cooldownSec": 0.75, "staminaCost": 18},
+  "swordParry": {"windowSec": 0.18, "missRecoverySec": 0.30, "cooldownSec": 0.65},
+  "focus": {"max": 100, "regenPerSec": 10, "regenDelaySec": 1.2},
+  "combo": {"inputBufferSec": 0.18, "maxQueuedInputs": 1, "swordChainStepSec": [0.60, 0.60, 0.60, 0.70]},
+  "visualFeedback": {"localHitstopMillisRange": [40, 70], "reducedFlashAndShakeOption": true},
+  "rules": ["no physical parry for Grimoire", "server validates action/damage", "no global slow motion", "no mandatory rune", "tune character and enemy HP/scalar in actual combat lab"]
+}

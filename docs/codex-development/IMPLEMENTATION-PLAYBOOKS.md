@@ -5,7 +5,7 @@ Read applicable official API references during implementation. This is an **arch
 
 ## 0. Preflight and build report
 1. Identify target branch, current commit, requested feature, place, existing code modules/assets, and user-approved scope. Inspect Studio only if connected to the intended place; never claim a tool or installed asset exists without observing it.
-2. Read relevant v0.3 mechanic and v0.4 scene, plus relevant catalog source IDs. Start with official docs and current best-practice guidance (F01–F09). If the API is beta or deprecated, check status/availability.
+2. Read relevant combat mechanic and screenplay scene, plus relevant catalog source IDs. Start with official docs and current best-practice guidance (F01–F09). If the API is beta or deprecated, check status/availability.
 3. Write a plan and test matrix. Choose minimal prototype, shared contracts, data/config changes and cleanup behavior. Do not scaffold every future system.
 4. Implement, test, inspect actual output/log/screenshots, tune in small iterations. Reuse existing project modules where appropriate.
 5. Report actual changes, paths, commit/revision, how to reproduce, observed test results, performance measurements, pending tests and follow-up; do not state gameplay is verified if Studio playtesting was not possible.
@@ -47,7 +47,7 @@ For each move: canonical boss/move ID, animation brief, wind-up cue, range/shape
 
 Baseline duelist experiment: use neutral/legal-state parry with a configurable reaction delay, finite defensive chance/score and cooldown. During active/ordinary recovery, parry forbidden unless a deliberately designed and telegraphed special cancel is explicitly approved. A successful player perfect parry interrupts a parryable move; stagger opens a finite punish window. Add branching combo with cap and required recovery. A failed parry or heavy miss provides a readable opportunity.
 
-Phase thresholds: record pending transition on server, wait for a safe transition or implement clearly documented exception, trigger once, clear old hitboxes/timers, apply new move pool; never loop in transition lock. Narrative cues follow v0.4, not replace combat.
+Phase thresholds: record pending transition on server, wait for a safe transition or implement clearly documented exception, trigger once, clear old hitboxes/timers, apply new move pool; never loop in transition lock. Narrative cues follow , not replace combat.
 
 ### Tests
 - Close, far, LOS blocked, target dead/removed, outside leash; reset to stable idle.
@@ -89,10 +89,10 @@ States Docked → Boarding → Transit → Arrival → Docked. Path points, dura
 Skeleton deforms at extreme pose; weapon grip/contact correct; all markers fire once; interrupted/looped animations do not leave stale hitboxes or effects; lower-quality settings remain readable. Test one complete weapon pipeline before batch import.
 
 ## 6. NPC, dialogue, quest, cutscene, encounter (N01–N07, F06, P)
-Data-driven definitions keyed by actual v0.3/v0.4 IDs. Dialog node text/choice/response/condition, quest start/active/objective/completed/reward and prerequisite flags, encounter offer/accept/ignore/active/outcome/cleanup. Servers validate proximity, quest state and reward conditions; dialogue UI renders alternatives, not authority.
+Data-driven definitions keyed by canonical IDs. Dialog node text/choice/response/condition, quest start/active/objective/completed/reward and prerequisite flags, encounter offer/accept/ignore/active/outcome/cleanup. Servers validate proximity, quest state and reward conditions; dialogue UI renders alternatives, not authority.
 - One NPC → one quest objective → validated completion → feedback/journal/reward → persistence test. Skip/retry/respawn preserve state and don't duplicate claims.
 - Use encounter pool weights/eligibility/cap/cooldown; no collision with main quest, no mandatory optional events. Clear all summons/markers and avoid double payout in co-op. Respect RE01/RE02 P1 gating.
-- Cinematic scene definitions: trigger, participant, shot focal position/time, subtitle/dialog lines, local camera, scene action and authoritative quest milestone. Read v0.4 screenplay; lore goes into in-game journal even on skip; no need voice acting. Handle death/disconnect/failure, restore UI, control and camera. Do not make all co-op players watch individual scene unless design explicitly requires sync.
+- Cinematic scene definitions: trigger, participant, shot focal position/time, subtitle/dialog lines, local camera, scene action and authoritative quest milestone. Read the screenplay; lore goes into in-game journal even on skip; no need voice acting. Handle death/disconnect/failure, restore UI, control and camera. Do not make all co-op players watch individual scene unless design explicitly requires sync.
 - Puzzle/investigation: configure clues, interaction IDs, solve conditions, reset, hints, and progression flags. Keep design combat/exploration-first.
 
 ### Tests

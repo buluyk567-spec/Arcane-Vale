@@ -5,7 +5,7 @@ This guide complements the developer-owner's [Builder Handbook](../builder-handb
 
 ## Read in this order
 1. [AGENTS.md](../../AGENTS.md) — standing repo conventions and scope.
-2. [v0.3 combat & world design](../v0.3/README.md), [v0.4 story delivery](../v0.4/README.md); read only relevant linked specifications and preserve IDs.
+2. [combat & world design](../combat/README.md), [story delivery](../story/README.md); read only relevant linked specifications and preserve IDs.
 3. [Source catalog](REFERENCE-CATALOG.md) — external primary sources sorted by task; which concepts transfer and what not to copy.
 4. [Implementation playbooks](IMPLEMENTATION-PLAYBOOKS.md) — practical Roblox architecture, phased delivery, tests and failure handling.
 5. [Toolchain and working workflow](TOOLCHAIN-WORKFLOW.md) — Studio MCP, Script Sync/Rojo choice, Blender pipeline, optional validation tools.
@@ -36,9 +36,9 @@ Prefer the Markdown representation of a specific Creator Hub page (.md suffix fo
 | Agent/tool workflow | F, X | Confirm correct repo, place, sync and test capability |
 
 ## Scope
-Current design-only review branch retains P0/P1: arena first, W01 Luminara, 2 weapons, E101–103, D01 B01, M01–M04. RE01/RE02 only after core vertical slice is stable. Mounts, ships and additional biomes are reference material for later phases unless explicitly authorized. The final villain remains Avarn; retain the narrative designed in v0.4. Neither video talks nor examples grant permission to reproduce copyrighted content; adapt general game-development ideas into original designs.
+Current canonical design retains P0/P1: arena first, W01 Luminara, 2 weapons, E101–103, D01 B01, M01–M04. RE01/RE02 only after core vertical slice is stable. Mounts, ships and additional biomes are reference material for later phases unless explicitly authorized. The final villain remains Avarn; retain the narrative in Narrative Campaign. Neither video talks nor examples grant permission to reproduce copyrighted content; adapt general game-development ideas into original designs.
 
 **Reference audit:** links in the catalog were located using public documentation/search on 30 December 2026; external videos were identified from titles/descriptions (not frame-by-frame watched), and example projects/packages were not installed or executed. Refresh links and compatibility at use time.
 
-## Arcane Vale v0.6 rune reuse audit
-For all weapon/rune implementations read [Modular Integration](../v0.6/MODULAR_INTEGRATION.md) and [Owner audit](../builder-handbook/08-RUNE-REUSE-DAN-AUDIT.md), including shared definition change test and adapter-only additions; P0/P1 scope unchanged. Do not duplicate effects by weapon family.
+## Arcane Vale  rune reuse audit
+For all weapon/rune implementations read [Modular Integration](../items/MODULAR_INTEGRATION.md) and [Owner audit](../builder-handbook/08-RUNE-REUSE-DAN-AUDIT.md), including shared definition change test and adapter-only additions; P0/P1 scope unchanged. Do not duplicate effects by weapon family.

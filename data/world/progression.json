@@ -1,0 +1,339 @@
+{
+  "status": "canonical story order; travel implementation and anchors draft",
+  "regionOrder": [
+    "W01",
+    "W02",
+    "W03",
+    "W04",
+    "W06",
+    "W07",
+    "W08",
+    "W05"
+  ],
+  "regions": [
+    {
+      "regionId": "W01",
+      "chapter": 1,
+      "missionIds": [
+        "M01",
+        "M02",
+        "M03",
+        "M04"
+      ],
+      "unlockAfter": null,
+      "nextRegionId": "W02",
+      "completionFlag": "F01",
+      "travelMethod": "waystone"
+    },
+    {
+      "regionId": "W02",
+      "chapter": 2,
+      "missionIds": [
+        "M05",
+        "M06",
+        "M07"
+      ],
+      "unlockAfter": "M04",
+      "nextRegionId": "W03",
+      "completionFlag": "F02",
+      "travelMethod": "waystone"
+    },
+    {
+      "regionId": "W03",
+      "chapter": 3,
+      "missionIds": [
+        "M08",
+        "M09",
+        "M10"
+      ],
+      "unlockAfter": "M07",
+      "nextRegionId": "W04",
+      "completionFlag": "F03",
+      "travelMethod": "waystone"
+    },
+    {
+      "regionId": "W04",
+      "chapter": 4,
+      "missionIds": [
+        "M11",
+        "M12",
+        "M13"
+      ],
+      "unlockAfter": "M10",
+      "nextRegionId": "W06",
+      "completionFlag": "F04",
+      "travelMethod": "waystone"
+    },
+    {
+      "regionId": "W06",
+      "chapter": 5,
+      "missionIds": [
+        "M18",
+        "M19",
+        "M20"
+      ],
+      "unlockAfter": "M13",
+      "nextRegionId": "W07",
+      "completionFlag": "R06",
+      "travelMethod": "airship"
+    },
+    {
+      "regionId": "W07",
+      "chapter": 6,
+      "missionIds": [
+        "M21",
+        "M22",
+        "M23"
+      ],
+      "unlockAfter": "M20",
+      "nextRegionId": "W08",
+      "completionFlag": "R07",
+      "travelMethod": "airship"
+    },
+    {
+      "regionId": "W08",
+      "chapter": 7,
+      "missionIds": [
+        "M24",
+        "M25",
+        "M26"
+      ],
+      "unlockAfter": "M23",
+      "nextRegionId": "W05",
+      "completionFlag": "R08",
+      "travelMethod": "cloudCorridor"
+    },
+    {
+      "regionId": "W05",
+      "chapter": 8,
+      "missionIds": [
+        "M14",
+        "M15",
+        "M16",
+        "M17"
+      ],
+      "unlockAfter": "M26",
+      "nextRegionId": null,
+      "completionFlag": null,
+      "travelMethod": "postgame"
+    }
+  ],
+  "missions": [
+    {
+      "id": "M01",
+      "storyOrder": 1,
+      "regionId": "W01",
+      "previousQuestId": null,
+      "requiredStoryFlags": [],
+      "sceneId": "SC-01"
+    },
+    {
+      "id": "M02",
+      "storyOrder": 2,
+      "regionId": "W01",
+      "previousQuestId": "M01",
+      "requiredStoryFlags": [],
+      "sceneId": "SC-02"
+    },
+    {
+      "id": "M03",
+      "storyOrder": 3,
+      "regionId": "W01",
+      "previousQuestId": "M02",
+      "requiredStoryFlags": [],
+      "sceneId": "SC-03"
+    },
+    {
+      "id": "M04",
+      "storyOrder": 4,
+      "regionId": "W01",
+      "previousQuestId": "M03",
+      "requiredStoryFlags": [],
+      "sceneId": "SC-04"
+    },
+    {
+      "id": "M05",
+      "storyOrder": 5,
+      "regionId": "W02",
+      "previousQuestId": "M04",
+      "requiredStoryFlags": [],
+      "sceneId": "SC-05"
+    },
+    {
+      "id": "M06",
+      "storyOrder": 6,
+      "regionId": "W02",
+      "previousQuestId": "M05",
+      "requiredStoryFlags": [],
+      "sceneId": "SC-06"
+    },
+    {
+      "id": "M07",
+      "storyOrder": 7,
+      "regionId": "W02",
+      "previousQuestId": "M06",
+      "requiredStoryFlags": [],
+      "sceneId": "SC-07"
+    },
+    {
+      "id": "M08",
+      "storyOrder": 8,
+      "regionId": "W03",
+      "previousQuestId": "M07",
+      "requiredStoryFlags": [],
+      "sceneId": "SC-08"
+    },
+    {
+      "id": "M09",
+      "storyOrder": 9,
+      "regionId": "W03",
+      "previousQuestId": "M08",
+      "requiredStoryFlags": [],
+      "sceneId": "SC-09"
+    },
+    {
+      "id": "M10",
+      "storyOrder": 10,
+      "regionId": "W03",
+      "previousQuestId": "M09",
+      "requiredStoryFlags": [],
+      "sceneId": "SC-10"
+    },
+    {
+      "id": "M11",
+      "storyOrder": 11,
+      "regionId": "W04",
+      "previousQuestId": "M10",
+      "requiredStoryFlags": [],
+      "sceneId": "SC-11"
+    },
+    {
+      "id": "M12",
+      "storyOrder": 12,
+      "regionId": "W04",
+      "previousQuestId": "M11",
+      "requiredStoryFlags": [],
+      "sceneId": "SC-12"
+    },
+    {
+      "id": "M13",
+      "storyOrder": 13,
+      "regionId": "W04",
+      "previousQuestId": "M12",
+      "requiredStoryFlags": [],
+      "sceneId": "SC-13"
+    },
+    {
+      "id": "M18",
+      "storyOrder": 14,
+      "regionId": "W06",
+      "previousQuestId": "M13",
+      "requiredStoryFlags": [],
+      "sceneId": "SC-14"
+    },
+    {
+      "id": "M19",
+      "storyOrder": 15,
+      "regionId": "W06",
+      "previousQuestId": "M18",
+      "requiredStoryFlags": [],
+      "sceneId": "SC-15"
+    },
+    {
+      "id": "M20",
+      "storyOrder": 16,
+      "regionId": "W06",
+      "previousQuestId": "M19",
+      "requiredStoryFlags": [],
+      "sceneId": "SC-16"
+    },
+    {
+      "id": "M21",
+      "storyOrder": 17,
+      "regionId": "W07",
+      "previousQuestId": "M20",
+      "requiredStoryFlags": [],
+      "sceneId": "SC-17"
+    },
+    {
+      "id": "M22",
+      "storyOrder": 18,
+      "regionId": "W07",
+      "previousQuestId": "M21",
+      "requiredStoryFlags": [],
+      "sceneId": "SC-18"
+    },
+    {
+      "id": "M23",
+      "storyOrder": 19,
+      "regionId": "W07",
+      "previousQuestId": "M22",
+      "requiredStoryFlags": [],
+      "sceneId": "SC-19"
+    },
+    {
+      "id": "M24",
+      "storyOrder": 20,
+      "regionId": "W08",
+      "previousQuestId": "M23",
+      "requiredStoryFlags": [],
+      "sceneId": "SC-20"
+    },
+    {
+      "id": "M25",
+      "storyOrder": 21,
+      "regionId": "W08",
+      "previousQuestId": "M24",
+      "requiredStoryFlags": [],
+      "sceneId": "SC-21"
+    },
+    {
+      "id": "M26",
+      "storyOrder": 22,
+      "regionId": "W08",
+      "previousQuestId": "M25",
+      "requiredStoryFlags": [],
+      "sceneId": "SC-22"
+    },
+    {
+      "id": "M14",
+      "storyOrder": 23,
+      "regionId": "W05",
+      "previousQuestId": "M26",
+      "requiredStoryFlags": [],
+      "sceneId": "SC-23"
+    },
+    {
+      "id": "M15",
+      "storyOrder": 24,
+      "regionId": "W05",
+      "previousQuestId": "M14",
+      "requiredStoryFlags": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "R06",
+        "R07",
+        "R08"
+      ],
+      "sceneId": "SC-24"
+    },
+    {
+      "id": "M16",
+      "storyOrder": 25,
+      "regionId": "W05",
+      "previousQuestId": "M15",
+      "requiredStoryFlags": [],
+      "sceneId": "SC-25"
+    },
+    {
+      "id": "M17",
+      "storyOrder": 26,
+      "regionId": "W05",
+      "previousQuestId": "M16",
+      "requiredStoryFlags": [],
+      "sceneId": "SC-26"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 # 08 — Rune modular: cara memahami dan mengaudit hasil Codex
-[Kembali ke Builder Handbook](README.md) | [Spesifikasi modular v0.6](../v0.6/MODULAR_INTEGRATION.md)
+[Kembali ke Builder Handbook](README.md) | [Spesifikasi modular](../items/MODULAR_INTEGRATION.md)
 
 Panduan pribadi Indra. Tujuan bukan belajar coding mendalam, tetapi tahu apakah Codex membangun sistem sekali dan memasangkannya ke semua senjata, atau membuat sistem baru setiap kali. Desain ini belum ada implementasi atau playtest.
 
@@ -90,7 +90,7 @@ Contoh format bukti yang diminta, **bukan hasil aktual**:
 
 ## 6. Prompt yang bisa langsung kamu kasih Codex
 ```text
-Baca AGENTS.md, docs/v0.6/MODULAR_INTEGRATION.md dan docs/builder-handbook/08-RUNE-REUSE-DAN-AUDIT.md. Inspeksi repo/Studio terlebih dahulu. Buat/pertahankan satu authoritative RuneCatalog dan RuneResolver, shared status handler, cooldown per owner+affinity dan visual preset factory. Weapon hanya menyediakan config neutral, direct-hit event sah, visual attachment role. DILARANG membuat Rune script/mesh/prefab per kombinasi. Implementasi Fire dahulu pada Sword; integrasikan Fist (hand dan foot) dan Revolver (shot context) via adapter placeholder/neutral, bukan full combat production jika di luar scope. Jangan ubah original model, animasi, timing, hitbox atau base power oleh rune. 
+Baca AGENTS.md, docs/items/MODULAR_INTEGRATION.md dan docs/builder-handbook/08-RUNE-REUSE-DAN-AUDIT.md. Inspeksi repo/Studio terlebih dahulu. Buat/pertahankan satu authoritative RuneCatalog dan RuneResolver, shared status handler, cooldown per owner+affinity dan visual preset factory. Weapon hanya menyediakan config neutral, direct-hit event sah, visual attachment role. DILARANG membuat Rune script/mesh/prefab per kombinasi. Implementasi Fire dahulu pada Sword; integrasikan Fist (hand dan foot) dan Revolver (shot context) via adapter placeholder/neutral, bukan full combat production jika di luar scope. Jangan ubah original model, animasi, timing, hitbox atau base power oleh rune. 
 Buktikan reuse: tunjukkan module/preset source path, call graph, git diff dan hasil static scan special case. Lakukan change-once test Fire cooldown 11→17s hanya di isolated fixture, uji setiap adapter aktual dengan log timing, restore dan regression. Cek duplicate hit/multi-hit, swap cooldown, cast/projectile, cleanup dan no client authority. Jika akses Studio/asset belum tersedia tandai NOT RUN dan jelaskan langkah verifikasi manual. Jangan mengklaim model/playtest/publish yang belum terjadi. Jangan perluas scope P0/P1. 
 ```
 

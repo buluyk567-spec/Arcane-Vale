@@ -1,0 +1,15 @@
+# Original low-poly art and asset pipeline
+
+[World maps](README.md) · [Blender handbook](../builder-handbook/05-BLENDER-ANIMASI-VISUAL.md)
+
+## Starting kit for W01
+Coastal rock 3 shapes, terrain cliff face/ledge, pier beams/planks/rail, sandstone modular wall/window/door/roof/gable, awning, fishing net/crate/barrel, banner, sign, low-poly vegetation, Waystone and Lanternspire silhouette, dungeon stone/arch/pillar/valve. Reuse materials and meshes; avoid per-prop script/physics. Separate actual navigation collision from decorative surface. Budget is a proposal; profile device before choosing triangle/instance limit.
+- W02 field rows, timber roof, mill silhouette, bridge stone; W03 roots, tall canopy, mushrooms, waterfall; W04 rock/snow, copper rails and furnace; W06 rib/carapace fossil modules, obsidian memorial, amber lantern; W07 islands, sails, white clouds and bright flowers; W08 dark island shelves, copper grounding, shelters, rain; W05 white stone terraces, prism rings and observatory. Use original reference jpg plus exact locator map.
+- Lighting brief: W01 warm dawn/shimmer; W02 late gold/shadow lanes; W03 shafts through canopy with lavender accents; W04 cool sky/warm furnace windows; W06 muted violet haze/amber safe windows; W07 bright blue/cream cloud diffuse; W08 blue-gray storm controlled local pulses (no rapid flash); W05 violet/rose sunset, white reflections and gold/cyan ring. Never obscure enemy silhouettes and markers. In Studio choose actual Lighting settings and measure shadow/particle cost; avoid giant dynamic lights per particle.
+- Asset manifest fields: assetId internal, type, region/family, source/license/owner, local source path or Blender file, import ID, rig/attachments, material palette, collision policy, version, status and measured performance. Never claim imported asset exists until verified. Original concept art and maps are not Roblox runtime assets.
+
+## Character, weapon and effects
+Use shared avatar rig standard selected in P0 (R15 first; custom only if justified), one neutral model per 13 weapon categories. Define idle/walk/run/turn/jump/equip, actions, hit markers, parry/dodge/ward and skill/ult poses. Record direction, silhouette, timing and blade/contact paths; no direct copy of proprietary motions. Blender rig export test with one model and action before batch. Define NPC costume modular kit; enemy rigs grouped by locomotion, boss different silhouette; Cairnback is environmental scene prop.
+- Runes: generic anchor contract, idle/trail/proc templates, per-affinity color and shape, cap emission and distance cull, reduced flash. No 312 separate assets. 
+- Sound: original or authorized ambience per region, distinct combat hit/guard/parry/step/dash/cast/boss warning; adjust volume and optional music/FX slider. No protected song recreation. 
+- Cinematic: wide establishing shot, medium emotion, close clue object, return control; use actual scene trigger, short shots, skip and journal; no locked-camera combat unless explicit short spectacle with no unfair damage. Exact camera transforms/layout must be authored after greybox.

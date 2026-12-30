@@ -33,7 +33,7 @@ Ini bukan cerita game, bukan spesifikasi fitur wajib, dan bukan instruksi otomat
 - “Codex bilang sudah selesai, tapi masih bug”: **acceptance criteria, reproduction steps, regression, playtest, log** (bab 07).
 
 ## Konteks Arcane Vale
-Rujukan desain mekanik: [v0.3](../v0.3/README.md). Rujukan narasi terbaru: [v0.4](../v0.4/README.md). Handbook hanya menjelaskan metode, tidak menimpa kedua desain tersebut. Fokus awal tetap test arena dan W01 Luminara: 2 senjata, E101–103, D01 B01, M01–M04. Event RE01/RE02 baru sesudah vertical slice stabil. Fitur lanjutan merupakan bahan belajar, bukan pekerjaan yang wajib langsung dikerjakan atau bukti implementasi sudah ada.
+Rujukan desain mekanik: [Readme](../combat/README.md). Rujukan narasi terbaru: [Readme](../story/README.md). Handbook hanya menjelaskan metode, tidak menimpa kedua desain tersebut. Fokus awal tetap test arena dan W01 Luminara: 2 senjata, E101–103, D01 B01, M01–M04. Event RE01/RE02 baru sesudah vertical slice stabil. Fitur lanjutan merupakan bahan belajar, bukan pekerjaan yang wajib langsung dikerjakan atau bukti implementasi sudah ada.
 
 ## Referensi belajar resmi
 - [Roblox Creator Hub](https://create.roblox.com/docs)

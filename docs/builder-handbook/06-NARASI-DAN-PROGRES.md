@@ -1,7 +1,7 @@
 # 06 — NPC, quest, cinematic dan progres
 [Kembali ke daftar isi](README.md)
 
-Konsep Arcane Vale combat-first, tetapi tiap perjalanan punya alasan emosional. Cerita v0.4 disampaikan lewat gameplay. Istilah ini membantumu meminta Codex membuat sistemnya, bukan menyuruh menambah lore baru tanpa sengaja.
+Konsep Arcane Vale combat-first, tetapi tiap perjalanan punya alasan emosional. Cerita disampaikan lewat gameplay. Istilah ini membantumu meminta Codex membuat sistemnya, bukan menyuruh menambah lore baru tanpa sengaja.
 
 ## NPC dan quest
 | Keyword | Arti dan penggunaan |
@@ -43,7 +43,7 @@ Konsep Arcane Vale combat-first, tetapi tiap perjalanan punya alasan emosional. 
 | Diegetic storytelling | Informasi muncul sebagai bagian dunia, misalnya tulisan di dinding, percakapan atau benda. |
 | Boss intro / phase dialogue / defeat scene | Cerita boss hadir sebelum, saat fase, dan setelah pertempuran; gameplay tetap pusatnya. |
 
-Contoh perintah: “Implementasikan adegan dari v0.4 sesuai ID, bukan menulis ulang ceritanya. Trigger sekali per progress yang tepat; kamera wide memperkenalkan landmark lalu close-up benda penting, subtitle dan dialog sesuai screenplay. Simpan clue/journal server-side bahkan saat skip. Restore kamera/kontrol pada skip, respawn, disconnect dan kegagalan. Jangan paksa seluruh party menonton ulang cutscene personal; tentukan kebijakan co-op. Uji scene datang dari arah lain dan interaksi ulang.”
+Contoh perintah: “Implementasikan adegan dari Narrative Campaign sesuai ID, bukan menulis ulang ceritanya. Trigger sekali per progress yang tepat; kamera wide memperkenalkan landmark lalu close-up benda penting, subtitle dan dialog sesuai screenplay. Simpan clue/journal server-side bahkan saat skip. Restore kamera/kontrol pada skip, respawn, disconnect dan kegagalan. Jangan paksa seluruh party menonton ulang cutscene personal; tentukan kebijakan co-op. Uji scene datang dari arah lain dan interaksi ulang.”
 
 ## Random encounters
 | Keyword | Arti |
@@ -58,7 +58,7 @@ Contoh perintah: “Implementasikan adegan dari v0.4 sesuai ID, bukan menulis ul
 | Reward claim / attribution | Aturan siapa mendapat reward dan kapan dalam co-op. |
 | Despawn / timeout | Event berakhir tanpa meninggalkan NPC, proyektil, musuh, atau marker tak berguna. |
 
-Prompt: “Ambil RE01/RE02 dari v0.4 ketika core W01 stabil. Buat framework encounter dengan config, eligibility, cooldown, accept/ignore, objective, success/fail/expiry, hadiah sekali jika berhasil, callback opsional dan cleanup. Pemain yang menolak tidak kehilangan main story. Uji dua pemain menerima event, gagal kemudian retry sesuai aturan, keluar zona dan spawn bertumpuk.”
+Prompt: “Ambil RE01/RE02 dari Random Encounters ketika core W01 stabil. Buat framework encounter dengan config, eligibility, cooldown, accept/ignore, objective, success/fail/expiry, hadiah sekali jika berhasil, callback opsional dan cleanup. Pemain yang menolak tidak kehilangan main story. Uji dua pemain menerima event, gagal kemudian retry sesuai aturan, keluar zona dan spawn bertumpuk.”
 
 ## Progres, inventory dan ekonomi
 | Keyword | Arti |

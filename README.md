@@ -1,60 +1,34 @@
-# Arcane Vale
+# Arcane Vale — Beyond the Horizon
 
-**Story-driven fantasy action RPG di Roblox** — jelajahi dunia yang mulai kehilangan jalur perjalanan kunonya, pulihkan Starway bersama Adventurer's Guild, dan jalani kehidupan seorang petualang sesuai pilihanmu.
+**Original low-poly fantasy action RPG · Roblox Studio + Codex + Blender**
 
-> Status: konsep / pre-production v0.6 (review) · 30 Desember 2026. Belum ada implementasi gameplay di repo ini.
-> Fondasi: dokumen konsep Aetheria dari pemilik proyek, dikembangkan menjadi Arcane Vale. Seluruh nama, detail cerita, angka, dan scope adalah usulan yang dapat diubah.
+Arcane Vale adalah petualangan menjelajahi delapan wilayah, menguasai gaya bertarung, dan memulihkan jaringan perjalanan Starway. Pertarungan responsif merupakan inti permainan, dengan cerita emosional, monster berbeda, puzzle singkat dan eksplorasi opsional.
 
-## Dokumen desain — baseline v0.1 (historis)
+**Status: desain mekanik dan cerita pre-production, 30 Desember 2026.** Belum ada gameplay Roblox, asset runtime, animasi impor ataupun hasil playtest. Gambar adalah referensi visual, angka merupakan target tuning. Seluruh dokumen aktif di branch `main`; tidak perlu membaca versi lama.
 
-| Dokumen | Isi |
+![Peta perjalanan](assets/world/maps/00_Arcane_Vale_Starway_Overview.png)
+
+## Mulai dari sini
+
+| Mau membaca apa? | Buka |
 |---|---|
-| [Game Design Document](docs/GDD.md) | Fondasi genre, combat, progression, life skills, kota, dungeon, multiplayer, dan ekonomi |
-| [World Atlas](docs/WORLD_ATLAS.md) | Lima wilayah, peta konektivitas, visual, landmark, budaya, resource, musuh, dungeon dan misteri |
-| [NPC Directory](docs/NPC_DIRECTORY.md) | Tokoh, pekerjaan, desain visual, hubungan, rutinitas, fasilitas, tugas |
-| [Quest Catalog](docs/QUEST_CATALOG.md) | Rangkaian main quest, side quest, job board, objective, reward, dependency dan hasil |
-| [Production Scope](docs/PRODUCTION_SCOPE.md) | Vertical slice, batas scope, prioritas, penerimaan dan ekspansi |
+| Konsep keseluruhan dan keputusan utama | [Game Design Document](docs/GDD.md) |
+| Semua peta, referensi visual, zona, transportasi, dungeon | [World Atlas & Visual Maps](docs/world/README.md) |
+| Alur cerita, narasi gameplay, ending, dialog NPC, side quest | [Story & Quests](docs/story/README.md) |
+| Combat, monster, boss AI dan game feel | [Combat & Enemy Design](docs/combat/README.md) |
+| Weapon, rune, grimoire, armor, sayap dan item | [Equipment & Rune](docs/items/README.md) |
+| Level/progres, ekonomi, profesi, housing dan postgame | [RPG Systems](docs/systems/RPG_SYSTEMS.md) |
+| HUD, kontrol, fitur online dan penyimpanan | [Player Experience & Save](docs/systems/PLAYER_UI_AND_SAVE.md) |
+| Urutan produksi, scope pertama dan test | [Development Roadmap](docs/production/ROADMAP.md) |
+| Hasil audit, keputusan sementara dan celah yang perlu diuji | [Design Audit](docs/production/DESIGN_AUDIT.md) |
+| Belajar cara mengarahkan Codex (khusus Indra) | [Builder Handbook](docs/builder-handbook/README.md) |
+| Panduan teknis untuk Codex | [Codex Development Guide](docs/codex-development/README.md), [AGENTS.md](AGENTS.md) |
+| Data konfigurasi | [Data](data/README.md) |
 
-## Identitas
+## Isi visi game
 
-- Adventure fantasy yang hangat dan misterius, bukan dunia dark fantasy sepanjang waktu.
-- Kota aman, wilderness berbahaya, dungeon terstruktur; dunia terbuka per wilayah.
-- Combat responsif, weapon-based dan classless; solo-friendly, kooperatif jika siap.
-- Ekonomi dan life skill opsional: fishing, mining, gathering, crafting, cooking, alchemy.
-- Cerita: *The Vanishing Routes*. Petualang memperbaiki jalur Starway sembari mengungkap siapa yang memutusnya dan mengapa.
+8 wilayah · 8 kota · 8 menara · 8 dungeon · 26 main mission · 35 karakter bernama · 20 side quest · 8 kontrak guild · 24 random encounter · 32 common enemy · 8 elite · 16 boss · 13 weapon tanpa rarity · 24 rune · 189 item aktif.
 
-## Urutan wilayah (baseline draft)
+**Mulai kecil:** arena combat, kemudian hanya Luminara Coast, Sword + Grimoire, 3 common enemy, Tidebound Sentinel dan M01–M04. Fire/Water modular, random encounter dan sayap menyusul setelah core stabil. Jangan membuat seluruh dunia sekaligus.
 
-1. **Luminara Coast** — pelabuhan, mercusuar dan arsip terendam.
-2. **Eldermarch** — lembah perdagangan, ladang, dan jalan raya yang hilang.
-3. **Sylvanreach** — hutan ajaib, kampung di akar pohon dan sumber kehidupan.
-4. **Ironpeak** — pegunungan pengrajin, rel angkut dan tambang berapi.
-5. **Skyglass Vale** — lembah di atas awan, observatorium dan klimaks Starway.
-
-**Yang dibangun terlebih dahulu:** prototipe combat kecil, kemudian satu kota (Luminara Harbor), satu zona luar, Sunken Archive, satu arc selesai, 2 senjata baseline, fishing dasar, inventory/gear, forge sederhana. Detail versi penuh adalah backlog, bukan syarat MVP.
-
-Setiap perubahan desain sebaiknya memperbarui ID wilayah/NPC/quest terkait dan status scope. Tidak perlu membangun semua konten sebelum menguji apakah loop inti menyenangkan.
-
-## Draft terbaru: v0.6 — One Weapon, Many Runes
-
-[Buka konsep v0.6](docs/v0.6/README.md): 13 weapon dasar tanpa rarity (termasuk Fist dan Revolver), 24 afinitas rune unik (Rare–Mythic, masing-masing satu rarity), 312 kombinasi tanpa varian mesh baru, Grimoire satu-satunya senjata magic dengan library spell modular. Sword dan Grimoire untuk P0/P1. W01–W08, ending, boss dan wing design tetap; item selain weapon/rune tetap dengan perubahan minimum. [v0.5](docs/v0.5/README.md) disimpan sebagai histori weapon/rune; jangan impor katalog lamanya.
-
-## v0.4 — Story Inside the Game
-
-[Baca screenplay naratif dan sistem encounter v0.4](docs/v0.4/README.md): 26 main mission, cerita 16 boss yang muncul dalam gameplay, 20 side quest narrative scenes, 24 random encounter opsional. Mekanik combat v0.3 tetap canonical; v0.4 menambah delivery cerita.
-
-## v0.3 — Combat & Exploration (fondasi mekanik)
-
-[Baca desain terbaru Arcane Vale v0.3](docs/v0.3/README.md), dengan fokus eksplorasi/combat, 56 encounter design profiles, dan Avarn sebagai legendary final boss. Versi v0.2 tetap sebagai histori; jangan gunakan versi sebelumnya jika berbeda dengan v0.3.
-
-## Narrative expansion draft v0.2 (arsip)
-
-[Baca draft perluasan dunia, 8 wilayah, alur lengkap, ending dan dialog NPC](docs/v0.2/README.md). Versi v0.2 adalah proposal review di branch tersendiri; dokumen v0.1 di atas tetap sebagai baseline dan belum diganti.
-
-## Panduan pribadi builder — Indra
-
-[Buka Builder Handbook](docs/builder-handbook/README.md): kamus istilah, panduan belajar Roblox/Blender, cara mendesain combat dan boss AI, world building, cinematic, serta template prompt dan test untuk mengarahkan Codex. Ini bahan belajar, bukan perubahan desain atau checklist implementasi wajib.
-
-## Panduan teknis khusus Codex
-
-[Buka Codex Development Guide](docs/codex-development/README.md) — katalog referensi Roblox resmi, bacaan desain/AI lintas engine, langkah implementasi per fitur, toolchain, dan pengujian. [AGENTS.md](AGENTS.md) mengarahkan coding agent ke konteks dan aturan proyek. Referensi ini tidak mengubah scope vertical slice v0.3–v0.6 dan belum mengimplementasikan gameplay.
+Riwayat rancangan sebelumnya tetap tersedia lewat Git history dan branch `design/v0.2-story-review`; bukan sumber implementasi aktif. Seluruh konten asli yang masih berlaku dipindah ke struktur di atas, bukan dihapus dari histori.

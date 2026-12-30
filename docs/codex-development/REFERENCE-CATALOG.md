@@ -99,7 +99,7 @@ Video reference input: use a description of poses, frame timing, force, rhythm a
 | N06 | [Client-server security](https://create.roblox.com/docs/scripting/security/client-server-boundary) | Verify quest state, interactions, inventory and reward claims; no arbitrary client rewards. |
 | N07 | [Gameplay scripting curriculum](https://create.roblox.com/docs/tutorials/curriculums/gameplay-scripting) | Event/lifecycle patterns for quest triggers and encounter cleanup. |
 
-Follow Arcane Vale's v0.4 screenplay first: specific dialogue, boss stories, random encounters, skip/journal obligations. These sources provide implementation primitives, not a drop-in story engine.
+Follow Arcane Vale's screenplay first: specific dialogue, boss stories, random encounters, skip/journal obligations. These sources provide implementation primitives, not a drop-in story engine.
 
 ## P — Testing, performance, security
 | ID | Source | Extract |

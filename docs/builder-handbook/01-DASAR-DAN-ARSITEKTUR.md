@@ -80,7 +80,7 @@ Nama modul ini hanya ilustrasi. Minta Codex mengikuti konvensi repo yang sudah a
 | Technical debt | Masalah yang ditunda karena membuat solusi cepat; perlu dicatat supaya tidak menumpuk. |
 
 ## Contoh instruksi ke Codex
-> Baca desain v0.3/v0.4 dan struktur project saat ini. Buat prototipe kecil dalam test place, bukan map utama. Pisahkan config dari logika. Gunakan framework reusable; UI/efek tidak menentukan damage. Validasi hasil penting di server. Sebelum perubahan, jelaskan modul yang terkena dampak; setelah perubahan, laporkan file yang berubah, cara menjalankan test, hasil yang benar-benar diuji, dan keterbatasan. Jangan menambah fitur di luar scope.
+> Baca desain mekanik dan cerita dan struktur project saat ini. Buat prototipe kecil dalam test place, bukan map utama. Pisahkan config dari logika. Gunakan framework reusable; UI/efek tidak menentukan damage. Validasi hasil penting di server. Sebelum perubahan, jelaskan modul yang terkena dampak; setelah perubahan, laporkan file yang berubah, cara menjalankan test, hasil yang benar-benar diuji, dan keterbatasan. Jangan menambah fitur di luar scope.
 
 ## Cara menilai hasil
 - Bisa menjelaskan alur input sampai hasil? Bisa menambah satu variasi monster tanpa copy semua kode?

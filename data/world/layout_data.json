@@ -1,0 +1,3239 @@
+{
+  "status": "layout draft, not implementation",
+  "coordinateSystem": {
+    "type": "schematic 0..1000 x 0..700, x east y south",
+    "notRobloxStuds": true,
+    "orientation": "north up within each map; actual geographic interregion orientation not decided"
+  },
+  "regionOrder": [
+    "W01",
+    "W02",
+    "W03",
+    "W04",
+    "W06",
+    "W07",
+    "W08",
+    "W05"
+  ],
+  "regions": [
+    {
+      "id": "W01",
+      "chapter": 1,
+      "name": "Luminara Coast",
+      "theme": "coast",
+      "tag": "Pelabuhan pesisir • matahari pagi",
+      "colors": [
+        "#70B6BC",
+        "#ABC68C",
+        "#739D71",
+        "#E4C998",
+        "#AD6652"
+      ],
+      "safe": [
+        [
+          75,
+          210
+        ],
+        [
+          365,
+          170
+        ],
+        [
+          415,
+          335
+        ],
+        [
+          360,
+          550
+        ],
+        [
+          95,
+          590
+        ],
+        [
+          45,
+          405
+        ]
+      ],
+      "lands": [
+        [
+          [
+            0,
+            75
+          ],
+          [
+            195,
+            45
+          ],
+          [
+            460,
+            90
+          ],
+          [
+            650,
+            80
+          ],
+          [
+            840,
+            120
+          ],
+          [
+            970,
+            180
+          ],
+          [
+            965,
+            255
+          ],
+          [
+            875,
+            300
+          ],
+          [
+            880,
+            395
+          ],
+          [
+            990,
+            465
+          ],
+          [
+            930,
+            540
+          ],
+          [
+            710,
+            535
+          ],
+          [
+            630,
+            620
+          ],
+          [
+            495,
+            590
+          ],
+          [
+            420,
+            670
+          ],
+          [
+            235,
+            630
+          ],
+          [
+            70,
+            650
+          ],
+          [
+            0,
+            530
+          ]
+        ]
+      ],
+      "water": [
+        [
+          [
+            490,
+            590
+          ],
+          [
+            630,
+            620
+          ],
+          [
+            710,
+            535
+          ],
+          [
+            785,
+            530
+          ],
+          [
+            760,
+            680
+          ],
+          [
+            510,
+            700
+          ]
+        ]
+      ],
+      "nodes": [
+        {
+          "id": "P01",
+          "name": "Arrival Pier",
+          "kind": "transport",
+          "pos": [
+            150,
+            560
+          ],
+          "detail": "Spawn awal; dermaga aman",
+          "label": [
+            30,
+            608
+          ]
+        },
+        {
+          "id": "S01",
+          "name": "Luminara Harbor",
+          "kind": "safe",
+          "pos": [
+            230,
+            420
+          ],
+          "detail": "Guild, pasar, inn, forge",
+          "label": [
+            95,
+            448
+          ]
+        },
+        {
+          "id": "T01",
+          "name": "Lanternspire",
+          "kind": "tower",
+          "pos": [
+            200,
+            230
+          ],
+          "detail": "Mercusuar • SAFE",
+          "label": [
+            100,
+            160
+          ]
+        },
+        {
+          "id": "X01",
+          "name": "Guild Waystone",
+          "kind": "transport",
+          "pos": [
+            345,
+            310
+          ],
+          "detail": "Ke W02 setelah M04",
+          "label": [
+            290,
+            247
+          ]
+        },
+        {
+          "id": "A01",
+          "name": "Saltwind Shore",
+          "kind": "adventure",
+          "pos": [
+            570,
+            355
+          ],
+          "detail": "Encounter & 2 marker M02–03",
+          "label": [
+            475,
+            390
+          ]
+        },
+        {
+          "id": "A02",
+          "name": "Broken Pier",
+          "kind": "adventure",
+          "pos": [
+            865,
+            470
+          ],
+          "detail": "Tag kapal Elin • M02",
+          "label": [
+            755,
+            514
+          ]
+        },
+        {
+          "id": "A03",
+          "name": "Fishing Cove",
+          "kind": "adventure",
+          "pos": [
+            665,
+            560
+          ],
+          "detail": "Fishing; bukan SAFE",
+          "label": [
+            563,
+            607
+          ]
+        },
+        {
+          "id": "D01",
+          "name": "Sunken Archive",
+          "kind": "dungeon",
+          "pos": [
+            860,
+            170
+          ],
+          "detail": "M03 buka • boss M04",
+          "label": [
+            738,
+            95
+          ]
+        },
+        {
+          "id": "FB01",
+          "name": "Saltwind Behemoth",
+          "kind": "boss",
+          "pos": [
+            585,
+            150
+          ],
+          "detail": "Field boss opsional",
+          "label": [
+            480,
+            80
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "a": "P01",
+          "b": "S01",
+          "kind": "main",
+          "via": [
+            [
+              210,
+              510
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "S01",
+          "b": "T01",
+          "kind": "main",
+          "via": [
+            [
+              170,
+              323
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "S01",
+          "b": "X01",
+          "kind": "main",
+          "via": [],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "S01",
+          "b": "A01",
+          "kind": "main",
+          "via": [
+            [
+              420,
+              430
+            ],
+            [
+              475,
+              355
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A01",
+          "b": "A02",
+          "kind": "main",
+          "via": [
+            [
+              690,
+              385
+            ],
+            [
+              790,
+              425
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A01",
+          "b": "D01",
+          "kind": "main",
+          "via": [
+            [
+              700,
+              325
+            ],
+            [
+              780,
+              240
+            ]
+          ],
+          "gate": "M03",
+          "note": ""
+        },
+        {
+          "a": "A01",
+          "b": "A03",
+          "kind": "optional",
+          "via": [
+            [
+              605,
+              460
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A01",
+          "b": "FB01",
+          "kind": "optional",
+          "via": [
+            [
+              545,
+              250
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "T01",
+          "b": "A01",
+          "kind": "optional",
+          "via": [
+            [
+              370,
+              220
+            ],
+            [
+              460,
+              280
+            ]
+          ],
+          "gate": "M03",
+          "note": "Jalur balik pantai, buka setelah M03"
+        }
+      ],
+      "districts": [
+        "Arrival Pier",
+        "Guild Plaza",
+        "Market Row",
+        "Lantern Inn",
+        "Training Yard",
+        "Lanternspire Courtyard"
+      ],
+      "entry": "Kapal kedatangan → Arrival Pier",
+      "next": "M04 [F01] → Waystone ke W02",
+      "route": [
+        "M01: dermaga → Guild Plaza / Training Yard",
+        "M02: Saltwind Shore → Broken Pier",
+        "M03: Lanternspire + dua marker pantai",
+        "M04: Sunken Archive → kembali ke Guild"
+      ],
+      "transport": [
+        "Waystone Guild • antardaerah (usulan posisi)",
+        "Lanternspire Courtyard • landmark SAFE",
+        "Fishing Cove • detour jalan kaki"
+      ],
+      "build": "Pantai, dermaga kayu, tangga batu, tebing bersegi; dungeon masuk via jalan kering. Jangan wajib berenang.",
+      "unique": "Pesisir berundak; mercusuar terlihat dari dermaga.",
+      "gate": "M04 • F01",
+      "boss": "Tidebound Sentinel"
+    },
+    {
+      "id": "W02",
+      "chapter": 2,
+      "name": "Eldermarch",
+      "theme": "fields",
+      "tag": "Jalan dagang • ladang emas",
+      "colors": [
+        "#B7CBAA",
+        "#B1B76B",
+        "#8E9B55",
+        "#D4B45A",
+        "#8A444A"
+      ],
+      "safe": [
+        [
+          55,
+          295
+        ],
+        [
+          335,
+          310
+        ],
+        [
+          380,
+          540
+        ],
+        [
+          290,
+          620
+        ],
+        [
+          65,
+          615
+        ],
+        [
+          25,
+          495
+        ]
+      ],
+      "lands": [
+        [
+          [
+            0,
+            80
+          ],
+          [
+            240,
+            35
+          ],
+          [
+            460,
+            65
+          ],
+          [
+            670,
+            20
+          ],
+          [
+            950,
+            70
+          ],
+          [
+            1000,
+            310
+          ],
+          [
+            970,
+            550
+          ],
+          [
+            850,
+            670
+          ],
+          [
+            520,
+            650
+          ],
+          [
+            260,
+            695
+          ],
+          [
+            0,
+            620
+          ]
+        ]
+      ],
+      "water": [
+        [
+          [
+            520,
+            0
+          ],
+          [
+            555,
+            0
+          ],
+          [
+            535,
+            118
+          ],
+          [
+            570,
+            235
+          ],
+          [
+            550,
+            330
+          ],
+          [
+            605,
+            410
+          ],
+          [
+            580,
+            520
+          ],
+          [
+            650,
+            700
+          ],
+          [
+            620,
+            700
+          ],
+          [
+            540,
+            520
+          ],
+          [
+            565,
+            408
+          ],
+          [
+            516,
+            335
+          ],
+          [
+            535,
+            235
+          ],
+          [
+            500,
+            120
+          ]
+        ]
+      ],
+      "nodes": [
+        {
+          "id": "X02",
+          "name": "Starway Pavilion",
+          "kind": "transport",
+          "pos": [
+            115,
+            520
+          ],
+          "detail": "Masuk W01; keluar W03",
+          "label": [
+            38,
+            570
+          ]
+        },
+        {
+          "id": "S02",
+          "name": "Crossroads Market",
+          "kind": "safe",
+          "pos": [
+            225,
+            448
+          ],
+          "detail": "Market Square & Courier Post",
+          "label": [
+            95,
+            475
+          ]
+        },
+        {
+          "id": "T02",
+          "name": "Triplewind Tower",
+          "kind": "tower",
+          "pos": [
+            220,
+            330
+          ],
+          "detail": "Kincir-lonceng SAFE",
+          "label": [
+            100,
+            250
+          ]
+        },
+        {
+          "id": "A01",
+          "name": "Goldleaf Fields",
+          "kind": "adventure",
+          "pos": [
+            410,
+            475
+          ],
+          "detail": "Ladang, bandit dan gathering",
+          "label": [
+            347,
+            520
+          ]
+        },
+        {
+          "id": "A02",
+          "name": "Crossroads Bridge",
+          "kind": "transport",
+          "pos": [
+            560,
+            390
+          ],
+          "detail": "Jembatan batu • ADVENTURE",
+          "label": [
+            470,
+            420
+          ]
+        },
+        {
+          "id": "A03",
+          "name": "Roadmarker Camp",
+          "kind": "adventure",
+          "pos": [
+            730,
+            335
+          ],
+          "detail": "Cargo, Tobin • M05–06",
+          "label": [
+            660,
+            371
+          ]
+        },
+        {
+          "id": "D02",
+          "name": "Broken Waystation",
+          "kind": "dungeon",
+          "pos": [
+            850,
+            135
+          ],
+          "detail": "Puzzle rambu • M07",
+          "label": [
+            734,
+            71
+          ]
+        },
+        {
+          "id": "FB02",
+          "name": "Runaway Harvester",
+          "kind": "boss",
+          "pos": [
+            420,
+            185
+          ],
+          "detail": "Thresh • opsional",
+          "label": [
+            315,
+            110
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "a": "X02",
+          "b": "S02",
+          "kind": "main",
+          "via": [],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "S02",
+          "b": "T02",
+          "kind": "main",
+          "via": [],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "S02",
+          "b": "A01",
+          "kind": "main",
+          "via": [
+            [
+              315,
+              455
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A01",
+          "b": "A02",
+          "kind": "main",
+          "via": [
+            [
+              480,
+              450
+            ],
+            [
+              500,
+              390
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A02",
+          "b": "A03",
+          "kind": "main",
+          "via": [
+            [
+              622,
+              385
+            ],
+            [
+              675,
+              350
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A03",
+          "b": "D02",
+          "kind": "main",
+          "via": [
+            [
+              795,
+              265
+            ],
+            [
+              820,
+              200
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A01",
+          "b": "FB02",
+          "kind": "optional",
+          "via": [
+            [
+              420,
+              330
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "T02",
+          "b": "A01",
+          "kind": "optional",
+          "via": [
+            [
+              330,
+              390
+            ]
+          ],
+          "gate": "M07",
+          "note": "Jalur bypass lokal setelah chapter"
+        }
+      ],
+      "districts": [
+        "Starway Pavilion",
+        "Courier Post",
+        "Market Square",
+        "Triplewind Mill",
+        "Hearth Pantry",
+        "Market Office"
+      ],
+      "entry": "Starway dari W01 → Pavilion",
+      "next": "M07 [F02] → Starway ke W03",
+      "route": [
+        "M05: Market → Roadmarker Camp (cargo)",
+        "M06: rambu di jalur ladang dan jembatan",
+        "M07: Broken Waystation → kembali ke pasar"
+      ],
+      "transport": [
+        "Starway Pavilion • fast travel",
+        "Crossroads Bridge • akses darat lintas sungai",
+        "Jalur dagang • rute kaki / mount opsional kelak"
+      ],
+      "build": "Wheat patches, jalan batu, sungai sempit dan jembatan, orchard; loop rambu visual singkat tanpa labirin panjang.",
+      "unique": "Lembah pertanian; tiga layar Triplewind jadi penunjuk arah.",
+      "gate": "M07 • F02",
+      "boss": "Hollow Tollkeeper"
+    },
+    {
+      "id": "W03",
+      "chapter": 3,
+      "name": "Sylvanreach",
+      "theme": "forest",
+      "tag": "Hutan hidup • sinar kanopi",
+      "colors": [
+        "#243E36",
+        "#5B8B66",
+        "#376B50",
+        "#E6C470",
+        "#A78ACA"
+      ],
+      "safe": [
+        [
+          45,
+          270
+        ],
+        [
+          300,
+          250
+        ],
+        [
+          390,
+          395
+        ],
+        [
+          315,
+          595
+        ],
+        [
+          72,
+          632
+        ],
+        [
+          18,
+          445
+        ]
+      ],
+      "lands": [
+        [
+          [
+            0,
+            35
+          ],
+          [
+            245,
+            20
+          ],
+          [
+            505,
+            65
+          ],
+          [
+            700,
+            25
+          ],
+          [
+            965,
+            65
+          ],
+          [
+            1000,
+            320
+          ],
+          [
+            945,
+            570
+          ],
+          [
+            800,
+            685
+          ],
+          [
+            555,
+            650
+          ],
+          [
+            260,
+            700
+          ],
+          [
+            0,
+            630
+          ]
+        ]
+      ],
+      "water": [
+        [
+          [
+            790,
+            685
+          ],
+          [
+            755,
+            580
+          ],
+          [
+            710,
+            500
+          ],
+          [
+            732,
+            425
+          ],
+          [
+            780,
+            365
+          ],
+          [
+            810,
+            300
+          ],
+          [
+            822,
+            250
+          ],
+          [
+            855,
+            248
+          ],
+          [
+            845,
+            310
+          ],
+          [
+            815,
+            380
+          ],
+          [
+            775,
+            435
+          ],
+          [
+            750,
+            510
+          ],
+          [
+            795,
+            580
+          ],
+          [
+            830,
+            685
+          ]
+        ]
+      ],
+      "nodes": [
+        {
+          "id": "X03",
+          "name": "Village Waystone",
+          "kind": "transport",
+          "pos": [
+            115,
+            555
+          ],
+          "detail": "Akses antardaerah",
+          "label": [
+            28,
+            600
+          ]
+        },
+        {
+          "id": "S03",
+          "name": "Heartroot Village",
+          "kind": "safe",
+          "pos": [
+            230,
+            435
+          ],
+          "detail": "Plaza akar & alchemy",
+          "label": [
+            88,
+            465
+          ]
+        },
+        {
+          "id": "T03",
+          "name": "The Living Belfry",
+          "kind": "tower",
+          "pos": [
+            185,
+            295
+          ],
+          "detail": "Pohon lonceng • SAFE",
+          "label": [
+            75,
+            220
+          ]
+        },
+        {
+          "id": "A01",
+          "name": "Moonfern Wood",
+          "kind": "adventure",
+          "pos": [
+            450,
+            395
+          ],
+          "detail": "Dua encounter • M09",
+          "label": [
+            365,
+            435
+          ]
+        },
+        {
+          "id": "A02",
+          "name": "Singing Stones",
+          "kind": "adventure",
+          "pos": [
+            665,
+            300
+          ],
+          "detail": "Oru dan tiga rune • M09",
+          "label": [
+            570,
+            236
+          ]
+        },
+        {
+          "id": "A03",
+          "name": "Moonfern Falls",
+          "kind": "adventure",
+          "pos": [
+            715,
+            545
+          ],
+          "detail": "Vista dan gathering",
+          "label": [
+            615,
+            593
+          ]
+        },
+        {
+          "id": "D03",
+          "name": "Rootbound Hollow",
+          "kind": "dungeon",
+          "pos": [
+            870,
+            155
+          ],
+          "detail": "Resonansi akar • M10",
+          "label": [
+            745,
+            88
+          ]
+        },
+        {
+          "id": "FB03",
+          "name": "Thorncrown Stag",
+          "kind": "boss",
+          "pos": [
+            515,
+            130
+          ],
+          "detail": "Field boss opsional",
+          "label": [
+            410,
+            65
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "a": "X03",
+          "b": "S03",
+          "kind": "main",
+          "via": [],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "S03",
+          "b": "T03",
+          "kind": "main",
+          "via": [],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "S03",
+          "b": "A01",
+          "kind": "main",
+          "via": [
+            [
+              340,
+              410
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A01",
+          "b": "A02",
+          "kind": "main",
+          "via": [
+            [
+              565,
+              360
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A02",
+          "b": "D03",
+          "kind": "main",
+          "via": [
+            [
+              745,
+              200
+            ],
+            [
+              800,
+              150
+            ]
+          ],
+          "gate": "M09",
+          "note": ""
+        },
+        {
+          "a": "A01",
+          "b": "A03",
+          "kind": "optional",
+          "via": [
+            [
+              540,
+              490
+            ],
+            [
+              625,
+              530
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A01",
+          "b": "FB03",
+          "kind": "optional",
+          "via": [
+            [
+              475,
+              230
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A02",
+          "b": "A03",
+          "kind": "optional",
+          "via": [
+            [
+              675,
+              420
+            ]
+          ],
+          "gate": "",
+          "note": "Loop eksplorasi"
+        }
+      ],
+      "districts": [
+        "Heartroot Plaza",
+        "Spirit Shrine",
+        "Alchemy Cottage",
+        "Nursery Walk"
+      ],
+      "entry": "Starway dari W02 → Heartroot Village",
+      "next": "M10 [F03] → Starway ke W04",
+      "route": [
+        "M08: dua akar → tablet di kota",
+        "M09: Moonfern Wood → Singing Stones",
+        "M10: Rootbound Hollow → debrief Yara"
+      ],
+      "transport": [
+        "Village Waystone • usulan posisi",
+        "Jembatan akar • akses pejalan kaki",
+        "Jalur air terjun • detour opsional"
+      ],
+      "build": "Kanopi berlapis, pohon siluet besar, akar lebar, jamur lavender dan air terjun. Combat clearing tetap terang.",
+      "unique": "Belfry tumbuh dari pohon; jalan utama melewati akar.",
+      "gate": "M10 • F03",
+      "boss": "Verdant Colossus"
+    },
+    {
+      "id": "W04",
+      "chapter": 4,
+      "name": "Ironpeak",
+      "theme": "mountain",
+      "tag": "Gunung salju • bara tungku",
+      "colors": [
+        "#A5B7C9",
+        "#8B9CA9",
+        "#536674",
+        "#E6EDF0",
+        "#E39B53"
+      ],
+      "safe": [
+        [
+          30,
+          355
+        ],
+        [
+          295,
+          325
+        ],
+        [
+          375,
+          435
+        ],
+        [
+          320,
+          620
+        ],
+        [
+          50,
+          640
+        ],
+        [
+          10,
+          505
+        ]
+      ],
+      "lands": [
+        [
+          [
+            0,
+            100
+          ],
+          [
+            140,
+            30
+          ],
+          [
+            370,
+            65
+          ],
+          [
+            600,
+            25
+          ],
+          [
+            820,
+            10
+          ],
+          [
+            1000,
+            120
+          ],
+          [
+            975,
+            350
+          ],
+          [
+            1000,
+            600
+          ],
+          [
+            825,
+            690
+          ],
+          [
+            600,
+            625
+          ],
+          [
+            390,
+            700
+          ],
+          [
+            0,
+            655
+          ]
+        ]
+      ],
+      "water": [
+        [
+          [
+            960,
+            0
+          ],
+          [
+            930,
+            90
+          ],
+          [
+            960,
+            215
+          ],
+          [
+            920,
+            340
+          ],
+          [
+            945,
+            495
+          ],
+          [
+            915,
+            700
+          ],
+          [
+            950,
+            700
+          ],
+          [
+            980,
+            495
+          ],
+          [
+            950,
+            340
+          ],
+          [
+            990,
+            215
+          ],
+          [
+            960,
+            90
+          ],
+          [
+            987,
+            0
+          ]
+        ]
+      ],
+      "nodes": [
+        {
+          "id": "X04",
+          "name": "Hammerhold Waystone",
+          "kind": "transport",
+          "pos": [
+            110,
+            585
+          ],
+          "detail": "Akses Starway",
+          "label": [
+            15,
+            643
+          ]
+        },
+        {
+          "id": "S04",
+          "name": "Hammerhold",
+          "kind": "safe",
+          "pos": [
+            220,
+            490
+          ],
+          "detail": "Forge Court & Supply Hall",
+          "label": [
+            104,
+            525
+          ]
+        },
+        {
+          "id": "L04",
+          "name": "Lift Entrance",
+          "kind": "transport",
+          "pos": [
+            330,
+            390
+          ],
+          "detail": "Lift aktif setelah M12",
+          "label": [
+            211,
+            331
+          ]
+        },
+        {
+          "id": "A01",
+          "name": "Cinderstep Pass",
+          "kind": "adventure",
+          "pos": [
+            488,
+            335
+          ],
+          "detail": "Jalur mendaki",
+          "label": [
+            380,
+            365
+          ]
+        },
+        {
+          "id": "A02",
+          "name": "Ore Shelf",
+          "kind": "adventure",
+          "pos": [
+            530,
+            160
+          ],
+          "detail": "Ore & label angkut",
+          "label": [
+            428,
+            93
+          ]
+        },
+        {
+          "id": "A03",
+          "name": "Tram Station",
+          "kind": "transport",
+          "pos": [
+            540,
+            545
+          ],
+          "detail": "Tram / breaker M12",
+          "label": [
+            440,
+            592
+          ]
+        },
+        {
+          "id": "T04",
+          "name": "Cinder Crown",
+          "kind": "tower",
+          "pos": [
+            760,
+            165
+          ],
+          "detail": "Menara tungku ADVENTURE",
+          "label": [
+            650,
+            99
+          ]
+        },
+        {
+          "id": "D04",
+          "name": "Emberdeep Mine",
+          "kind": "dungeon",
+          "pos": [
+            844,
+            365
+          ],
+          "detail": "Pintu akses setelah M12",
+          "label": [
+            735,
+            395
+          ]
+        },
+        {
+          "id": "FB04",
+          "name": "Rimehorn",
+          "kind": "boss",
+          "pos": [
+            808,
+            560
+          ],
+          "detail": "Field boss opsional",
+          "label": [
+            735,
+            610
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "a": "X04",
+          "b": "S04",
+          "kind": "main",
+          "via": [],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "S04",
+          "b": "L04",
+          "kind": "main",
+          "via": [],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "L04",
+          "b": "A01",
+          "kind": "main",
+          "via": [
+            [
+              385,
+              365
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A01",
+          "b": "A02",
+          "kind": "main",
+          "via": [
+            [
+              510,
+              240
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A01",
+          "b": "A03",
+          "kind": "main",
+          "via": [
+            [
+              440,
+              445
+            ],
+            [
+              500,
+              505
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A02",
+          "b": "T04",
+          "kind": "optional",
+          "via": [
+            [
+              640,
+              155
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A03",
+          "b": "D04",
+          "kind": "transport",
+          "via": [
+            [
+              650,
+              515
+            ],
+            [
+              740,
+              440
+            ]
+          ],
+          "gate": "M12",
+          "note": "Tram/jembatan akses sesudah lift"
+        },
+        {
+          "a": "A01",
+          "b": "T04",
+          "kind": "optional",
+          "via": [
+            [
+              630,
+              270
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A03",
+          "b": "FB04",
+          "kind": "optional",
+          "via": [
+            [
+              680,
+              575
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        }
+      ],
+      "districts": [
+        "Forge Court",
+        "Supply Hall",
+        "Warm Hearth Clinic",
+        "Lift Entrance"
+      ],
+      "entry": "Starway dari W03 → Hammerhold",
+      "next": "M13 [F04] → Starway ke W06",
+      "route": [
+        "M11: Forge → Ore Shelf / label kargo",
+        "M12: breaker, fuse → lift dan tram",
+        "M13: akses Emberdeep Mine → forge"
+      ],
+      "transport": [
+        "Lift • M12 aktif; deterministic",
+        "Tram • naik lewat interaksi, bukan simulasi fisik",
+        "Waystone • keluar setelah M13"
+      ],
+      "build": "Elevasi bertingkat, switchback, rail guard, salju dan lampu tungku. Jembatan masuk mine terkunci sampai flag M12.",
+      "unique": "Cinder Crown di punggung gunung; tram mengikat area.",
+      "gate": "M13 • F04",
+      "boss": "Furnace Warden"
+    },
+    {
+      "id": "W06",
+      "chapter": 5,
+      "name": "Mournbone Reach",
+      "theme": "bone",
+      "tag": "Rawa senja • fosil Cairnback",
+      "colors": [
+        "#4C5268",
+        "#656575",
+        "#45485C",
+        "#B3AE91",
+        "#E4AF69"
+      ],
+      "safe": [
+        [
+          25,
+          350
+        ],
+        [
+          315,
+          325
+        ],
+        [
+          360,
+          510
+        ],
+        [
+          285,
+          650
+        ],
+        [
+          40,
+          640
+        ]
+      ],
+      "lands": [
+        [
+          [
+            0,
+            95
+          ],
+          [
+            210,
+            40
+          ],
+          [
+            465,
+            75
+          ],
+          [
+            700,
+            25
+          ],
+          [
+            940,
+            70
+          ],
+          [
+            995,
+            380
+          ],
+          [
+            940,
+            650
+          ],
+          [
+            720,
+            675
+          ],
+          [
+            490,
+            620
+          ],
+          [
+            300,
+            700
+          ],
+          [
+            0,
+            650
+          ]
+        ]
+      ],
+      "water": [
+        [
+          [
+            280,
+            330
+          ],
+          [
+            415,
+            350
+          ],
+          [
+            540,
+            408
+          ],
+          [
+            650,
+            410
+          ],
+          [
+            760,
+            455
+          ],
+          [
+            930,
+            440
+          ],
+          [
+            1000,
+            550
+          ],
+          [
+            860,
+            620
+          ],
+          [
+            680,
+            575
+          ],
+          [
+            565,
+            515
+          ],
+          [
+            410,
+            535
+          ],
+          [
+            340,
+            490
+          ],
+          [
+            300,
+            430
+          ]
+        ]
+      ],
+      "nodes": [
+        {
+          "id": "S06",
+          "name": "Hollowrest",
+          "kind": "safe",
+          "pos": [
+            200,
+            482
+          ],
+          "detail": "Shelter Gate & Mourning Hall",
+          "label": [
+            76,
+            515
+          ]
+        },
+        {
+          "id": "X06",
+          "name": "Shelter Waystone",
+          "kind": "transport",
+          "pos": [
+            100,
+            580
+          ],
+          "detail": "Masuk dari Ironpeak",
+          "label": [
+            20,
+            630
+          ]
+        },
+        {
+          "id": "P06",
+          "name": "Airship berth",
+          "kind": "transport",
+          "pos": [
+            132,
+            372
+          ],
+          "detail": "Titik berangkat ke W07 • usulan",
+          "label": [
+            30,
+            305
+          ]
+        },
+        {
+          "id": "A01",
+          "name": "Duskfen Causeway",
+          "kind": "transport",
+          "pos": [
+            410,
+            457
+          ],
+          "detail": "Jembatan rawa ADVENTURE",
+          "label": [
+            298,
+            492
+          ]
+        },
+        {
+          "id": "A02",
+          "name": "Cairnback Basin",
+          "kind": "adventure",
+          "pos": [
+            585,
+            300
+          ],
+          "detail": "Tulang raksasa, 3 marker",
+          "label": [
+            480,
+            330
+          ]
+        },
+        {
+          "id": "T06",
+          "name": "Ossuary Spire",
+          "kind": "tower",
+          "pos": [
+            635,
+            168
+          ],
+          "detail": "Memorial di antara rusuk",
+          "label": [
+            525,
+            91
+          ]
+        },
+        {
+          "id": "A03",
+          "name": "Mourner's Walk",
+          "kind": "adventure",
+          "pos": [
+            780,
+            480
+          ],
+          "detail": "Lampion & memorial",
+          "label": [
+            683,
+            531
+          ]
+        },
+        {
+          "id": "D06",
+          "name": "The Ossuary Below",
+          "kind": "dungeon",
+          "pos": [
+            875,
+            230
+          ],
+          "detail": "Di bawah cangkang • M20",
+          "label": [
+            740,
+            260
+          ]
+        },
+        {
+          "id": "FB06",
+          "name": "Cairnback's Last Vigil",
+          "kind": "boss",
+          "pos": [
+            365,
+            170
+          ],
+          "detail": "Field boss opsional",
+          "label": [
+            250,
+            104
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "a": "X06",
+          "b": "S06",
+          "kind": "main",
+          "via": [],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "S06",
+          "b": "P06",
+          "kind": "main",
+          "via": [],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "S06",
+          "b": "A01",
+          "kind": "main",
+          "via": [
+            [
+              293,
+              460
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A01",
+          "b": "A02",
+          "kind": "main",
+          "via": [
+            [
+              460,
+              407
+            ],
+            [
+              530,
+              350
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A02",
+          "b": "T06",
+          "kind": "main",
+          "via": [],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A02",
+          "b": "A03",
+          "kind": "main",
+          "via": [
+            [
+              670,
+              365
+            ],
+            [
+              735,
+              405
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A03",
+          "b": "D06",
+          "kind": "main",
+          "via": [
+            [
+              845,
+              408
+            ],
+            [
+              866,
+              332
+            ]
+          ],
+          "gate": "M19",
+          "note": ""
+        },
+        {
+          "a": "T06",
+          "b": "FB06",
+          "kind": "optional",
+          "via": [
+            [
+              500,
+              155
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A02",
+          "b": "D06",
+          "kind": "optional",
+          "via": [
+            [
+              735,
+              306
+            ]
+          ],
+          "gate": "M20",
+          "note": "Shortcut setelah M20"
+        }
+      ],
+      "districts": [
+        "Shelter Gate",
+        "Mourning Hall",
+        "Candlemarket",
+        "Watch Barracks"
+      ],
+      "entry": "Starway dari W04 → Shelter Gate",
+      "next": "M20 [R06] → kapal udara ke W07",
+      "route": [
+        "M18: Mourning Hall + dua lentera",
+        "M19: Causeway → Basin + memorial markers",
+        "M20: Ossuary Below → arsip Hollowrest"
+      ],
+      "transport": [
+        "Duskfen Causeway • jembatan rawa",
+        "Shelter Waystone • usulan posisi",
+        "Airship berth SAFE • usulan, transisi M21"
+      ],
+      "build": "Cairnback berbentuk karkas kura-kura/pari purba, rusuk raksasa, spire terpisah; swamp cair gelap, air dangkal, lentera.",
+      "unique": "Kerangka mendominasi peta; Hollowrest hangat di pinggir rawa.",
+      "gate": "M20 • R06",
+      "boss": "The Bell-Eater"
+    },
+    {
+      "id": "W07",
+      "chapter": 6,
+      "name": "Aeralis Archipelago",
+      "theme": "sky",
+      "tag": "Pulau langit • awan putih",
+      "colors": [
+        "#9ECDE2",
+        "#93BE81",
+        "#5A976D",
+        "#F2DFAB",
+        "#7388B7"
+      ],
+      "safe": [
+        [
+          30,
+          275
+        ],
+        [
+          295,
+          270
+        ],
+        [
+          385,
+          405
+        ],
+        [
+          300,
+          610
+        ],
+        [
+          55,
+          610
+        ],
+        [
+          20,
+          460
+        ]
+      ],
+      "lands": [
+        [
+          [
+            15,
+            310
+          ],
+          [
+            145,
+            250
+          ],
+          [
+            275,
+            250
+          ],
+          [
+            365,
+            315
+          ],
+          [
+            395,
+            460
+          ],
+          [
+            340,
+            600
+          ],
+          [
+            200,
+            660
+          ],
+          [
+            45,
+            625
+          ],
+          [
+            0,
+            495
+          ]
+        ],
+        [
+          [
+            395,
+            365
+          ],
+          [
+            525,
+            320
+          ],
+          [
+            675,
+            350
+          ],
+          [
+            718,
+            480
+          ],
+          [
+            640,
+            590
+          ],
+          [
+            485,
+            580
+          ],
+          [
+            390,
+            510
+          ]
+        ],
+        [
+          [
+            665,
+            105
+          ],
+          [
+            810,
+            60
+          ],
+          [
+            964,
+            110
+          ],
+          [
+            993,
+            235
+          ],
+          [
+            918,
+            340
+          ],
+          [
+            760,
+            360
+          ],
+          [
+            650,
+            250
+          ]
+        ],
+        [
+          [
+            790,
+            520
+          ],
+          [
+            890,
+            475
+          ],
+          [
+            995,
+            520
+          ],
+          [
+            975,
+            650
+          ],
+          [
+            860,
+            690
+          ],
+          [
+            770,
+            615
+          ]
+        ]
+      ],
+      "water": [],
+      "nodes": [
+        {
+          "id": "P07",
+          "name": "Airship Dock",
+          "kind": "transport",
+          "pos": [
+            85,
+            530
+          ],
+          "detail": "Arrival M21; ferry/airship",
+          "label": [
+            18,
+            577
+          ]
+        },
+        {
+          "id": "S07",
+          "name": "Windwake Haven",
+          "kind": "safe",
+          "pos": [
+            220,
+            465
+          ],
+          "detail": "Windwake Square & Orchard",
+          "label": [
+            108,
+            500
+          ]
+        },
+        {
+          "id": "T07",
+          "name": "Sailspire",
+          "kind": "tower",
+          "pos": [
+            220,
+            318
+          ],
+          "detail": "Menara layar • SAFE",
+          "label": [
+            136,
+            235
+          ]
+        },
+        {
+          "id": "A01",
+          "name": "Cloudrunner Causeway",
+          "kind": "transport",
+          "pos": [
+            399,
+            435
+          ],
+          "detail": "Jembatan tetap ADVENTURE",
+          "label": [
+            294,
+            373
+          ]
+        },
+        {
+          "id": "A02",
+          "name": "Sunmeadow Isle",
+          "kind": "adventure",
+          "pos": [
+            570,
+            470
+          ],
+          "detail": "Anchor awal & bunga",
+          "label": [
+            461,
+            520
+          ]
+        },
+        {
+          "id": "A03",
+          "name": "Driftgarden",
+          "kind": "adventure",
+          "pos": [
+            743,
+            250
+          ],
+          "detail": "3 counterweight • M22",
+          "label": [
+            670,
+            280
+          ]
+        },
+        {
+          "id": "D07",
+          "name": "The Unmoored Garden",
+          "kind": "dungeon",
+          "pos": [
+            875,
+            145
+          ],
+          "detail": "Rumah kaca • M23",
+          "label": [
+            755,
+            77
+          ]
+        },
+        {
+          "id": "FB07",
+          "name": "Aurora Kite",
+          "kind": "boss",
+          "pos": [
+            875,
+            580
+          ],
+          "detail": "Opsional • pulau detour",
+          "label": [
+            789,
+            635
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "a": "P07",
+          "b": "S07",
+          "kind": "main",
+          "via": [],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "S07",
+          "b": "T07",
+          "kind": "main",
+          "via": [],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "S07",
+          "b": "A01",
+          "kind": "main",
+          "via": [
+            [
+              310,
+              450
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A01",
+          "b": "A02",
+          "kind": "main",
+          "via": [
+            [
+              460,
+              448
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A02",
+          "b": "A03",
+          "kind": "main",
+          "via": [
+            [
+              640,
+              400
+            ],
+            [
+              685,
+              331
+            ]
+          ],
+          "gate": "",
+          "note": "Jembatan/lift tetap"
+        },
+        {
+          "a": "A03",
+          "b": "D07",
+          "kind": "main",
+          "via": [
+            [
+              812,
+              192
+            ]
+          ],
+          "gate": "M22",
+          "note": ""
+        },
+        {
+          "a": "A02",
+          "b": "FB07",
+          "kind": "optional",
+          "via": [
+            [
+              680,
+              510
+            ],
+            [
+              770,
+              550
+            ]
+          ],
+          "gate": "",
+          "note": "Jembatan opsional"
+        },
+        {
+          "a": "P07",
+          "b": "A03",
+          "kind": "transport",
+          "via": [
+            [
+              20,
+              210
+            ],
+            [
+              400,
+              95
+            ],
+            [
+              650,
+              95
+            ]
+          ],
+          "gate": "M23",
+          "note": "Ferry opsional kembali aktif; bukan rute wajib"
+        }
+      ],
+      "districts": [
+        "Airship Dock",
+        "Windwake Square",
+        "Sailmaker Workshop",
+        "Sky Orchard Terrace"
+      ],
+      "entry": "Kapal udara dari W06 → Airship Dock (M21)",
+      "next": "M23 [R07] → rute udara W08",
+      "route": [
+        "M21: Harbor → dua anchor Sunmeadow",
+        "M22: Driftgarden → 3 counterweight",
+        "M23: Unmoored Garden → ferry aktif"
+      ],
+      "transport": [
+        "Airship Dock • interaksi/kedatangan",
+        "Cloudrunner Causeway • bridge dan lift",
+        "Ferry • sesudah M23; tidak wajib fly"
+      ],
+      "build": "Pulau besar faceted, jembatan ber-guardrail, air terjun ke awan, rumah atap biru. Checkpoint per pulau.",
+      "unique": "Sailspire tiga layar; pulau kebun mengambang.",
+      "gate": "M23 • R07",
+      "boss": "The Windkeeper"
+    },
+    {
+      "id": "W08",
+      "chapter": 7,
+      "name": "Tempest Crown",
+      "theme": "storm",
+      "tag": "Pulau badai • relay tembaga",
+      "colors": [
+        "#516983",
+        "#6D807E",
+        "#33475E",
+        "#B77A4D",
+        "#8ED8F0"
+      ],
+      "safe": [
+        [
+          20,
+          365
+        ],
+        [
+          285,
+          340
+        ],
+        [
+          335,
+          490
+        ],
+        [
+          260,
+          630
+        ],
+        [
+          35,
+          630
+        ],
+        [
+          5,
+          500
+        ]
+      ],
+      "lands": [
+        [
+          [
+            0,
+            350
+          ],
+          [
+            150,
+            310
+          ],
+          [
+            295,
+            350
+          ],
+          [
+            365,
+            490
+          ],
+          [
+            290,
+            635
+          ],
+          [
+            130,
+            680
+          ],
+          [
+            0,
+            595
+          ]
+        ],
+        [
+          [
+            345,
+            320
+          ],
+          [
+            475,
+            245
+          ],
+          [
+            625,
+            255
+          ],
+          [
+            715,
+            380
+          ],
+          [
+            680,
+            535
+          ],
+          [
+            480,
+            580
+          ],
+          [
+            345,
+            490
+          ]
+        ],
+        [
+          [
+            680,
+            90
+          ],
+          [
+            825,
+            35
+          ],
+          [
+            975,
+            90
+          ],
+          [
+            1000,
+            260
+          ],
+          [
+            930,
+            375
+          ],
+          [
+            780,
+            405
+          ],
+          [
+            660,
+            260
+          ]
+        ],
+        [
+          [
+            430,
+            585
+          ],
+          [
+            550,
+            540
+          ],
+          [
+            650,
+            600
+          ],
+          [
+            610,
+            685
+          ],
+          [
+            470,
+            690
+          ]
+        ]
+      ],
+      "water": [],
+      "nodes": [
+        {
+          "id": "P08",
+          "name": "Sheltered Dock",
+          "kind": "transport",
+          "pos": [
+            92,
+            550
+          ],
+          "detail": "Airship • arrival / keluar",
+          "label": [
+            20,
+            604
+          ]
+        },
+        {
+          "id": "S08",
+          "name": "Galeshield Station",
+          "kind": "safe",
+          "pos": [
+            210,
+            457
+          ],
+          "detail": "Workshop dan shelter",
+          "label": [
+            104,
+            490
+          ]
+        },
+        {
+          "id": "A01",
+          "name": "Thunderwalk Ridges",
+          "kind": "adventure",
+          "pos": [
+            450,
+            405
+          ],
+          "detail": "Dua marker M24",
+          "label": [
+            338,
+            348
+          ]
+        },
+        {
+          "id": "A02",
+          "name": "Rainveil Steps",
+          "kind": "adventure",
+          "pos": [
+            600,
+            300
+          ],
+          "detail": "Tiga marker aliran M25",
+          "label": [
+            478,
+            243
+          ]
+        },
+        {
+          "id": "A03",
+          "name": "Broken Conductor",
+          "kind": "adventure",
+          "pos": [
+            670,
+            465
+          ],
+          "detail": "Kode prosedur • M25",
+          "label": [
+            550,
+            503
+          ]
+        },
+        {
+          "id": "T08",
+          "name": "Stormneedle",
+          "kind": "tower",
+          "pos": [
+            810,
+            134
+          ],
+          "detail": "Tuning forks • ADVENTURE",
+          "label": [
+            699,
+            66
+          ]
+        },
+        {
+          "id": "D08",
+          "name": "Thunderline Vault",
+          "kind": "dungeon",
+          "pos": [
+            900,
+            294
+          ],
+          "detail": "Boss M26",
+          "label": [
+            807,
+            336
+          ]
+        },
+        {
+          "id": "FB08",
+          "name": "Stormwake Wyvern",
+          "kind": "boss",
+          "pos": [
+            542,
+            615
+          ],
+          "detail": "Field boss opsional",
+          "label": [
+            440,
+            653
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "a": "P08",
+          "b": "S08",
+          "kind": "main",
+          "via": [],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "S08",
+          "b": "A01",
+          "kind": "main",
+          "via": [
+            [
+              320,
+              452
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A01",
+          "b": "A02",
+          "kind": "main",
+          "via": [
+            [
+              520,
+              352
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A02",
+          "b": "A03",
+          "kind": "main",
+          "via": [
+            [
+              635,
+              373
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A03",
+          "b": "D08",
+          "kind": "main",
+          "via": [
+            [
+              750,
+              405
+            ],
+            [
+              820,
+              335
+            ]
+          ],
+          "gate": "M25",
+          "note": ""
+        },
+        {
+          "a": "A02",
+          "b": "T08",
+          "kind": "optional",
+          "via": [
+            [
+              690,
+              208
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A01",
+          "b": "FB08",
+          "kind": "optional",
+          "via": [
+            [
+              470,
+              510
+            ],
+            [
+              510,
+              560
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "D08",
+          "b": "T08",
+          "kind": "main",
+          "via": [
+            [
+              870,
+              212
+            ]
+          ],
+          "gate": "M26",
+          "note": "Ikuti cahaya setelah boss"
+        }
+      ],
+      "districts": [
+        "Sheltered Dock",
+        "Workshop Hall",
+        "Signal Room",
+        "Weather Shelter"
+      ],
+      "entry": "Rute udara dari W07 → Sheltered Dock",
+      "next": "M26 [R08] → koridor awan menuju W05",
+      "route": [
+        "M24: Station → Thunderwalk (meter/marker)",
+        "M25: Rainveil → Broken Conductor",
+        "M26: Thunderline Vault → Stormneedle"
+      ],
+      "transport": [
+        "Sheltered Dock • titik kapal udara",
+        "Jembatan tebing • jalur stabil tanpa fly",
+        "Koridor awan • terbuka setelah M26"
+      ],
+      "build": "Pulau batu gelap, kanopi pelindung, relay tembaga; jalan aman terpisah hazard kilat, cue terlihat, checkpoint.",
+      "unique": "Stormneedle di tebing; badai kontras dengan Aeralis.",
+      "gate": "M26 • R08",
+      "boss": "Tempest Conductor"
+    },
+    {
+      "id": "W05",
+      "chapter": 8,
+      "name": "Skyglass Vale",
+      "theme": "astral",
+      "tag": "Lembah celestial • senja prisma",
+      "colors": [
+        "#777EB3",
+        "#A4B2AC",
+        "#797DAA",
+        "#E1DEED",
+        "#D9BD76"
+      ],
+      "safe": [
+        [
+          20,
+          320
+        ],
+        [
+          302,
+          298
+        ],
+        [
+          355,
+          468
+        ],
+        [
+          270,
+          620
+        ],
+        [
+          32,
+          625
+        ],
+        [
+          0,
+          500
+        ]
+      ],
+      "lands": [
+        [
+          [
+            0,
+            280
+          ],
+          [
+            145,
+            200
+          ],
+          [
+            365,
+            210
+          ],
+          [
+            460,
+            135
+          ],
+          [
+            605,
+            120
+          ],
+          [
+            660,
+            255
+          ],
+          [
+            633,
+            420
+          ],
+          [
+            685,
+            570
+          ],
+          [
+            540,
+            675
+          ],
+          [
+            330,
+            675
+          ],
+          [
+            0,
+            625
+          ]
+        ],
+        [
+          [
+            700,
+            65
+          ],
+          [
+            855,
+            25
+          ],
+          [
+            985,
+            100
+          ],
+          [
+            1000,
+            330
+          ],
+          [
+            930,
+            480
+          ],
+          [
+            755,
+            460
+          ],
+          [
+            680,
+            340
+          ]
+        ]
+      ],
+      "water": [],
+      "nodes": [
+        {
+          "id": "X05",
+          "name": "Refuge Gate / Waystone",
+          "kind": "transport",
+          "pos": [
+            92,
+            560
+          ],
+          "detail": "Masuk dari W08 • kembali W01",
+          "label": [
+            12,
+            610
+          ]
+        },
+        {
+          "id": "S05",
+          "name": "Astral Refuge",
+          "kind": "safe",
+          "pos": [
+            210,
+            470
+          ],
+          "detail": "Archive Shelter & Annex",
+          "label": [
+            110,
+            508
+          ]
+        },
+        {
+          "id": "MP05",
+          "name": "Memorial Plaza",
+          "kind": "safe",
+          "pos": [
+            200,
+            330
+          ],
+          "detail": "Saksi / nama hilang • M14",
+          "label": [
+            98,
+            265
+          ]
+        },
+        {
+          "id": "A01",
+          "name": "Echo Terraces",
+          "kind": "adventure",
+          "pos": [
+            420,
+            412
+          ],
+          "detail": "Encounter • M15",
+          "label": [
+            337,
+            448
+          ]
+        },
+        {
+          "id": "A02",
+          "name": "Lens Station",
+          "kind": "adventure",
+          "pos": [
+            535,
+            205
+          ],
+          "detail": "3 lensa; F01–04 + R06–08",
+          "label": [
+            432,
+            139
+          ]
+        },
+        {
+          "id": "A03",
+          "name": "Echo Bridge",
+          "kind": "transport",
+          "pos": [
+            660,
+            370
+          ],
+          "detail": "Perbaiki M15 • ADVENTURE",
+          "label": [
+            568,
+            404
+          ]
+        },
+        {
+          "id": "D05",
+          "name": "Skyglass Observatory",
+          "kind": "dungeon",
+          "pos": [
+            848,
+            310
+          ],
+          "detail": "Gerbang final • M16",
+          "label": [
+            734,
+            347
+          ]
+        },
+        {
+          "id": "T05",
+          "name": "Atlas Spire",
+          "kind": "tower",
+          "pos": [
+            850,
+            137
+          ],
+          "detail": "CHALLENGE • dalam kompleks",
+          "label": [
+            744,
+            66
+          ]
+        },
+        {
+          "id": "FB05",
+          "name": "Unwritten Marshal",
+          "kind": "boss",
+          "pos": [
+            470,
+            575
+          ],
+          "detail": "Field boss opsional",
+          "label": [
+            374,
+            628
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "a": "X05",
+          "b": "S05",
+          "kind": "main",
+          "via": [],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "S05",
+          "b": "MP05",
+          "kind": "main",
+          "via": [],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "S05",
+          "b": "A01",
+          "kind": "main",
+          "via": [
+            [
+              320,
+              445
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A01",
+          "b": "A02",
+          "kind": "main",
+          "via": [
+            [
+              475,
+              330
+            ],
+            [
+              500,
+              255
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A02",
+          "b": "A03",
+          "kind": "main",
+          "via": [
+            [
+              605,
+              265
+            ],
+            [
+              635,
+              330
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        },
+        {
+          "a": "A03",
+          "b": "D05",
+          "kind": "main",
+          "via": [
+            [
+              735,
+              365
+            ],
+            [
+              795,
+              335
+            ]
+          ],
+          "gate": "M15",
+          "note": ""
+        },
+        {
+          "a": "D05",
+          "b": "T05",
+          "kind": "main",
+          "via": [],
+          "gate": "M16",
+          "note": "Kompleks dungeon sama; bukan dungeon kedua"
+        },
+        {
+          "a": "A01",
+          "b": "FB05",
+          "kind": "optional",
+          "via": [
+            [
+              448,
+              495
+            ]
+          ],
+          "gate": "",
+          "note": ""
+        }
+      ],
+      "districts": [
+        "Refuge Gate",
+        "Archive Shelter",
+        "Memorial Plaza",
+        "Safe Observatory Annex"
+      ],
+      "entry": "Koridor awan W08 → Refuge Gate",
+      "next": "M16 + M17 → epilog; Starway bebas",
+      "route": [
+        "M14: Refuge → Memorial Plaza",
+        "M15: Echo Terraces → Lens Station → bridge",
+        "M16: Observatory / Atlas Spire → Avarn",
+        "M17: epilog di SAFE, kembali ke Harbor"
+      ],
+      "transport": [
+        "Refuge Waystone • usulan posisi",
+        "Echo Bridge • terkunci hingga M15",
+        "Starway • postgame, semua region terbuka"
+      ],
+      "build": "Teras putih, prisma, bangunan gading, jembatan lebar. Spire berongga dengan cincin kompas; arena final bagian Observatory.",
+      "unique": "Atlas Spire jadi tujuan final; lembah menggantung di atas awan.",
+      "gate": "M16–17 • Ending",
+      "boss": "Avarn, the First Warden"
+    }
+  ],
+  "constraints": [
+    "Canonical region IDs, towers, existing named zones, quest flags and dungeon bosses retain original meaning.",
+    "Local schematic IDs are scoped to each region; locations and optional loops are proposed; safe district list not internal floorplan.",
+    "Main paths are ground-accessible once gates open; transport via deterministic interaction/short transition, wings never required."
+  ]
+}

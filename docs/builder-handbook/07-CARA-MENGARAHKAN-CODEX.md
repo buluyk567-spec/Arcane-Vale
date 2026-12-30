@@ -115,14 +115,14 @@ Contoh: “Saat B01 recovery setelah combo, aku tekan heavy. Boss terlihat menan
 1. P0 test arena: gunakan rig/debug yang sederhana, 1 senjata dulu. Uji dasar movement, input, hit, parry, state dan reaction. Tambah senjata kedua setelah fondasi stabil.
 2. P0 combat vs dummy/monster: satu AI melee dan satu prototype boss untuk membuktikan combo, respons, recovery, phase. Bukan implementasi semua boss.
 3. P1 W01: Luminara, 2 senjata, tiga enemy E101–103, D01 B01, main quest M01–M04, save dan satu loop reward. Gunakan scope desain resmi.
-4. Sisipkan story delivery v0.4 dan optional RE01/RE02 setelah vertical slice stabil. Uji journal, clue dan cutscene.
+4. Sisipkan story delivery  dan optional RE01/RE02 setelah vertical slice stabil. Uji journal, clue dan cutscene.
 5. Setelah lolos review baru ekspansi region, archetype, boss, mount dan transportasi. Daftar fitur handbook bukan backlog wajib.
 
 ## Definition of done milik owner
 - Fitur bisa dijalankan dan dites di tempat yang disebutkan.
 - Perilaku sesuai brief, ada contoh config dan cara tuning tanpa edit logika utama.
 - Ada hasil test nyata dan daftar yang belum dapat diuji; jika akses Studio tidak tersedia, langkah reproducible disiapkan.
-- Tidak merusak desain v0.3/v0.4 atau fitur lama.
+- Tidak merusak desain mekanik dan cerita atau fitur lama.
 - Perubahan tercatat di Git; jangan menggabungkan eksperimen besar tanpa review.
 - Frame rate dan kualitas dievaluasi langsung; jangan menyamakan “script selesai” dengan “game feel selesai”.
 
