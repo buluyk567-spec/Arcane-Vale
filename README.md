@@ -2,7 +2,7 @@
 
 **Story-driven fantasy action RPG di Roblox** — jelajahi dunia yang mulai kehilangan jalur perjalanan kunonya, pulihkan Starway bersama Adventurer's Guild, dan jalani kehidupan seorang petualang sesuai pilihanmu.
 
-> Status: konsep / pre-production v0.5 (review) · 30 Desember 2026. Belum ada implementasi gameplay di repo ini.
+> Status: konsep / pre-production v0.6 (review) · 30 Desember 2026. Belum ada implementasi gameplay di repo ini.
 > Fondasi: dokumen konsep Aetheria dari pemilik proyek, dikembangkan menjadi Arcane Vale. Seluruh nama, detail cerita, angka, dan scope adalah usulan yang dapat diubah.
 
 ## Dokumen desain — baseline v0.1 (historis)
@@ -35,9 +35,9 @@
 
 Setiap perubahan desain sebaiknya memperbarui ID wilayah/NPC/quest terkait dan status scope. Tidak perlu membangun semua konten sebelum menguji apakah loop inti menyenangkan.
 
-## Draft terbaru: v0.5 — Arms, Runes & Skybound
+## Draft terbaru: v0.6 — One Weapon, Many Runes
 
-[Buka katalog equipment v0.5](docs/v0.5/README.md): 12 keluarga senjata, 72 weapon, 72 rune, 12 wing, armor, aksesori, consumable dan material crafting. Total 308 item ber-ID unik dengan data JSON. Rune mengubah VFX dan memberikan efek berkala berdasarkan cooldown; sayap menyediakan penerbangan opsional di ADVENTURE yang sudah terbuka, bukan SAFE/CHALLENGE atau saat combat. Konsep ini menambah roadmap, bukan perluasan wajib P0/P1.
+[Buka konsep v0.6](docs/v0.6/README.md): 12 weapon dasar tanpa rarity, 24 afinitas rune unik (Rare–Mythic, masing-masing satu rarity), 288 kombinasi tanpa varian mesh baru, Grimoire satu-satunya senjata magic dengan library spell modular. Sword dan Grimoire untuk P0/P1. W01–W08, ending, boss dan wing design tetap; item selain weapon/rune tetap dengan perubahan minimum. [v0.5](docs/v0.5/README.md) disimpan sebagai histori weapon/rune; jangan impor katalog lamanya.
 
 ## v0.4 — Story Inside the Game
 
@@ -57,4 +57,4 @@ Setiap perubahan desain sebaiknya memperbarui ID wilayah/NPC/quest terkait dan s
 
 ## Panduan teknis khusus Codex
 
-[Buka Codex Development Guide](docs/codex-development/README.md) — katalog referensi Roblox resmi, bacaan desain/AI lintas engine, langkah implementasi per fitur, toolchain, dan pengujian. [AGENTS.md](AGENTS.md) mengarahkan coding agent ke konteks dan aturan proyek. Referensi ini tidak mengubah scope vertical slice v0.3–v0.5 dan belum mengimplementasikan gameplay.
+[Buka Codex Development Guide](docs/codex-development/README.md) — katalog referensi Roblox resmi, bacaan desain/AI lintas engine, langkah implementasi per fitur, toolchain, dan pengujian. [AGENTS.md](AGENTS.md) mengarahkan coding agent ke konteks dan aturan proyek. Referensi ini tidak mengubah scope vertical slice v0.3–v0.6 dan belum mengimplementasikan gameplay.
