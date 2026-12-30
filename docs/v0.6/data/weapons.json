@@ -1,0 +1,1024 @@
+{
+  "schemaVersion": "0.6-draft-1",
+  "status": "Design-only untested",
+  "sharedBasePower": 100,
+  "weaponFamilies": [
+    {
+      "code": "SW",
+      "name": "Sword",
+      "role": "Balanced one-handed duelist",
+      "rig": "pedang satu tangan, tangan bebas",
+      "range": 6,
+      "chain": [
+        "diagonal cut",
+        "return cut",
+        "short thrust",
+        "horizontal finisher"
+      ],
+      "light": [
+        0.55,
+        0.55,
+        0.64,
+        0.75
+      ],
+      "chainSec": 2.5,
+      "heavy": "Forward Cleave; charge ringan, tebas satu arah",
+      "heavyCoeff": 1.25,
+      "guard": "weapon parry dan block lemah; dodge",
+      "unique": "Flow: satu langkah directional setelah finisher yang sukses; tidak menambah i-frame atau free attack",
+      "skills": [
+        [
+          "Cross Step",
+          "lunge pendek dan cut"
+        ],
+        [
+          "Rising Edge",
+          "tebas naik dengan posture sedang"
+        ],
+        [
+          "Measured Guard",
+          "stance pendek mempersiapkan counter jika valid block/parry"
+        ]
+      ],
+      "ultimate": [
+        "Path of Steel",
+        "rangkaian tebas cepat berakhir thrust; telegraph/recovery"
+      ],
+      "counter": "tidak punya shield stability, burst/range tidak sebesar heavy/ranged",
+      "profile": [
+        4,
+        3,
+        4,
+        3,
+        3
+      ]
+    },
+    {
+      "code": "SS",
+      "name": "Sword & Shield",
+      "role": "Duelist defensif; guard dan counter",
+      "rig": "pedang satu tangan + shield terpisah di lengan kiri",
+      "range": 6,
+      "chain": [
+        "cut miring",
+        "shield jab",
+        "tebas balik",
+        "thrust penutup"
+      ],
+      "light": [
+        0.55,
+        0.45,
+        0.6,
+        0.75
+      ],
+      "chainSec": 2.4,
+      "heavy": "Shield Press; shove pendek lalu thrust; posture tinggi",
+      "heavyCoeff": 1.15,
+      "guard": "Full block + parry; stamina guard",
+      "unique": "Resolve: perfect parry memberi 1 charge untuk counter; maksimum 2, habis 6s",
+      "skills": [
+        [
+          "Harbor Riposte",
+          "counter saat guard/parry sukses; tanpa auto-aim"
+        ],
+        [
+          "Breakwater Bash",
+          "shield rush pendek, putus guard"
+        ],
+        [
+          "Circle Guard",
+          "stance pertahanan singkat, hanya frontal"
+        ]
+      ],
+      "ultimate": [
+        "Lantern Vow",
+        "dua tebasan protektif lalu tusukan cahaya; target bisa keluar dari jangkauan"
+      ],
+      "counter": "musuh flanking, heavy unblockable; dodge tetap perlu",
+      "profile": [
+        4,
+        5,
+        3,
+        4,
+        3
+      ]
+    },
+    {
+      "code": "GS",
+      "name": "Greatsword",
+      "role": "Heavy burst / posture breaker",
+      "rig": "bilah lebar dua tangan, IK tangan sekunder",
+      "range": 9,
+      "chain": [
+        "ayun mendatar",
+        "angkat bilah dari bawah",
+        "overhead cleave"
+      ],
+      "light": [
+        0.9,
+        1,
+        1.25
+      ],
+      "chainSec": 3.25,
+      "heavy": "Charged Cleave; wind-up panjang; recovery nyata, tidak auto-parry",
+      "heavyCoeff": 1.8,
+      "guard": "Brace block terbatas; tidak ada parry presisi",
+      "unique": "Weight: heavy charge meningkatkan posture damage saja sampai batas; gagal charge membuka pemain",
+      "skills": [
+        [
+          "Stonefall",
+          "overhead slam berbentuk garis"
+        ],
+        [
+          "Rising Mantle",
+          "uppercut lebar; launch hanya common ringan"
+        ],
+        [
+          "Horizon Part",
+          "tebas lebar dengan step tetap"
+        ]
+      ],
+      "ultimate": [
+        "Mountain's Answer",
+        "charge tertelegraph lalu satu impact berbentuk kipas, recovery panjang"
+      ],
+      "counter": "ranged/kiting; heavy misses costly",
+      "profile": [
+        2,
+        3,
+        5,
+        2,
+        5
+      ]
+    },
+    {
+      "code": "DB",
+      "name": "Dual Daggers",
+      "role": "Hit-and-run; speed dan precision",
+      "rig": "dua dagger, attachment tangan terpisah",
+      "range": 4.5,
+      "chain": [
+        "jab kanan",
+        "cut kiri",
+        "cross cut",
+        "pivot stab",
+        "twin withdraw"
+      ],
+      "light": [
+        0.34,
+        0.34,
+        0.4,
+        0.44,
+        0.62
+      ],
+      "chainSec": 2.15,
+      "heavy": "Twin Pierce; kedua bilah masuk satu strike registry",
+      "heavyCoeff": 0.95,
+      "guard": "dodge/deflect singkat; tidak block kontinu",
+      "unique": "Tempo: setiap 3 strike valid tanpa miss memberi langkah lincah berikutnya, tidak tambah proc rate",
+      "skills": [
+        [
+          "Slipcut",
+          "sidestep lalu cut pada target dalam jangkauan"
+        ],
+        [
+          "Twin Pin",
+          "dua stab cepat, interrupt ringan"
+        ],
+        [
+          "Backdraft",
+          "retreat slash, tanpa teleport lewat tembok"
+        ]
+      ],
+      "ultimate": [
+        "Silver Wake",
+        "empat sapuan cepat dengan arah terkunci tiap bagian, last hit recovery"
+      ],
+      "counter": "musuh armor/area besar; stamina cepat habis jika spam",
+      "profile": [
+        5,
+        1,
+        2,
+        5,
+        2
+      ]
+    },
+    {
+      "code": "KT",
+      "name": "Katana",
+      "role": "Precision duelist / draw counter",
+      "rig": "katana satu tangan dengan sarung di pinggang; tangan kedua saat tebasan berat",
+      "range": 7.5,
+      "chain": [
+        "quick draw cut",
+        "diagonal return",
+        "step slash",
+        "two-hand finishing cut"
+      ],
+      "light": [
+        0.62,
+        0.62,
+        0.66,
+        0.9
+      ],
+      "chainSec": 2.7,
+      "heavy": "Stillwater Draw; telegraph stance singkat lalu satu tebasan fokus",
+      "heavyCoeff": 1.4,
+      "guard": "timed parry; low guard stability",
+      "unique": "Focus: timing chain atau perfect parry memberi 1 stack, max 3; heavy menghabiskan stack untuk posture, bukan proc",
+      "skills": [
+        [
+          "Sheath Step",
+          "langkah pendek menghindari arah depan, tidak auto-i-frame"
+        ],
+        [
+          "Silent Arc",
+          "tebas silang presisi; satu direct strike"
+        ],
+        [
+          "Return Stroke",
+          "counter setelah perfect parry; time window terbatas"
+        ]
+      ],
+      "ultimate": [
+        "Silver Horizon",
+        "dua tebasan terarah dengan recovery jelas"
+      ],
+      "counter": "miss pada draw membuat recovery; lemah melawan kelompok dari belakang",
+      "profile": [
+        4,
+        3,
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "code": "SP",
+      "name": "Spear",
+      "role": "Spacing, thrust, lane control",
+      "rig": "tombak panjang dua tangan",
+      "range": 11,
+      "chain": [
+        "jab",
+        "thrust panjang",
+        "butt-end strike",
+        "sweep pendek"
+      ],
+      "light": [
+        0.65,
+        0.75,
+        0.5,
+        0.9
+      ],
+      "chainSec": 2.85,
+      "heavy": "Braced Thrust; satu jalur sempit, bukan hitbox penuh",
+      "heavyCoeff": 1.45,
+      "guard": "brace/deflect frontal pendek",
+      "unique": "Tip zone: kena bagian ujung dalam jangkauan ideal memberi posture bonus 15%, bukan damage wajib",
+      "skills": [
+        [
+          "Pinepoint",
+          "thrust tepat dalam lane"
+        ],
+        [
+          "Anchor Sweep",
+          "sweep untuk menciptakan jarak"
+        ],
+        [
+          "Hold the Line",
+          "brace lalu counter hanya jika enemy mendekat"
+        ]
+      ],
+      "ultimate": [
+        "Compass Lance",
+        "tiga thrust berurutan pada garis yang dibaca, terakhir sweep"
+      ],
+      "counter": "lawan sangat dekat dari samping, recovery setelah thrust panjang",
+      "profile": [
+        3,
+        3,
+        4,
+        3,
+        5
+      ]
+    },
+    {
+      "code": "WH",
+      "name": "Warhammer",
+      "role": "Stagger / guard break, AOE lambat",
+      "rig": "palu dua tangan kepala modular",
+      "range": 7,
+      "chain": [
+        "side swing",
+        "pummel",
+        "overhead smash"
+      ],
+      "light": [
+        0.9,
+        0.7,
+        1.2
+      ],
+      "chainSec": 3.05,
+      "heavy": "Foundation Crush; marker tanah dan impact singkat",
+      "heavyCoeff": 1.75,
+      "guard": "brace frontal, tanpa parry cepat",
+      "unique": "Impact: heavy dan finisher punya posture coefficient tinggi; tidak menambah hard CC tanpa batas",
+      "skills": [
+        [
+          "Anvil Drop",
+          "slam lingkaran kecil"
+        ],
+        [
+          "Rivet Drive",
+          "dorong kepala palu ke guard"
+        ],
+        [
+          "Fault Step",
+          "step pound yang menandai tanah"
+        ]
+      ],
+      "ultimate": [
+        "Resonant Anvil",
+        "dua dentuman terpisah di area, tiap cue jelas"
+      ],
+      "counter": "mobilitas minim, musuh bergerak cepat",
+      "profile": [
+        2,
+        3,
+        5,
+        2,
+        4
+      ]
+    },
+    {
+      "code": "GF",
+      "name": "Gauntlets",
+      "role": "Martial brawler, short-range pressure",
+      "rig": "sarung tangan mekanis/arcane kiri-kanan",
+      "range": 4,
+      "chain": [
+        "jab",
+        "cross",
+        "elbow",
+        "palm",
+        "step kick"
+      ],
+      "light": [
+        0.32,
+        0.35,
+        0.38,
+        0.43,
+        0.6
+      ],
+      "chainSec": 2,
+      "heavy": "Knuckle Drive; palm strike, posture tinggi pada target dekat",
+      "heavyCoeff": 1.1,
+      "guard": "timed parry tangan; guard sempit",
+      "unique": "Rhythm: dua chain berbeda membuka skill follow-up; tidak hitstun loop",
+      "skills": [
+        [
+          "Pulse Palm",
+          "dorongan pendek"
+        ],
+        [
+          "Pivot Strike",
+          "putar langkah dan elbow counter"
+        ],
+        [
+          "Ground Pulse",
+          "pukulan tanah kecil, tidak mengangkat boss"
+        ]
+      ],
+      "ultimate": [
+        "Unbound Rhythm",
+        "rangkaian pukulan original dengan finisher palm burst"
+      ],
+      "counter": "jangkauan terpendek; musuh keep-away dan hazard",
+      "profile": [
+        5,
+        3,
+        3,
+        5,
+        1
+      ]
+    },
+    {
+      "code": "CH",
+      "name": "Chain Blade",
+      "role": "Mid-range flexible arc / spacing",
+      "rig": "bilah sabit pendek dengan rantai energi visual segment; tidak fisika tiap link",
+      "range": 10,
+      "chain": [
+        "lempar arc",
+        "tarik bilah",
+        "sweep rendah",
+        "putar balik"
+      ],
+      "light": [
+        0.65,
+        0.55,
+        0.7,
+        0.85
+      ],
+      "chainSec": 2.9,
+      "heavy": "Extended Sweep; arc luas, recovery setelah tarik",
+      "heavyCoeff": 1.35,
+      "guard": "deflect ringan, dodge utama",
+      "unique": "Tension: posisi bilah extended/retracted mengubah move legal; tarik kembali sebelum heavy kedua",
+      "skills": [
+        [
+          "Tether Arc",
+          "lempar bilah dalam arc terukur"
+        ],
+        [
+          "Reel Step",
+          "tarik bilah dan step ke arah aman; tanpa pull boss"
+        ],
+        [
+          "Ring Sweep",
+          "coverage crowd, recovery panjang"
+        ]
+      ],
+      "ultimate": [
+        "Orbit Break",
+        "dua putaran bilah terarah lalu retract; tidak continuous hit"
+      ],
+      "counter": "lawan close pressure dan dinding; line-of-sight wajib",
+      "profile": [
+        3,
+        1,
+        3,
+        3,
+        5
+      ]
+    },
+    {
+      "code": "SC",
+      "name": "War Scythe",
+      "role": "Wide sweep dan multi-enemy control",
+      "rig": "gagang dua tangan dan bilah sabit besar off-axis",
+      "range": 10,
+      "chain": [
+        "wide sweep",
+        "reverse hook",
+        "vertical reap"
+      ],
+      "light": [
+        0.85,
+        0.8,
+        1.1
+      ],
+      "chainSec": 3,
+      "heavy": "Crescent Reap; sapuan lebar, wind-up terbaca",
+      "heavyCoeff": 1.5,
+      "guard": "dodge; deflect shaft terbatas",
+      "unique": "Arc coverage: jumlah target per swing dibatasi 4; bonus posture bila edge kena, tidak mendobel damage",
+      "skills": [
+        [
+          "Crescent Pull",
+          "hook kecil common di tanah, boss hanya damage ringan"
+        ],
+        [
+          "Gathering Arc",
+          "sapuan setengah lingkaran"
+        ],
+        [
+          "Waning Step",
+          "backstep reap"
+        ]
+      ],
+      "ultimate": [
+        "Full Moon Crossing",
+        "dua crescent saling silang lalu penutup satu hit"
+      ],
+      "counter": "recovery lama, target tunggal cepat",
+      "profile": [
+        3,
+        2,
+        4,
+        3,
+        5
+      ]
+    },
+    {
+      "code": "BW",
+      "name": "Bow",
+      "role": "Ranged precision, charge dan kiting",
+      "rig": "busur dan quiver kosmetik, projectile visual sendiri",
+      "range": 35,
+      "chain": [
+        "quick shot",
+        "aimed shot",
+        "draw shot"
+      ],
+      "light": [
+        0.7,
+        0.75,
+        1.1
+      ],
+      "chainSec": 2.8,
+      "heavy": "Full Draw; charge, projectile server sweeps",
+      "heavyCoeff": 1.55,
+      "guard": "tidak parry; dodge/mobile re-position",
+      "unique": "Draw: hold membuka penetrasi posture (bukan melewati tembok); release awal legal tapi damage lebih rendah",
+      "skills": [
+        [
+          "Piercing Line",
+          "charged arrow, max 2 target sejajar jika valid"
+        ],
+        [
+          "Scatter Flight",
+          "fan 3 arrows tetapi hit registry target per cast"
+        ],
+        [
+          "Trail Step",
+          "short evade lalu quick shot"
+        ]
+      ],
+      "ultimate": [
+        "Northstar Volley",
+        "marked volley pada radius kecil; ring telegraph; capped strikes"
+      ],
+      "counter": "enemy gap closer, LOS, charge recovery",
+      "profile": [
+        3,
+        1,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "code": "TM",
+      "name": "Grimoire (Tome)",
+      "role": "Only magic weapon — modular spell library; setup/control/ranged",
+      "rig": "grimoire terbuka melayang dekat tangan kiri; tangan kanan menggambar sigil; halaman, tanpa staff",
+      "range": 22,
+      "chain": [
+        "short glyph bolt",
+        "wide glyph flick",
+        "concentrated glyph bolt"
+      ],
+      "light": [
+        0.65,
+        0.7,
+        1.15
+      ],
+      "chainSec": 2.6,
+      "heavy": "Focused Inscription; charge bolt tunggal, interruption risk",
+      "heavyCoeff": 1.35,
+      "guard": "dodge + selected ward; no physical parry; boss punish windows remain reachable",
+      "unique": "Ink/Focus 100 shared; 3 slotted spells + 1 ultimate; regen 10/s setelah 1.2s tanpa cast berbayar; max 2 active marks, no stacked library or extra rune proc",
+      "skills": [
+        [
+          "Ink Lance",
+          "direct precision bolt"
+        ],
+        [
+          "Seal Burst",
+          "target-ground AoE telegraph"
+        ],
+        [
+          "Script Ward",
+          "short personal barrier, no invulnerability"
+        ]
+      ],
+      "ultimate": [
+        "Atlas Unfolded",
+        "bounded sequence of ground sigils, same timing with all runes"
+      ],
+      "counter": "close pressure, interrupted cast, line of sight, resource exhaustion; no auto aim through geometry",
+      "profile": [
+        2,
+        2,
+        3,
+        2,
+        5
+      ]
+    }
+  ],
+  "weapons": [
+    {
+      "id": "WP-SW",
+      "family": "SW",
+      "name": "Wayfarer's Sword",
+      "visual": "bilah baja sederhana, pegangan kulit; tangan bebas",
+      "basePower": 100,
+      "unlockAfter": "M01",
+      "region": "W01",
+      "source": "M01 free Guild choice; other starter unlock free via workshop",
+      "recipe": [
+        {
+          "materialId": "MAT-011",
+          "quantity": 2
+        },
+        {
+          "materialId": "MAT-012",
+          "quantity": 2
+        },
+        {
+          "materialId": "MAT-001",
+          "quantity": 1
+        }
+      ],
+      "activeRuneSlots": 1
+    },
+    {
+      "id": "WP-SS",
+      "family": "SS",
+      "name": "Harbor Guard",
+      "visual": "bilah baja + shield kayu teal",
+      "basePower": 100,
+      "unlockAfter": "M04",
+      "region": "W02",
+      "source": "training blueprint via guild after region gate; no loot rarity; free first trial then craft",
+      "recipe": [
+        {
+          "materialId": "MAT-011",
+          "quantity": 2
+        },
+        {
+          "materialId": "MAT-012",
+          "quantity": 2
+        },
+        {
+          "materialId": "MAT-001",
+          "quantity": 1
+        }
+      ],
+      "activeRuneSlots": 1
+    },
+    {
+      "id": "WP-GS",
+      "family": "GS",
+      "name": "Waybreaker",
+      "visual": "greatsword lebar dua tangan, baja matte",
+      "basePower": 100,
+      "unlockAfter": "M07",
+      "region": "W03",
+      "source": "training blueprint via guild after region gate; no loot rarity; free first trial then craft",
+      "recipe": [
+        {
+          "materialId": "MAT-011",
+          "quantity": 2
+        },
+        {
+          "materialId": "MAT-012",
+          "quantity": 2
+        },
+        {
+          "materialId": "MAT-001",
+          "quantity": 1
+        }
+      ],
+      "activeRuneSlots": 1
+    },
+    {
+      "id": "WP-DB",
+      "family": "DB",
+      "name": "Twin Needles",
+      "visual": "dua dagger ramping sepasang",
+      "basePower": 100,
+      "unlockAfter": "M04",
+      "region": "W02",
+      "source": "training blueprint via guild after region gate; no loot rarity; free first trial then craft",
+      "recipe": [
+        {
+          "materialId": "MAT-011",
+          "quantity": 2
+        },
+        {
+          "materialId": "MAT-012",
+          "quantity": 2
+        },
+        {
+          "materialId": "MAT-001",
+          "quantity": 1
+        }
+      ],
+      "activeRuneSlots": 1
+    },
+    {
+      "id": "WP-KT",
+      "family": "KT",
+      "name": "Stillwater",
+      "visual": "bilah lengkung satu sisi, sarung gelap",
+      "basePower": 100,
+      "unlockAfter": "M07",
+      "region": "W03",
+      "source": "training blueprint via guild after region gate; no loot rarity; free first trial then craft",
+      "recipe": [
+        {
+          "materialId": "MAT-011",
+          "quantity": 2
+        },
+        {
+          "materialId": "MAT-012",
+          "quantity": 2
+        },
+        {
+          "materialId": "MAT-001",
+          "quantity": 1
+        }
+      ],
+      "activeRuneSlots": 1
+    },
+    {
+      "id": "WP-SP",
+      "family": "SP",
+      "name": "Roadwatch Spear",
+      "visual": "tangkai panjang, mata tombak ganda kecil",
+      "basePower": 100,
+      "unlockAfter": "M04",
+      "region": "W02",
+      "source": "training blueprint via guild after region gate; no loot rarity; free first trial then craft",
+      "recipe": [
+        {
+          "materialId": "MAT-011",
+          "quantity": 2
+        },
+        {
+          "materialId": "MAT-012",
+          "quantity": 2
+        },
+        {
+          "materialId": "MAT-001",
+          "quantity": 1
+        }
+      ],
+      "activeRuneSlots": 1
+    },
+    {
+      "id": "WP-WH",
+      "family": "WH",
+      "name": "Stonebell",
+      "visual": "kepala palu batu-baja, grip dua tangan",
+      "basePower": 100,
+      "unlockAfter": "M10",
+      "region": "W04",
+      "source": "training blueprint via guild after region gate; no loot rarity; free first trial then craft",
+      "recipe": [
+        {
+          "materialId": "MAT-011",
+          "quantity": 2
+        },
+        {
+          "materialId": "MAT-012",
+          "quantity": 2
+        },
+        {
+          "materialId": "MAT-001",
+          "quantity": 1
+        }
+      ],
+      "activeRuneSlots": 1
+    },
+    {
+      "id": "WP-GF",
+      "family": "GF",
+      "name": "Iron Rhythm",
+      "visual": "sepasang gauntlet baja dengan pelindung jari",
+      "basePower": 100,
+      "unlockAfter": "M10",
+      "region": "W04",
+      "source": "training blueprint via guild after region gate; no loot rarity; free first trial then craft",
+      "recipe": [
+        {
+          "materialId": "MAT-011",
+          "quantity": 2
+        },
+        {
+          "materialId": "MAT-012",
+          "quantity": 2
+        },
+        {
+          "materialId": "MAT-001",
+          "quantity": 1
+        }
+      ],
+      "activeRuneSlots": 1
+    },
+    {
+      "id": "WP-CH",
+      "family": "CH",
+      "name": "Tetherfang",
+      "visual": "bilah kecil dan rantai artikulasi terkontrol",
+      "basePower": 100,
+      "unlockAfter": "M13",
+      "region": "W06",
+      "source": "training blueprint via guild after region gate; no loot rarity; free first trial then craft",
+      "recipe": [
+        {
+          "materialId": "MAT-011",
+          "quantity": 2
+        },
+        {
+          "materialId": "MAT-012",
+          "quantity": 2
+        },
+        {
+          "materialId": "MAT-001",
+          "quantity": 1
+        }
+      ],
+      "activeRuneSlots": 1
+    },
+    {
+      "id": "WP-SC",
+      "family": "SC",
+      "name": "Harvest Arc",
+      "visual": "sabit perang, tangkai kayu-baja",
+      "basePower": 100,
+      "unlockAfter": "M13",
+      "region": "W06",
+      "source": "training blueprint via guild after region gate; no loot rarity; free first trial then craft",
+      "recipe": [
+        {
+          "materialId": "MAT-011",
+          "quantity": 2
+        },
+        {
+          "materialId": "MAT-012",
+          "quantity": 2
+        },
+        {
+          "materialId": "MAT-001",
+          "quantity": 1
+        }
+      ],
+      "activeRuneSlots": 1
+    },
+    {
+      "id": "WP-BW",
+      "family": "BW",
+      "name": "Trailbow",
+      "visual": "busur lengkung kayu, quiver",
+      "basePower": 100,
+      "unlockAfter": "M07",
+      "region": "W03",
+      "source": "training blueprint via guild after region gate; no loot rarity; free first trial then craft",
+      "recipe": [
+        {
+          "materialId": "MAT-011",
+          "quantity": 2
+        },
+        {
+          "materialId": "MAT-012",
+          "quantity": 2
+        },
+        {
+          "materialId": "MAT-001",
+          "quantity": 1
+        }
+      ],
+      "activeRuneSlots": 1
+    },
+    {
+      "id": "WP-TM",
+      "family": "TM",
+      "name": "Atlas Primer",
+      "visual": "buku bersampul teal terbuka, halaman parchment",
+      "basePower": 100,
+      "unlockAfter": "M01",
+      "region": "W01",
+      "source": "M01 free Guild choice; other starter unlock free via workshop",
+      "recipe": [
+        {
+          "materialId": "MAT-011",
+          "quantity": 2
+        },
+        {
+          "materialId": "MAT-012",
+          "quantity": 2
+        },
+        {
+          "materialId": "MAT-001",
+          "quantity": 1
+        }
+      ],
+      "activeRuneSlots": 1
+    }
+  ],
+  "grimoire": {
+    "focusMax": 100,
+    "regenPerSec": 10,
+    "regenDelaySec": 1.2,
+    "activeSkillSlots": 3,
+    "ultimateSlots": 1,
+    "defaultSkills": [
+      "SPELL-INK",
+      "SPELL-BURST",
+      "SPELL-WARD"
+    ],
+    "spellLibrary": [
+      {
+        "id": "SPELL-INK",
+        "name": "Ink Lance",
+        "role": "damage",
+        "behavior": "long single bolt at line-of-sight target",
+        "focusCost": 20,
+        "cooldownSec": 5,
+        "castSec": 0.45,
+        "recoverySec": 0.6,
+        "coefficient": 1.55,
+        "proc": "direct hit",
+        "unlockAfter": "M01"
+      },
+      {
+        "id": "SPELL-BURST",
+        "name": "Seal Burst",
+        "role": "area",
+        "behavior": "ground sigil, detonation visible, max 4 targets",
+        "focusCost": 30,
+        "cooldownSec": 9,
+        "castSec": 0.7,
+        "recoverySec": 0.7,
+        "coefficient": 1.25,
+        "proc": "direct hit",
+        "unlockAfter": "M01"
+      },
+      {
+        "id": "SPELL-WARD",
+        "name": "Script Ward",
+        "role": "defense",
+        "behavior": "barrier 12% maxHP for 2.5s; replaces, cannot stack",
+        "focusCost": 25,
+        "cooldownSec": 14,
+        "castSec": 0.35,
+        "recoverySec": 0.45,
+        "coefficient": 0,
+        "proc": "none",
+        "unlockAfter": "M01"
+      },
+      {
+        "id": "SPELL-FAN",
+        "name": "Quill Fan",
+        "role": "crowd",
+        "behavior": "cone glyphs max 3 targets, one hit each",
+        "focusCost": 25,
+        "cooldownSec": 7,
+        "castSec": 0.5,
+        "recoverySec": 0.65,
+        "coefficient": 1.15,
+        "proc": "direct hit",
+        "unlockAfter": "M04"
+      },
+      {
+        "id": "SPELL-THREAD",
+        "name": "Binding Script",
+        "role": "control",
+        "behavior": "short tether marker slows commons 20% 2s; boss no slow, recovery posture 3%",
+        "focusCost": 30,
+        "cooldownSec": 12,
+        "castSec": 0.6,
+        "recoverySec": 0.7,
+        "coefficient": 0.8,
+        "proc": "direct hit",
+        "unlockAfter": "M04"
+      },
+      {
+        "id": "SPELL-WAVE",
+        "name": "Margin Wave",
+        "role": "space",
+        "behavior": "short forward crescent, knockback commons within collision; boss no push",
+        "focusCost": 25,
+        "cooldownSec": 10,
+        "castSec": 0.55,
+        "recoverySec": 0.6,
+        "coefficient": 1.2,
+        "proc": "direct hit",
+        "unlockAfter": "M04"
+      },
+      {
+        "id": "SPELL-STEP",
+        "name": "Page Step",
+        "role": "mobility",
+        "behavior": "4-stud grounded sidestep at legal destination; no i-frames or passing walls",
+        "focusCost": 20,
+        "cooldownSec": 10,
+        "castSec": 0.25,
+        "recoverySec": 0.45,
+        "coefficient": 0,
+        "proc": "none",
+        "unlockAfter": "M04"
+      },
+      {
+        "id": "SPELL-MEND",
+        "name": "Mending Verse",
+        "role": "sustain",
+        "behavior": "restore own 7% maxHP over 3s; shares healing category, interrupted if cast fails",
+        "focusCost": 35,
+        "cooldownSec": 20,
+        "castSec": 0.8,
+        "recoverySec": 0.6,
+        "coefficient": 0,
+        "proc": "none",
+        "unlockAfter": "M04"
+      }
+    ],
+    "ultimate": "Atlas Unfolded",
+    "loadoutChange": "SAFE out of combat, fixed skill slots, independent of rune",
+    "oneRune": true
+  }
+}
