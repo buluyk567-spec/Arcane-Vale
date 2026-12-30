@@ -1,4 +1,7 @@
 # Arcane Runes — 12 elements × six rarity levels
+
+> **Superseded oleh [v0.6 — One Weapon, Many Runes](../v0.6/README.md) untuk weapon/rune dan progression senjata.** Bagian ini adalah arsip desain v0.5; jangan implementasi rarity/tier weapon, rune per tier, Staff atau P1 weapon lama. Wings, armor, accessories, consumables yang tidak konflik tetap berlaku. Data canonical ada di [v0.6/data](../v0.6/data/README.md).
+
 [Return to v0.5](README.md) | [Weapon catalog](WEAPON_CATALOG.md)
 
 Rune is a replaceable elemental modification for any weapon. The Rune Workbench is a service inside existing safe-zone forge/guild network, no new named NPC required. Bram can teach it in Luminara Harbor after M02; P1 implementation optional after weapon baseline stable. Quest remains playable without runes.
