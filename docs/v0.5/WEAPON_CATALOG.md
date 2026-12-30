@@ -1,4 +1,7 @@
 # Weapon Catalog — 12 combat archetypes, 72 item variants
+
+> **Superseded oleh [v0.6 — One Weapon, Many Runes](../v0.6/README.md) untuk weapon/rune dan progression senjata.** Bagian ini adalah arsip desain v0.5; jangan implementasi rarity/tier weapon, rune per tier, Staff atau P1 weapon lama. Wings, armor, accessories, consumables yang tidak konflik tetap berlaku. Data canonical ada di [v0.6/data](../v0.6/data/README.md).
+
 [Return to v0.5](README.md) | [Runes](RUNE_SYSTEM.md)
 
 Design principle: similar to how fighting RPGs and classless action games create different movement identities per weapon, each Arcane Vale weapon family has a unique original stance, spacing, recovery, guard behavior, skill kit and ultimate. Rarity reskins/enhances a weapon without deleting its combat identity. All families can use the same rune framework. **No action choreography or proprietary game item copied.**
