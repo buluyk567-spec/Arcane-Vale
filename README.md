@@ -50,3 +50,7 @@ Setiap perubahan desain sebaiknya memperbarui ID wilayah/NPC/quest terkait dan s
 ## Panduan pribadi builder — Indra
 
 [Buka Builder Handbook](docs/builder-handbook/README.md): kamus istilah, panduan belajar Roblox/Blender, cara mendesain combat dan boss AI, world building, cinematic, serta template prompt dan test untuk mengarahkan Codex. Ini bahan belajar, bukan perubahan desain atau checklist implementasi wajib.
+
+## Panduan teknis khusus Codex
+
+[Buka Codex Development Guide](docs/codex-development/README.md) — katalog referensi Roblox resmi, bacaan desain/AI lintas engine, langkah implementasi per fitur, toolchain, dan pengujian. [AGENTS.md](AGENTS.md) mengarahkan coding agent ke konteks dan aturan proyek. Referensi ini tidak mengubah scope v0.3/v0.4 dan belum mengimplementasikan gameplay.
