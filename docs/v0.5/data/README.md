@@ -1,4 +1,7 @@
 # v0.5 catalog data — design-only
+
+> **ARCHIVE ONLY.** Do not import v0.5 weapon/rune or equipment JSON into new work. Use [v0.6 canonical dataset](../../v0.6/data/README.md); old files retained for history and migration mapping.
+
 [Return to equipment design](../README.md)
 
 These JSON files complement the human-readable design; they do not contain executable Luau or implemented gameplay. Treat values as provisional sandbox tuning, not a claim of tested balance.
