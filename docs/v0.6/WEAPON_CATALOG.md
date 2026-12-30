@@ -1,4 +1,4 @@
-# Weapon Catalog — 12 identitas, tanpa rarity
+# Weapon Catalog — 13 identitas, tanpa rarity
 [Kembali](README.md) | [Rune](RUNE_SYSTEM.md) | [Grimoire](GRIMOIRE.md)
 
 Semua weapon set sama-sama P=100; tidak ada Common Sword, Mythic Sword, weapon tier, levelling upgrade, atau model elemen. Pemain bisa memilih tipe berdasar cara bermain. Setiap weapon tetap satu model neutral + attachment, satu rig gerak (idle/walk/run/jump/dodge/parry bila cocok, wield/stow, chain, heavy, skill, finisher), satu konfigurasi attack timing dan satu socket. Sword & Shield dan dual/paired weapons adalah satu set, bukan dua socket. Bow tetap ranged fisik, Grimoire satu-satunya magic. Semua bisa pakai rune atau tanpa rune; no mandatory rune/class check boss.
@@ -13,13 +13,14 @@ Semua weapon set sama-sama P=100; tidak ada Common Sword, Mythic Sword, weapon t
 | WP-KT | Katana — Stillwater | timing presisi, parry dan draw; kesalahan timing memberi celah | 7.5 | 103.7 |
 | WP-SP | Spear — Roadwatch Spear | jangkauan dan kontrol garis; lemah jika musuh sangat dekat atau menyamping | 11 | 98.2 |
 | WP-WH | Warhammer — Stonebell | stagger dan guard break; lambat, lock recovery panjang | 7 | 91.8 |
-| WP-GF | Gauntlets — Iron Rhythm | pressure jarak sangat dekat; sulit mengejar target jauh, posture per hit kecil | 4 | 104.0 |
+| WP-FI | Fist — Waywind Gloves | full-body martial arts, footwork lincah, jab/kick; sangat pendek dan rentan crowd/heavy armor | 4.5 | 99.5 |
 | WP-CH | Chain Blade — Tetherfang | kontrol jarak menengah, sapuan fleksibel; butuh retract dan posisi | 10 | 94.8 |
 | WP-SC | War Scythe — Harvest Arc | area sweep dan crowd; lambat dan sebagian damage tersebar antar target | 10 | 91.7 |
 | WP-BW | Bow — Trailbow | ranged fisik dan precision charge; perlu aim, line of sight, lemah saat dijepit | 35 | 91.1 |
+| WP-RV | Revolver — Copper Meridian | tembakan presisi jarak menengah, strafing, tempo reload; rentan saat reload, crowd dan target jauh | 24 | 93.3* |
 | WP-TM | Grimoire (Tome) — Atlas Primer | fleksibel (serang, kontrol, proteksi); cast interruption, Focus, jangkauan dan slot terbatas | 22 | 96.2 |
 
-*Raw chain adalah total coefficient ×100 dibagi durasi nominal chain bila semua hit mengenai dummy tanpa armor. Rentang awal 91.1–104.0 P/s (bow/ranged dan crowd coverage mendapatkan kompensasi reach/target; gauntlet membutuhkan uptime jarak dekat). **Bukan DPS nyata atau bukti seimbang**. Measure startup/recovery, hit confirm, stamina, miss rate, tangible punish, projectile travel, boss moving, guard/posture, skill burst, AoE serta effective uptime. Target single-target mixed rotation 90–110% median dalam kondisi uji seragam, setiap keluarga punya paling sedikit satu kekuatan dan kelemahan nyata. Uji boss fast, slow armor, mobile/ranged, swarm, 3 menit resource/skills, pemain berbeda, keyboard/mobile. Tidak ada senjata wajib atau kategori superior. Adjust coefficient/lag/resource dulu, bukan menambah rarity. Jika ada scaling level karakter global nanti, apply P yang sama ke semua weapons dan rune snapshot; saat ini P tetap 100.
+*Raw chain adalah total coefficient ×100 dibagi durasi nominal chain bila semua hit mengenai dummy tanpa armor. Rentang awal 91.1–103.7 P/s (bow/ranged dan crowd coverage mendapatkan kompensasi reach/target; Fist membutuhkan uptime jarak dekat; angka Revolver termasuk reload setelah dua rangkaian: 5.6P ×100 / 6 detik = 93.3 P/s, bukan 133.3 burst sebelum reload). **Bukan DPS nyata atau bukti seimbang**. Measure startup/recovery, hit confirm, stamina, miss rate, tangible punish, projectile travel, boss moving, guard/posture, skill burst, AoE serta effective uptime. Target single-target mixed rotation 90–110% median dalam kondisi uji seragam, setiap keluarga punya paling sedikit satu kekuatan dan kelemahan nyata. Uji boss fast, slow armor, mobile/ranged, swarm, 3 menit resource/skills, pemain berbeda, keyboard/mobile. Tidak ada senjata wajib atau kategori superior. Adjust coefficient/lag/resource dulu, bukan menambah rarity. Jika ada scaling level karakter global nanti, apply P yang sama ke semua weapons dan rune snapshot; saat ini P tetap 100.
 
 ## Moveset tiap senjata
 ### Sword (SW) — Wayfarer's Sword
@@ -99,16 +100,19 @@ Semua weapon set sama-sama P=100; tidak ada Common Sword, Mythic Sword, weapon t
 - Counter: mobilitas minim, musuh bergerak cepat.
 - Blueprint: W04 setelah M10; training blueprint via guild after region gate; no loot rarity; free first trial then craft.
 
-### Gauntlets (GF) — Iron Rhythm
-- Model/stance: sepasang gauntlet baja dengan pelindung jari; sarung tangan mekanis/arcane kiri-kanan.
-- Role: pressure jarak sangat dekat; sulit mengejar target jauh, posture per hit kecil.
-- Light combo: jab (0.32P) → cross (0.35P) → elbow (0.38P) → palm (0.43P) → step kick (0.6P). Durasi total 2s.
-- Heavy: Knuckle Drive; palm strike, posture tinggi pada target dekat (1.1P); guard/defense: timed parry tangan; guard sempit.
-- Signature: Rhythm: dua chain berbeda membuka skill follow-up; tidak hitstun loop.
-- Skill 1/2/3: Pulse Palm — dorongan pendek; Pivot Strike — putar langkah dan elbow counter; Ground Pulse — pukulan tanah kecil, tidak mengangkat boss.
-- Ultimate: Unbound Rhythm — rangkaian pukulan original dengan finisher palm burst.
-- Counter: jangkauan terpendek; musuh keep-away dan hazard.
-- Blueprint: W04 setelah M10; training blueprint via guild after region gate; no loot rarity; free first trial then craft.
+### Fist (Light Gloves) (FI) — Waywind Gloves
+- Model/stance: sarung tangan ringan fingerless kain arang, balut pergelangan krem dan jahitan kompas teal; tangan kosong jika cosmetic hide dijalankan, hitbox tetap sama; sepasang glove kain/kulit fingerless, simbol rune netral di pergelangan; optional hide mesh tetap equip WP-FI; hands/feet visual anchors.
+- Role: Agile hand-to-hand duelist; punches, kicks, footwork, hit-and-run.
+- Light combo: quick lead punch (0.32P) → return punch (0.35P) → stepping kick (0.44P) → turning palm strike (0.43P) → sweeping kick finisher (0.65P). Durasi total 2.2s.
+- Heavy: Crescent Heel; wind-up terlihat lalu tendangan berat; recovery tidak bisa dihapus (1.12P); guard/defense: timed forearm deflect/parry jika window sah; weak block, global dodge; no permanent i-frames.
+- Signature: Footwork: perfect dodge atau chain finisher valid memberi 1 Flow token max 1 selama 4s. Gunakan untuk directional recovery step pendek setelah langkah yang diizinkan, tidak memberi i-frame/damage/cancel active strike, cooldown 6s; no teleport/no stacking.
+- Skill 1/2/3: Swift Crossing — langkah menyamping legal dengan pukulan tunggal; tetap punya startup/recovery; Crescent Rush — dua contact asli (palm dan kick), satu rune proc maksimal per cast; Quiet Reversal — setelah perfect parry valid, satu tendangan counter ke target yang masih dalam reach; miss/expiry tidak auto-hit.
+- Ultimate: Four Winds Form — rangkaian singkat hand-foot original dengan finisher spinning kick dan impact ring lokal; target boleh keluar, bukan grab/cutscene lock; no rune proc.
+- Counter: range pendek, armor berat dan crowd flanking; tidak bisa mengunci lawan dengan hitstun; gunakan spacing, dodge, punish.
+- Blueprint: W02 setelah M04; training blueprint via guild after region gate; no loot rarity; free first trial then craft.
+- Rarity: tidak ada; base P=100, 1 rune socket.
+
+**Motion / rune:** locomotion gesit dengan stance tangan terbuka, sidestep, light punches, stepping kick, sweep, recoil dan reset ke stance. VFX idle dari wrist anchors; saat serang, gunakan role contact aktual (RightHand/LeftHand/RightFoot/LeftFoot). Semua bagian tubuh adalah 1 weapon set, 1 direct hit per strike per target, 1 rune proc per aksi/cast. Glove boleh disembunyikan untuk tampilan tangan kosong, tapi slot dan timing tetap WP-FI. Unequip semua weapon tidak memberikan moveset gratis. Jangan membuat model glove per rune, jangan membuat Fist + Gauntlets sebagai jenis terpisah. **WP-GF retired**, map ke WP-FI jika ada test save.
 
 ### Chain Blade (CH) — Tetherfang
 - Model/stance: bilah kecil dan rantai artikulasi terkontrol; bilah sabit pendek dengan rantai energi visual segment; tidak fisika tiap link.
@@ -143,6 +147,20 @@ Semua weapon set sama-sama P=100; tidak ada Common Sword, Mythic Sword, weapon t
 - Counter: enemy gap closer, LOS, charge recovery.
 - Blueprint: W03 setelah M07; training blueprint via guild after region gate; no loot rarity; free first trial then craft.
 
+### Revolver (RV) — Copper Meridian
+- Model/stance: pistol revolver fantasi, profil kompak kuningan matte dengan garis kompas, grip kayu gelap; mekanisme fiksi dan rune neutral; satu pistol revolver fantasi mekanis original, kuningan matte, pegangan gelap dan ornamen kompas Ironpeak; fictional charge cells, bukan replika firearm nyata.
+- Role: Physical mid-range skirmisher; shoot, strafe, reload and precise punish.
+- Light combo: quick shot (0.85P) → paced shot (0.85P) → focused finisher shot (1.1P). Durasi total 2.1s.
+- Heavy: Measured Shot; charge satu tembakan ber-posture sedang dan recovery jelas (1.35P); guard/defense: dodge dan spacing; no block/parry requirement, no automatic ranged parry.
+- Signature: Six charged shots max (fictional gameplay resource). Setiap direct basic/heavy menghabiskan 1. Manual reload 1.8s, tidak auto refill saat swap; commit setelah recovery. Reload interrupted by valid dodge/hit keeps previous ammo, no partial duplicate. No real-world ammo crafting or paid ammo. 2 chains × 2.1s + reload 1.8s = 6s total..
+- Skill 1/2/3: Copper Step — satu charged shot setelah langkah pendek legal, tetap bisa miss; cost 1; Split Chime — dua direct shot berurutan dengan recovery, cost 2, max 1 rune proc seluruh cast; Anchor Shot — satu focused shot untuk posture pada recovery lawan; cost 1, no boss stun guarantee.
+- Ultimate: Last Meridian — two bounded cinematic shots with telegraph and recovery, cost 2 charges + normal ultimate gauge, no rune proc and no dodge-lock on target.
+- Counter: reload openings, shorter range than Bow, direct hit line-of-sight, no wall penetration, short target pressure and crowd.
+- Blueprint: W04 setelah M10; Ironpeak guild training blueprint after region gate; no loot rarity; free trial then craft.
+- Rarity: tidak ada; base P=100, 1 rune socket.
+
+**Distinction from Bow:** Bow = longer reach (35 studs), charge/aim precision, no reload magazine; Revolver = 24 studs, rapid punctuated shots, deliberate reload gap. Shared stamina for movement; Charge is separate, Water rune restores eligible stamina only, never ammo. Three skills use 1/2/1 charge, ultimate 2 charges + gauge; no free shot on empty, rejected action not consume extra charge. Server-authoritative charge count, aim angle/range/LOS/collision, no shooting through walls, no ranged auto-parry, no point-blank free stagger; no real-world ammunition mechanics. Reload only when legal, cannot refill with swap/re-equip, no ammo item grind. Firing VFX muzzle and projectile/tracer, same common rune hit resolver.
+
 ### Grimoire (Tome) (TM) — Atlas Primer
 - Model/stance: buku bersampul teal terbuka, halaman parchment; grimoire terbuka melayang dekat tangan kiri; tangan kanan menggambar sigil; halaman, tanpa staff.
 - Role: fleksibel (serang, kontrol, proteksi); cast interruption, Focus, jangkauan dan slot terbatas.
@@ -162,3 +180,9 @@ Semua weapon set sama-sama P=100; tidak ada Common Sword, Mythic Sword, weapon t
 - Basic combat, skills, ultimate damage/collision/timing sama untuk WP-SW tanpa rune dan WP-SW dengan Fire, Ice, Holy dan sebagainya. Hanya efek rune setelah direct hit sah yang berbeda; aura visual mengikuti anchor weapon. Tidak ada varian skill per element (Grimoire spell library dipilih independen).
 
 Kontrol awal M1 light, heavy, dodge, dash, parry/guard, 3 skill dan ultimate; binding aktual mengikuti controller proyek. Same UI across families; mobile/touch fallback. Animasi dibuat original; prinsip fighting-game spacing/momentum dari Shadow Fight dan diferensiasi weapon class Monster Hunter.
+
+## Referensi penambahan Fist dan Revolver (original, bukan salinan)
+- [Elden Ring: Shadow of the Erdtree hands-on — PlayStation Blog](https://blog.playstation.com/2024/06/04/elden-ring-shadow-of-the-erdtree-hands-on-report/): hand-to-hand sebagai weapon class dengan pukulan dan tendangan.
+- [Nioh 2: Darkness in the Capital — Team Ninja/PlayStation Blog](https://blog.playstation.com/?p=342281): Fists sebagai gameplay berbeda dalam action RPG.
+- [Sifu — Steam](https://store.steampowered.com/app/2138710/Sifu/): kelincahan, defense timing, spacing dan combo.
+- [Bloodborne combat details — PlayStation Blog](https://blog.playstation.com/?p=137340) dan [Remnant II — Steam](https://store.steampowered.com/app/1282100/REMNANT_II/): konsep ranged firearms di dunia action RPG fantasi dan melee/ranged punya trade-off. Copper Meridian bukan salinan pistol atau sistem firearm game tersebut.
