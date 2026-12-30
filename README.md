@@ -46,3 +46,7 @@ Setiap perubahan desain sebaiknya memperbarui ID wilayah/NPC/quest terkait dan s
 ## Narrative expansion draft v0.2 (arsip)
 
 [Baca draft perluasan dunia, 8 wilayah, alur lengkap, ending dan dialog NPC](docs/v0.2/README.md). Versi v0.2 adalah proposal review di branch tersendiri; dokumen v0.1 di atas tetap sebagai baseline dan belum diganti.
+
+## Panduan pribadi builder — Indra
+
+[Buka Builder Handbook](docs/builder-handbook/README.md): kamus istilah, panduan belajar Roblox/Blender, cara mendesain combat dan boss AI, world building, cinematic, serta template prompt dan test untuk mengarahkan Codex. Ini bahan belajar, bukan perubahan desain atau checklist implementasi wajib.
