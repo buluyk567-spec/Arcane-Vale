@@ -63,7 +63,7 @@ Untuk dunia langit, gunakan lapisan pulau dengan jarak visual; bayangkan jauh/da
 |---|---|
 | Mount / dismount / summon / dismiss | Naik, turun, memanggil dan menghilangkan kendaraan/hewan. |
 | Rider attachment / seat / weld | Titik/penghubung posisi pemain pada mount. Sesuaikan pose dan posisi; jangan membuat attachment bertabrakan sendiri. |
-| Locomotion controller | Sistem membaca gerak dan mengatur speed, turn, idle/walk/run. |
+| Locomotion controller | Sistem membaca gerak dan mengatur speed, turn, idle/walk/sprint (tanpa mode run normal). |
 | Ground check / slope limit | Memeriksa tanah dan lereng agar mount tidak mendaki dinding. |
 | Rider animation | Animasi posisi duduk, gerak tubuh pemain sesuai mount. |
 | Safe dismount | Turun di lokasi valid, tidak menembus batu/jatuh; jika tidak ada tempat aman, tolak dengan jelas. |

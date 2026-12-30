@@ -46,7 +46,7 @@ Konsep visual → model 3D → UV/material → rig → animasi → export dan im
 | Pose-to-pose | Membuat pose kunci dulu: persiapan, kontak, follow-through, recovery. |
 | Anticipation | Gerakan awal yang memberi tanda dan membangun tenaga. |
 | Follow-through / secondary motion | Kelanjutan gerak dan reaksi bagian tambahan seperti kain/rambut. |
-| Locomotion | Animasi gerak sehari-hari (idle, walk, run, sprint, strafe, jump, landing). |
+| Locomotion | Animasi gerak sehari-hari (idle, walk, sprint, strafe, jump, landing). |
 | Animation blending / fade | Transisi antartrack supaya gerakan tidak tiba-tiba kaku. |
 | Animation priority | Prioritas track di Roblox, misalnya action menimpa idle pada sendi yang dianimasikan. |
 | Animation marker | Penanda audio/hit/footstep pada timeline Roblox. |

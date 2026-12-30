@@ -1,7 +1,7 @@
 # Weapon Catalog — 13 identitas, tanpa rarity
 [Kembali](README.md) | [Rune](RUNE_SYSTEM.md) | [Grimoire](GRIMOIRE.md)
 
-Semua weapon set sama-sama P=100; tidak ada Common Sword, Mythic Sword, weapon tier, levelling upgrade, atau model elemen. Pemain bisa memilih tipe berdasar cara bermain. Setiap weapon tetap satu model neutral + attachment, satu rig gerak (idle/walk/run/jump/dodge/parry bila cocok, wield/stow, chain, heavy, skill, finisher), satu konfigurasi attack timing dan satu socket. Sword & Shield dan dual/paired weapons adalah satu set, bukan dua socket. Bow tetap ranged fisik, Grimoire satu-satunya magic. Semua bisa pakai rune atau tanpa rune; no mandatory rune/class check boss.
+Semua weapon set sama-sama P=100; tidak ada Common Sword, Mythic Sword, weapon tier, levelling upgrade, atau model elemen. Pemain bisa memilih tipe berdasar cara bermain. Setiap weapon tetap satu model neutral + attachment, satu rig gerak (idle/walk/sprint/jump/dodge/parry bila cocok, wield/stow, chain, heavy, skill, finisher), satu konfigurasi attack timing dan satu socket. Sword & Shield dan dual/paired weapons adalah satu set, bukan dua socket. Bow tetap ranged fisik, Grimoire satu-satunya magic. Semua bisa pakai rune atau tanpa rune; no mandatory rune/class check boss.
 
 ## Perbandingan
 | ID | Senjata / nama dasar | Kelebihan & kelemahan | Reach (studs) | Raw chain P/s* |

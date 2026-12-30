@@ -8,17 +8,16 @@
 
 | Action ID | Tombol PC | Cara kerja |
 |---|---|---|
-| Move | W A S D | Tahan untuk bergerak kontinu relatif terhadap kamera; tanpa tap berulang. Default run (16 studs/s, tuning awal). |
+| Move | W A S D | Tahan untuk bergerak kontinu relatif terhadap kamera; tanpa tap berulang. Default walk (10 studs/s, tuning awal). |
 | CameraLook | Mouse | Third-person; arah kamera/aim mengikuti input mouse. |
-| WalkModifier | Left Alt (tahan) + WASD | Jalan pelan (10 studs/s) selama tombol ditahan. |
-| Sprint | Left Ctrl (tahan) + WASD | Sprint di luar combat bila state dan stamina mengizinkan (21 studs/s); kembali ke run saat dilepas. |
+| Sprint | Left Ctrl (tahan) + WASD | Sprint di luar combat bila state dan stamina mengizinkan (21 studs/s); kembali ke walk saat dilepas. |
 | Jump | Space | Lompat saat grounded/legal; landing cue; tidak memberi i-frame otomatis. |
 | Dash | Left Shift | Tap sekali untuk perpindahan cepat; arah WASD, atau maju relatif arah karakter jika netral. Mobilitas, **bukan i-frame**. |
 | Dodge | C | Tap dengan arah WASD untuk evade; tanpa arah melakukan backstep. Hanya dodge memakai window i-frame terbatas sesuai combat spec. |
 | CombatCameraToggle | V | Toggle kamera shift-lock-like saat eksplorasi; combat otomatis memakai orientasi yang sesuai. |
 | LockOn | Q | Toggle target lock untuk target valid; tetap bisa bertarung tanpa lock-on. |
 
-Dash dan dodge punya ActionId, animasi, state, cooldown/cancel gate yang berbeda. Dash tidak menggantikan dodge, dan neither action boleh melewati dinding, ledge, zone gate, atau recovery yang belum legal. Speed/resource/frames masih tuning, jangan menjadikan draft sebagai balance final. Jika modifier walk dan sprint ditekan bersamaan, walk menang; sprint tetap tidak aktif dalam combat.
+Dash dan dodge punya ActionId, animasi, state, cooldown/cancel gate yang berbeda. Dash tidak menggantikan dodge, dan neither action boleh melewati dinding, ledge, zone gate, atau recovery yang belum legal. Speed/resource/frames masih tuning, jangan menjadikan draft sebagai balance final. Grounded locomotion hanya Walk dan Sprint (plus Idle bila tidak bergerak); tidak ada mode run normal atau modifier Alt. Sprint tetap tidak aktif dalam combat.
 
 ## 2. Combat: sama untuk semua weapon
 
@@ -73,5 +72,5 @@ Esc tetap untuk menu sistem Roblox; input chat/text tidak menjalankan skill. Mou
 - Gunakan satu resolver mode/action state. Priority: death/respawn > cinematic/dialogue/text/menu > flight > ground combat/explore. Saat mode flight, Shift/Ctrl/Space tidak boleh diteruskan ke dash/sprint/jump; serangan dan skill diblokir. Input yang ditangkap UI tidak boleh bocor ke gameplay.
 - Matikan kompetisi native Shift-lock/custom dash di proyek gameplay. Pastikan mode kamera/input tidak mengambil RMB saat HeavyAttack legal; pisahkan UI pointer dan mouse look. Pastikan hotbar bawaan tidak merebut 1–3. Jangan mengorbankan menu/chat native.
 - Input client memicu request ActionId; server validasi state, timing, resource, cooldown, hit/collision, izin zona. Hapus held keys/combo queue saat death, respawn, cutscene, travel atau mode switch; jangan menyalakan kembali aksi yang sudah tidak legal. Jangan percaya input client sebagai damage/hit result.
-- Test checklist (belum dijalankan): WASD hold tanpa tap, walk/run/sprint transition, jump/landing, Shift tidak menyalakan shift-lock/dodge, C tidak memicu dash, F tap/hold sesuai weapon, Grimoire F tidak cast Ward, 1–3/R berbeda, Q/V tidak bentrok, UI/text focus tidak memicu attack, input held tidak stuck setelah respawn, FPS dan kontrol responsif, dash/dodge tidak tembus rintangan. Setelah flight disetujui, test ulang Shift/Ctrl/Space hanya melakukan aksi flight saat terbang.
+- Test checklist (belum dijalankan): WASD hold tanpa tap, walk/sprint transition (Alt bukan binding; Ctrl release kembali ke walk), jump/landing, Shift tidak menyalakan shift-lock/dodge, C tidak memicu dash, F tap/hold sesuai weapon, Grimoire F tidak cast Ward, 1–3/R berbeda, Q/V tidak bentrok, UI/text focus tidak memicu attack, input held tidak stuck setelah respawn, FPS dan kontrol responsif, dash/dodge tidak tembus rintangan. Setelah flight disetujui, test ulang Shift/Ctrl/Space hanya melakukan aksi flight saat terbang.
 - Semua perubahan binding harus menggunakan data JSON dan memperbarui tabel ini, tutorial serta indikator HUD dari resolved mapping. Playtest dan persetujuan owner sebelum keybinding/timing dianggap final.

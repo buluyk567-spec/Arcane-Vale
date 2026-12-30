@@ -17,7 +17,7 @@
         "combat"
       ],
       "phase": "P0",
-      "note": "W forward, A left, S backward, D right; hold for continuous movement, camera-relative."
+      "note": "W forward, A left, S backward, D right; hold for continuous camera-relative movement; default Walk."
     },
     {
       "id": "CameraLook",
@@ -34,19 +34,6 @@
       "note": "Third-person camera; custom combat orientation."
     },
     {
-      "id": "WalkModifier",
-      "keys": [
-        "LeftAlt"
-      ],
-      "trigger": "hold",
-      "contexts": [
-        "exploration",
-        "combat"
-      ],
-      "phase": "P0",
-      "note": "Walk when movement is held; default movement is run."
-    },
-    {
       "id": "Sprint",
       "keys": [
         "LeftControl"
@@ -56,7 +43,7 @@
         "exploration"
       ],
       "phase": "P0",
-      "note": "Sprint only outside combat, while moving and legal."
+      "note": "Hold LeftControl while moving outside combat and legal; release returns to Walk. No normal run mode."
     },
     {
       "id": "Jump",
@@ -337,7 +324,8 @@
     "Only active context may dispatch actions; cinematic/dialogue/menu/text input suppress gameplay actions, death/respawn clears held and buffered inputs.",
     "Flight context replaces ground bindings; no attacks, dodge, or skills while flying.",
     "Honor rebind conflicts within overlapping contexts; render actual resolved bindings in HUD.",
-    "P0 is Sword and Grimoire only. Future bindings are reserved design defaults, not authorization to implement."
+    "P0 is Sword and Grimoire only. Future bindings are reserved design defaults, not authorization to implement.",
+    "Ground locomotion uses Walk by default and Sprint only with valid hold; no normal run mode or Alt walk modifier."
   ],
   "reservedSystemInputs": [
     "Escape",
