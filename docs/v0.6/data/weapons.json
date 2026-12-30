@@ -352,56 +352,83 @@
       ]
     },
     {
-      "code": "GF",
-      "name": "Gauntlets",
-      "role": "Martial brawler, short-range pressure",
-      "rig": "sarung tangan mekanis/arcane kiri-kanan",
-      "range": 4,
+      "code": "FI",
+      "name": "Fist (Light Gloves)",
+      "role": "Agile hand-to-hand duelist; punches, kicks, footwork, hit-and-run",
+      "rig": "sepasang glove kain/kulit fingerless, simbol rune netral di pergelangan; optional hide mesh tetap equip WP-FI; hands/feet visual anchors",
+      "range": 4.5,
       "chain": [
-        "jab",
-        "cross",
-        "elbow",
-        "palm",
-        "step kick"
+        "quick lead punch",
+        "return punch",
+        "stepping kick",
+        "turning palm strike",
+        "sweeping kick finisher"
       ],
       "light": [
         0.32,
         0.35,
-        0.38,
+        0.44,
         0.43,
-        0.6
+        0.65
       ],
-      "chainSec": 2,
-      "heavy": "Knuckle Drive; palm strike, posture tinggi pada target dekat",
-      "heavyCoeff": 1.1,
-      "guard": "timed parry tangan; guard sempit",
-      "unique": "Rhythm: dua chain berbeda membuka skill follow-up; tidak hitstun loop",
+      "chainSec": 2.2,
+      "heavy": "Crescent Heel; wind-up terlihat lalu tendangan berat; recovery tidak bisa dihapus",
+      "heavyCoeff": 1.12,
+      "guard": "timed forearm deflect/parry jika window sah; weak block, global dodge; no permanent i-frames",
+      "unique": "Footwork: perfect dodge atau chain finisher valid memberi 1 Flow token max 1 selama 4s. Gunakan untuk directional recovery step pendek setelah langkah yang diizinkan, tidak memberi i-frame/damage/cancel active strike, cooldown 6s; no teleport/no stacking",
       "skills": [
         [
-          "Pulse Palm",
-          "dorongan pendek"
+          "Swift Crossing",
+          "langkah menyamping legal dengan pukulan tunggal; tetap punya startup/recovery"
         ],
         [
-          "Pivot Strike",
-          "putar langkah dan elbow counter"
+          "Crescent Rush",
+          "dua contact asli (palm dan kick), satu rune proc maksimal per cast"
         ],
         [
-          "Ground Pulse",
-          "pukulan tanah kecil, tidak mengangkat boss"
+          "Quiet Reversal",
+          "setelah perfect parry valid, satu tendangan counter ke target yang masih dalam reach; miss/expiry tidak auto-hit"
         ]
       ],
       "ultimate": [
-        "Unbound Rhythm",
-        "rangkaian pukulan original dengan finisher palm burst"
+        "Four Winds Form",
+        "rangkaian singkat hand-foot original dengan finisher spinning kick dan impact ring lokal; target boleh keluar, bukan grab/cutscene lock; no rune proc"
       ],
-      "counter": "jangkauan terpendek; musuh keep-away dan hazard",
+      "counter": "range pendek, armor berat dan crowd flanking; tidak bisa mengunci lawan dengan hitstun; gunakan spacing, dodge, punish",
       "profile": [
         5,
-        3,
-        3,
+        2,
+        2,
         5,
-        1
-      ]
+        2
+      ],
+      "attackAnchorRoles": {
+        "light": [
+          "RightHand",
+          "LeftHand",
+          "RightFoot",
+          "LeftHand",
+          "LeftFoot"
+        ],
+        "heavy": [
+          "RightFoot"
+        ],
+        "skill1": [
+          "RightHand"
+        ],
+        "skill2": [
+          "LeftHand",
+          "RightFoot"
+        ],
+        "skill3": [
+          "LeftFoot"
+        ],
+        "ultimate": [
+          "RightHand",
+          "LeftFoot",
+          "RightFoot"
+        ]
+      }
     },
     {
       "code": "CH",
@@ -548,6 +575,72 @@
         4,
         5
       ]
+    },
+    {
+      "code": "RV",
+      "name": "Revolver",
+      "role": "Physical mid-range skirmisher; shoot, strafe, reload and precise punish",
+      "rig": "satu pistol revolver fantasi mekanis original, kuningan matte, pegangan gelap dan ornamen kompas Ironpeak; fictional charge cells, bukan replika firearm nyata",
+      "range": 24,
+      "chain": [
+        "quick shot",
+        "paced shot",
+        "focused finisher shot"
+      ],
+      "light": [
+        0.85,
+        0.85,
+        1.1
+      ],
+      "chainSec": 2.1,
+      "heavy": "Measured Shot; charge satu tembakan ber-posture sedang dan recovery jelas",
+      "heavyCoeff": 1.35,
+      "guard": "dodge dan spacing; no block/parry requirement, no automatic ranged parry",
+      "unique": "Six charged shots max (fictional gameplay resource). Setiap direct basic/heavy menghabiskan 1. Manual reload 1.8s, tidak auto refill saat swap; commit setelah recovery. Reload interrupted by valid dodge/hit keeps previous ammo, no partial duplicate. No real-world ammo crafting or paid ammo. 2 chains × 2.1s + reload 1.8s = 6s total.",
+      "skills": [
+        [
+          "Copper Step",
+          "satu charged shot setelah langkah pendek legal, tetap bisa miss; cost 1"
+        ],
+        [
+          "Split Chime",
+          "dua direct shot berurutan dengan recovery, cost 2, max 1 rune proc seluruh cast"
+        ],
+        [
+          "Anchor Shot",
+          "satu focused shot untuk posture pada recovery lawan; cost 1, no boss stun guarantee"
+        ]
+      ],
+      "ultimate": [
+        "Last Meridian",
+        "two bounded cinematic shots with telegraph and recovery, cost 2 charges + normal ultimate gauge, no rune proc and no dodge-lock on target"
+      ],
+      "counter": "reload openings, shorter range than Bow, direct hit line-of-sight, no wall penetration, short target pressure and crowd",
+      "profile": [
+        3,
+        1,
+        3,
+        4,
+        3
+      ],
+      "resource": {
+        "kind": "Charge",
+        "capacity": 6,
+        "reloadSec": 1.8,
+        "lightCostPerStrike": 1,
+        "heavyCost": 1,
+        "skillCosts": [
+          1,
+          2,
+          1
+        ],
+        "ultimateCost": 2,
+        "reloadAfterEveryChains": 2,
+        "ammoSupply": "unlimited reserve via reload, not consumable",
+        "swapRefill": false,
+        "waterRuneRefillsAmmo": false,
+        "sustainedChainSec": 3
+      }
     },
     {
       "code": "TM",
@@ -775,13 +868,13 @@
       "activeRuneSlots": 1
     },
     {
-      "id": "WP-GF",
-      "family": "GF",
-      "name": "Iron Rhythm",
-      "visual": "sepasang gauntlet baja dengan pelindung jari",
+      "id": "WP-FI",
+      "family": "FI",
+      "name": "Waywind Gloves",
+      "visual": "sarung tangan ringan fingerless kain arang, balut pergelangan krem dan jahitan kompas teal; tangan kosong jika cosmetic hide dijalankan, hitbox tetap sama",
       "basePower": 100,
-      "unlockAfter": "M10",
-      "region": "W04",
+      "unlockAfter": "M04",
+      "region": "W02",
       "source": "training blueprint via guild after region gate; no loot rarity; free first trial then craft",
       "recipe": [
         {
@@ -858,6 +951,31 @@
       "unlockAfter": "M07",
       "region": "W03",
       "source": "training blueprint via guild after region gate; no loot rarity; free first trial then craft",
+      "recipe": [
+        {
+          "materialId": "MAT-011",
+          "quantity": 2
+        },
+        {
+          "materialId": "MAT-012",
+          "quantity": 2
+        },
+        {
+          "materialId": "MAT-001",
+          "quantity": 1
+        }
+      ],
+      "activeRuneSlots": 1
+    },
+    {
+      "id": "WP-RV",
+      "family": "RV",
+      "name": "Copper Meridian",
+      "visual": "pistol revolver fantasi, profil kompak kuningan matte dengan garis kompas, grip kayu gelap; mekanisme fiksi dan rune neutral",
+      "basePower": 100,
+      "unlockAfter": "M10",
+      "region": "W04",
+      "source": "Ironpeak guild training blueprint after region gate; no loot rarity; free trial then craft",
       "recipe": [
         {
           "materialId": "MAT-011",
