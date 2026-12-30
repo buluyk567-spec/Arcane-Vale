@@ -1,4 +1,7 @@
 # Arcane Vale v0.5 — Arms, Runes & Skybound
+
+> **Superseded oleh [v0.6 — One Weapon, Many Runes](../v0.6/README.md) untuk weapon/rune dan progression senjata.** Bagian ini adalah arsip desain v0.5; jangan implementasi rarity/tier weapon, rune per tier, Staff atau P1 weapon lama. Wings, armor, accessories, consumables yang tidak konflik tetap berlaku. Data canonical ada di [v0.6/data](../v0.6/data/README.md).
+
 **Draft review · 30 Desember 2026.** Equipment design expansion, original to Arcane Vale. This is design/data only; no Studio implementation, imported assets, animation or balance tests yet.
 
 Owner direction: many weapon archetypes with distinct gameplay; elemental weapon runes with rarity, effects, proc cooldown and escalating VFX; wings enabling real adventure flight but not SAFE zones. Combat-first and story remain the identity.
