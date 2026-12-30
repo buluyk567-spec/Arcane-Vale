@@ -37,7 +37,7 @@ Setiap perubahan desain sebaiknya memperbarui ID wilayah/NPC/quest terkait dan s
 
 ## Draft terbaru: v0.6 — One Weapon, Many Runes
 
-[Buka konsep v0.6](docs/v0.6/README.md): 12 weapon dasar tanpa rarity, 24 afinitas rune unik (Rare–Mythic, masing-masing satu rarity), 288 kombinasi tanpa varian mesh baru, Grimoire satu-satunya senjata magic dengan library spell modular. Sword dan Grimoire untuk P0/P1. W01–W08, ending, boss dan wing design tetap; item selain weapon/rune tetap dengan perubahan minimum. [v0.5](docs/v0.5/README.md) disimpan sebagai histori weapon/rune; jangan impor katalog lamanya.
+[Buka konsep v0.6](docs/v0.6/README.md): 13 weapon dasar tanpa rarity (termasuk Fist dan Revolver), 24 afinitas rune unik (Rare–Mythic, masing-masing satu rarity), 312 kombinasi tanpa varian mesh baru, Grimoire satu-satunya senjata magic dengan library spell modular. Sword dan Grimoire untuk P0/P1. W01–W08, ending, boss dan wing design tetap; item selain weapon/rune tetap dengan perubahan minimum. [v0.5](docs/v0.5/README.md) disimpan sebagai histori weapon/rune; jangan impor katalog lamanya.
 
 ## v0.4 — Story Inside the Game
 
