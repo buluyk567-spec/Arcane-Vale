@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "0.6-draft-1",
+  "status": "Design only / tuning hypotheses",
+  "rarities": [
+    {
+      "code": "C",
+      "name": "Common",
+      "rank": 1,
+      "color": "#B9C1C7",
+      "vfx": "gores glyph tipis; satu trail pendek; proc satu burst"
+    },
+    {
+      "code": "U",
+      "name": "Uncommon",
+      "rank": 2,
+      "color": "#68C58A",
+      "vfx": "glyph utuh; trail berlapis ringan; proc dua aksen"
+    },
+    {
+      "code": "R",
+      "name": "Rare",
+      "rank": 3,
+      "color": "#5CAAF4",
+      "vfx": "core berdenyut; trail jelas; proc cincin kecil"
+    },
+    {
+      "code": "E",
+      "name": "Epic",
+      "rank": 4,
+      "color": "#AD76DC",
+      "vfx": "filamen mengorbit; bentuk tebasan tambahan; proc bentuk elemen"
+    },
+    {
+      "code": "L",
+      "name": "Legendary",
+      "rank": 5,
+      "color": "#F5C45C",
+      "vfx": "ukiran animated; aura berlapis; proc sigil singkat"
+    },
+    {
+      "code": "M",
+      "name": "Mythic",
+      "rank": 6,
+      "color": "#E981BD",
+      "vfx": "core prism hidup; trail khas; proc motif puncak singkat tanpa menutup telegraph"
+    }
+  ],
+  "regions": {
+    "W01": "M01",
+    "W02": "M04",
+    "W03": "M07",
+    "W04": "M10",
+    "W06": "M13",
+    "W07": "M20",
+    "W08": "M23",
+    "W05": "M26"
+  },
+  "scope": "Non-weapon rarity for armor/accessories/wings/consumables/materials; rune rarity fixed by affinity. Weapons have no rarity."
+}
