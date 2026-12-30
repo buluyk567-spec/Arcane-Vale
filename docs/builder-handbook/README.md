@@ -21,6 +21,8 @@ Ini bukan cerita game, bukan spesifikasi fitur wajib, dan bukan instruksi otomat
 | [06 — NPC, quest, cinematic dan RPG](06-NARASI-DAN-PROGRES.md) | Dialogue tree, quest states, cutscene, encounter, progression, loot, save |
 | [07 — Prompt, testing dan debugging](07-CARA-MENGARAHKAN-CODEX.md) | Template prompt, contoh prompt siap modifikasi, checklist, playtest, diagnosis dan urutan kerja |
 
+| [08 — Rune modular dan cara audit Codex](08-RUNE-REUSE-DAN-AUDIT.md) | Analogi, sistem RuneCatalog/Resolver, cara cek file dan uji satu perubahan untuk semua weapon |
+
 ## Peta cepat istilah
 - “Serangan pedang terasa lewat musuh tanpa efek”: **hitbox, hurtbox, active window, hit reaction, hitstop, SFX** (bab 02).
 - “Boss terlalu sering menyerang tanpa celah”: **recovery, attack commitment, cooldown, action budget, punish window** (bab 03).
