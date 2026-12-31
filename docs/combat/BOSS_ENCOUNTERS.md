@@ -1,5 +1,9 @@
 # Arcane Vale — Boss Encounters 
 
+[Identitas combat dan standar moveset](BOSS_COMBAT_SYSTEM.md) · [Skill dungeon boss](BOSS_MOVESETS_DUNGEON.md) · [Skill field boss](BOSS_MOVESETS_FIELD.md) · [Dialog & scene](../story/BOSS_STORY_SCENES.md)
+
+Dossier ini menjadi sumber identitas, cerita, arena, reward, fase dan hasil encounter. Contoh serangan di bawah adalah ringkasan; gerakan terperinci, legal condition AI, hit shape, timing draft, animasi/VFX/SFX dan counterplay sekarang ada di dokumen moveset yang ditautkan. Gunakan ID move dari sheet saat implementation, tidak membuat ulang identitas boss.
+
 ## Prinsip combat-first
 
 Setiap wilayah memiliki satu **boss dungeon utama** yang terikat pada cerita, dan satu **field boss opsional** dengan lore dan encounter masing-masing (bukan quest tambahan wajib). Total 16 desain. Boss punya alasan bertarung: beberapa pelindung yang terkorupsi, sebagian musuh asli. Siluet, kekuatan, ritme serangan, dan arena berbeda. Tidak ada gate yang mewajibkan satu weapon class atau perfect parry. Interaksi dapat membuka kelemahan, tetapi pemain harus memenangkan pertarungan. Difficulty bergantung kemampuan membaca pola, bukan HP berlebihan atau grind. Final boss adalah villain legendaris yang dilawan langsung, bukan mesin atau puzzle.

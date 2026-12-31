@@ -1,6 +1,6 @@
 # Enemy and boss AI — shared design
 
-[Bestiary](BESTIARY.md) · [Boss Encounters](BOSS_ENCOUNTERS.md) · [Boss Scenes](../story/BOSS_STORY_SCENES.md)
+[Bestiary](BESTIARY.md) · [Boss Encounters](BOSS_ENCOUNTERS.md) · [Boss Combat System](BOSS_COMBAT_SYSTEM.md) · [Boss Scenes](../story/BOSS_STORY_SCENES.md)
 
 Every creature has its own **move pool, conditions, pacing and role**, but uses the same controller components. Use structured decision process, not a separate full brain for each design. 
 ## Shared architecture
@@ -24,7 +24,7 @@ Timings example only, not numerical stats of existing boss. Tidebound Sentinel r
 
 ## Required authoring sheet per implemented encounter
 EnemyId/rig; locomotion (ground/flying controlled)/speed; health/defense/posture/damage; perception/aggro/leash; attack list IDs with startup/active/recovery, cooldown, target count, telegraph shape, valid phase/range/facing, guard/parry/positional dash response, damage & posture; reaction limits, reset policy; spawn pocket; reward profile; narrative hook/cleanup. 
-Use written bestiary/dossier for unique moves + prototype values and tune before production. Create full numerical sheets per region in its milestone, not a false claim that all 56 encounters have final tuned frames today.
+Use written bestiary/dossier for common/elite and [dungeon boss move sheets](BOSS_MOVESETS_DUNGEON.md) / [field boss move sheets](BOSS_MOVESETS_FIELD.md) for each boss's stable move IDs, phase pool, legal selection, hit shape/flags, draft S/A/R/cooldown, visual/audio and counters. Apply [shared boss rules](BOSS_COMBAT_SYSTEM.md). Boss defensive reactions only where explicitly authored (Avarn), not global automatic parry for all enemies. Create final numerical sheets per region in its approved milestone, calibrate size/reach/damage against real arena and rig; not a claim all 56 encounters have final tuned frames.
 
 ## Test
 Record selected move reason and rejection, phase count, reaction delay, max chain length, recovery, time-to-clear and reset; melee and Grimoire neutral, no inescapable patterns. One enemy then small mixed group, one boss, two clients later. Verify safe boundary, no paths through locked gate, no boss re-trigger reward, readable cues with effects reduced. 

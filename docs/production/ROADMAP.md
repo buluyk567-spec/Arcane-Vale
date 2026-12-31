@@ -15,7 +15,7 @@ Scope discipline: **the first milestone is not the whole game**. Owner approves 
 | P8 | W05 Skyglass, Avarn, epilogue, unlocked rematches and travel | Ending coherent when skipping optional content, no forced new gear, all clues/journal |
 | Backlog | Mount, additional life skill depth/housing, co-op improvements, event/raid economy, physical airship | Separate owner approval + evidence of core stability |
 
-**P1 hard scope:** Sword and Grimoire neutral, one weapon model each, 3 common and 1 boss, 4 main, 6 NPC. P0 no sprawling map. Story and world all documented; implement only authorized current phase.
+**P1 hard scope:** Sword and Grimoire neutral, one weapon model each, 3 common and 1 boss, 4 main, 6 NPC. P0 no sprawling map. Story and world all documented; implement only authorized current phase. [Boss combat profiles and move sheets](../combat/BOSS_COMBAT_SYSTEM.md) give the full design catalog, but only B01 is P1 scope; other encounters require owner approval per milestone.
 
 ## Acceptance checklist
 - [ ] First action, hit, dash/parry and hit reaction observable with real animation, 1 hit per target/action, cleanup/death/latency.

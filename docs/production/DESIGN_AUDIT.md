@@ -8,6 +8,7 @@ Previous contradictory starter weapon/blueprint references replaced with Sword a
 ## Closed concept holes (draft)
 - World layout image/data, progression order, access graph and room sequence.
 - Combat input/state/timing starting sheet; reusable AI specification with punish windows.
+- [16 boss combat profiles](../combat/BOSS_COMBAT_SYSTEM.md) and 94 named/identified moves or phase/recovery actions, with distinct styles, phase pools, conditional selection, shape/defense, draft timings, animation/VFX/SFX and counters. No final animation, code, numerical damage, hitbox dimensions, or engine tests inferred.
 - RPG economy/loot/housing/life skill boundaries and UI/save/endgame outline.
 - Visual lighting/asset pipeline, flight/mount/airship staged transport, P0→P8 plan.
 

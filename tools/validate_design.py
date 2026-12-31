@@ -15,6 +15,23 @@ def main():
  assert set(side)==set(ids('docs/story/SIDE_STORY_SCENES.md',r'^### (S\d+)\b'))
  bosses=ids('docs/combat/BOSS_ENCOUNTERS.md',r'^### ((?:FB|B)\d+)\b');unique(bosses,16)
  assert set(bosses)==set(ids('docs/story/BOSS_STORY_SCENES.md',r'^### ((?:FB|B)\d+)\b'))
+ move_ids=[]; move_bosses=[]
+ for path,prefix in [('docs/combat/BOSS_MOVESETS_DUNGEON.md','B'),('docs/combat/BOSS_MOVESETS_FIELD.md','FB')]:
+  active=None; counts={}
+  for line in read(path).splitlines():
+   heading=re.match(r'^## ((?:FB|B)\d{2}) — ',line)
+   if heading:
+    active=heading.group(1);move_bosses.append(active);assert active.startswith(prefix) and (prefix!='B' or not active.startswith('FB'))
+    counts[active]=0
+   move=re.match(r'^\| ((?:FB|B)\d{2}-\d{2}) ',line)
+   if move:
+    mid=move.group(1); assert active and mid.split('-')[0]==active,(path,mid,active)
+    assert len(line.strip('|').split('|'))==6 and all(x.strip() for x in line.strip('|').split('|')),(path,mid,'incomplete move row')
+    move_ids.append(mid);counts[active]+=1
+  assert all(n>=5 for n in counts.values()),counts
+ unique(move_bosses,16);assert set(move_bosses)==set(bosses)
+ assert len(move_ids)>=80 and len(move_ids)==len(set(move_ids)), 'missing/duplicate move IDs'
+ print(f'PASS: {len(move_bosses)} boss profiles, {len(move_ids)} unique move IDs, complete 6-column move rows.')
  unique(ids('docs/combat/BESTIARY.md',r'^\|\s*(E\d{3})\s+\*\*'),32)
  unique(ids('docs/combat/BESTIARY.md',r'^\|\s*(EL\d{3})\s+\*\*'),8)
  unique(ids('docs/story/RANDOM_ENCOUNTERS.md',r'^### (RE\d+)\b'),24)
