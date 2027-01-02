@@ -36,7 +36,7 @@ Prefer the Markdown representation of a specific Creator Hub page (.md suffix fo
 | Agent/tool workflow | F, X | Confirm correct repo, place, sync and test capability |
 
 ## Scope
-Current canonical design retains P0/P1: arena first, W01 Luminara, 2 weapons, E101–103, D01 B01, M01–M04. RE01/RE02 only after core vertical slice is stable. Mounts, ships and additional biomes are reference material for later phases unless explicitly authorized. The final villain remains Avarn; retain the narrative in Narrative Campaign. Neither video talks nor examples grant permission to reproduce copyrighted content; adapt general game-development ideas into original designs.
+Use the [current roadmap](../production/ROADMAP.md) for scope. Adapt general principles from references into original designs.
 
 **Reference audit:** links in the catalog were located using public documentation/search on 30 December 2026; external videos were identified from titles/descriptions (not frame-by-frame watched), and example projects/packages were not installed or executed. Refresh links and compatibility at use time.
 

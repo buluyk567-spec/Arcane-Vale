@@ -30,6 +30,4 @@ Arcane Vale adalah petualangan menjelajahi delapan wilayah, menguasai gaya berta
 
 8 wilayah · 8 kota · 8 menara · 8 dungeon · 26 main mission · 35 karakter bernama · 20 side quest · 8 kontrak guild · 24 random encounter · 32 common enemy · 8 elite · 16 boss · 13 weapon tanpa rarity · 24 rune · 189 item aktif.
 
-**Mulai kecil:** arena combat, kemudian hanya Luminara Coast, Sword + Grimoire, 3 common enemy, Tidebound Sentinel dan M01–M04. Fire/Water modular, random encounter dan sayap menyusul setelah core stabil. Jangan membuat seluruh dunia sekaligus.
-
-Riwayat rancangan sebelumnya tetap tersedia lewat Git history dan branch `design/v0.2-story-review`; bukan sumber implementasi aktif. Seluruh konten asli yang masih berlaku dipindah ke struktur di atas, bukan dihapus dari histori.
+**Urutan pembangunan** mengikuti [roadmap](docs/production/ROADMAP.md). Gunakan [Roblox AI Director](https://github.com/buluyk567-spec/Roblox-AI-Director/blob/main/CONTEXT.md) untuk metode dan evaluasi. Setelah keputusan final, perbarui dokumen terkait di tempat. Riwayat tersedia di Git.

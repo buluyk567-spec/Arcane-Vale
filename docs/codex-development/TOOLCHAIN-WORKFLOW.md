@@ -49,7 +49,7 @@ A Script Sync project might map different names directly to Roblox services. Res
 
 ## Step C — Blender pipeline
 1. Owner opens installed Blender; confirm version, access and target model/rig. If Codex can run Blender CLI or bpy locally, use scripts for controlled asset creation/export; if not, provide script and steps the owner can run.
-2. Produce one original object/rig and one movement animation before bulk assets; save copy/version, preview front/side, verify deformation and export settings.
+2. Produce one original object/rig and one movement animation before bulk assets; maintain a single editable source per asset and use version control for revisions, preview front/side, verify deformation and export settings.
 3. Import FBX to sandbox using official Roblox requirements; verify orientation, scale, bone names, grip/attachment, animation playback, permissions and marker timing. Save record of source and approved asset version. A rig mismatch is a reason to fix pipeline, not generate dozens more animations.
 4. Iterate with owner feedback; video links are evidence/reference only, extract abstract rhythm/pose principles, not copyrighted assets or motions verbatim.
 

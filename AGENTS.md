@@ -3,7 +3,7 @@
 
 ## Current playable reference
 
-Read [Silverfang R6](docs/combat/SILVERFANG.md) first. Preserve WP-SW, five mobile M1 hits, X equipment, Vacuum Severance V2, Tempest Rush V1 and the already shortened dash. Check the actual local build before editing. Do not infer a third skill, heavy, automatic camera lock, active parry or an ultimate binding from planned actions. Unknown Sword values are null. Never convert them to zero. Keep R6 for players and adapt NPC rigs independently.
+Use [Silverfang](docs/combat/SILVERFANG.md) for the current Sword build, [Control Map](docs/combat/CONTROL_MAP.md) for input and [Roadmap](docs/production/ROADMAP.md) for priorities. Check the actual local build before editing. Never convert unmeasured values to zero. [Roblox AI Director](https://github.com/buluyk567-spec/Roblox-AI-Director/blob/main/CONTEXT.md) supplies methods only. Update the canonical spec and dependent data in place. Link to them elsewhere. Retain one final deliverable per purpose, editable sources and required runtime exports. Use Git history for previous revisions. Avoid duplicate backup folders and repeated reports. Protect unique user assets and uncommitted work.
 
 ## Required reading by task
 - [Game Design Document](docs/GDD.md), [Production Roadmap](docs/production/ROADMAP.md) and [Design Audit](docs/production/DESIGN_AUDIT.md).
