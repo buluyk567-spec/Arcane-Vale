@@ -18,4 +18,4 @@ Combat adalah pengalaman inti. Pemain bebas memakai gaya senjata, membaca telegr
 | [Weapon catalog](../items/WEAPON_CATALOG.md) | 13 tipe gerakan, kelebihan/kekurangan |
 | [Boss narrative scenes](../story/BOSS_STORY_SCENES.md) | Cerita di dalam gameplay, intro, dialogue, post-boss |
 
-P0/P1 hanya Sword + Grimoire; P1 3 common W01 dan Tidebound Sentinel. Angka adalah tuning draft untuk uji, bukan final frame data; tidak ada implementasi atau playtest di repo.
+[Acuan aktif Silverfang R6](SILVERFANG.md) merangkum hasil prototipe lokal. Grimoire, tiga common W01 dan Tidebound Sentinel tetap target desain.

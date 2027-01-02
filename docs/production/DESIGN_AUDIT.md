@@ -1,4 +1,8 @@
 # Design audit & open decisions
+
+## 2 Januari 2027 • Koreksi dari prototipe
+
+Gunakan [Silverfang R6](../combat/SILVERFANG.md). WP-SW tetap sama. Gerak, dash dan dua skill mengikuti bukti lokal. Durasi combo, jangkauan M1 dan koefisien lama dicabut karena memakai empat hit. Laporan Play Solo tidak membuktikan kesiapan multiplayer atau parry penuh. Catatan di bawah menggambarkan tahap desain sebelumnya.
 31 Desember 2026 · [Back to roadmap](ROADMAP.md)
 
 ## Audit results

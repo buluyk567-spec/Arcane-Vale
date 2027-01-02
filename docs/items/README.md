@@ -16,4 +16,4 @@
 | [Wings and flight](WINGS_AND_FLIGHT.md) | 12 sayap, kebolehan terbang, energi, kontrol, safeguards |
 | [Panduan audit rune](../builder-handbook/08-RUNE-REUSE-DAN-AUDIT.md) | Cara owner menguji satu sumber logic dan VFX |
 
-189 ID item aktif. Main story/boss/reward entitlement dipertahankan; tidak ada senjata bertier. P0/P1 Sword dan Grimoire neutral; Fire/Water setelah combat dasar stabil, prototype wings opsional setelah M04 dan persetujuan. Semua item data desain, bukan runtime.
+189 ID item aktif. Main story/boss/reward entitlement dipertahankan; tidak ada senjata bertier. P0 [Silverfang R6](../combat/SILVERFANG.md), Grimoire untuk target P1; Fire/Water setelah combat dasar stabil, prototype wings opsional setelah M04 dan persetujuan. Semua item data desain, bukan runtime.

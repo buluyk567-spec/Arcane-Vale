@@ -5,7 +5,8 @@
 Scope discipline: **the first milestone is not the whole game**. Owner approves each major expansion; do not use catalog size as deadline. 
 | Phase | Deliverable | Gate before next |
 |---|---|---|
-| P0 Combat Lab | Small graybox, R15 baseline, third-person input, Sword + Grimoire, dummy, one simple common, controlled boss behavior, movement, combo, hit, dash, sword parry/ward, stamina/Focus/posture | Contact, hit registry, feel, fairness, clear reset; owner approves |
+| P0 Combat Lab | [Silverfang R6](../combat/SILVERFANG.md), movement, dash, Presence V1, M1 V4, Vacuum V2, Tempest V1 | Review Fallen Sovereign and retain a working lab copy |
+| W01 feel test after Sword | Proposed route from Arrival Pier via Guild Plaza and Training Yard to Saltwind Shore and Broken Pier. Compare lab and terrain with the same Sword build. | Verify scale, traversal, camera clearance, hit feedback and terrain effects before expanding |
 | P0.5 RPG foundation | Equipment, inventory, basic loot (IDs), quest state, save test | Valid transaction, no duplicates, no corrupt test save |
 | P1a Luminara graybox | City, shore, safe/adv/challenge, 3-room D01, 6 NPC, E101–103, B01 | Complete M01–M04 on foot without rune/wings/optional quest, scale and collision tested |
 | P1b Luminara slice | Low-poly kit + lighting + core HUD, journal/cinematic scenes, S02 forge and S03 fishing; S01/S04 polish | Narrative, game feel, loot, performance, checkpoint, no mandatory grind |
@@ -15,7 +16,7 @@ Scope discipline: **the first milestone is not the whole game**. Owner approves 
 | P8 | W05 Skyglass, Avarn, epilogue, unlocked rematches and travel | Ending coherent when skipping optional content, no forced new gear, all clues/journal |
 | Backlog | Mount, additional life skill depth/housing, co-op improvements, event/raid economy, physical airship | Separate owner approval + evidence of core stability |
 
-**P1 hard scope:** Sword and Grimoire neutral, one weapon model each, 3 common and 1 boss, 4 main, 6 NPC. P0 no sprawling map. Story and world all documented; implement only authorized current phase. [Boss combat profiles and move sheets](../combat/BOSS_COMBAT_SYSTEM.md) give the full design catalog, but only B01 is P1 scope; other encounters require owner approval per milestone.
+**Full P1 design target, separate from the early W01 test:** Sword and Grimoire neutral, one weapon model each, 3 common and 1 boss, 4 main, 6 NPC. P0 no sprawling map. Story and world all documented; implement only authorized current phase. [Boss combat profiles and move sheets](../combat/BOSS_COMBAT_SYSTEM.md) give the full design catalog, but only B01 is P1 scope; other encounters require owner approval per milestone.
 
 ## Acceptance checklist
 - [ ] First action, hit, dash/parry and hit reaction observable with real animation, 1 hit per target/action, cleanup/death/latency.

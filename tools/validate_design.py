@@ -6,6 +6,29 @@ def read(p):return (ROOT/p).read_text(encoding='utf-8')
 def load(p):return json.loads(read(p))
 def ids(p,pattern):return re.findall(pattern,read(p),re.M)
 def unique(seq,n):assert len(seq)==n and len(set(seq))==n,(len(seq),len(set(seq)),n)
+def check_silverfang(catalog):
+ p=load('data/combat/prototype.json')
+ sw=next(x for x in catalog['weaponFamilies'] if x['code']=='SW')
+ item=next(x for x in catalog['weapons'] if x['id']=='WP-SW')
+ assert item['family']=='SW' and item['name']=='Silverfang'
+ assert p['avatar']['rig']=='R6'
+ assert (p['avatar']['walkStudsPerSec'],p['avatar']['sprintStudsPerSec'])==(12,27)
+ assert p['dash']['speedStudsPerSec']==46 and p['dash']['durationSec']==0.5
+ assert len(sw['chain'])==len(sw['light'])==p['combo']['swordHitCount']==5
+ profile=p['silverfang']
+ assert profile['id']==item['id'] and profile['id'] in p['weapons']
+ assert [s[0] for s in sw['skills']]==[s['name'] for s in profile['skills']]==['Vacuum Severance','Tempest Rush']
+ assert [(s['action'],s['hits']) for s in profile['skills']]==[('Skill1',3),('Skill2',2)]
+ assert sw['ultimate'][0]==profile['ultimate']['name']
+ assert sw['ultimateStatus']==profile['ultimate']['status']
+ bindings=load('data/combat/input_bindings.json')['bindings']
+ actions={x['id']:x for x in bindings}
+ assert len(actions)==len(bindings)
+ for action,key in {'EquipToggle':'X','Dash':'LeftShift','Sprint':'LeftControl','CombatCameraToggle':'V','LightAttack':'MouseButton1','Skill1':'One','Skill2':'Two'}.items():
+  assert actions[action]['keys']==[key] and actions[action]['status']=='prototype', action
+ assert actions['Skill3']['status']=='planned'
+ print('PASS: Silverfang R6, movement, dash, equipment, five M1 hits, skill profiles and bindings.')
+
 def main():
  m=ids('docs/story/STORY_WALKTHROUGH.md',r'^### (M\d+)\b')
  sc=ids('docs/story/NARRATIVE_CAMPAIGN.md',r'^### SC-\d+ / (M\d+)\b')
@@ -38,6 +61,7 @@ def main():
  unique(ids('docs/story/SIDE_QUESTS.md',r'^\| (J\d+) \|'),8)
  data=lambda name:load('data/items/'+name+'.json')
  w,r,e,f=[data(n) for n in ['weapons','runes','equipment','wings']]
+ check_silverfang(w)
  unique([x['id'] for x in w['weapons']],13)
  assert all(x['basePower']==100 and x['activeRuneSlots']==1 and 'rarity' not in x for x in w['weapons'])
  assert not any(x['family'] in {'ST','GF'} for x in w['weapons'])

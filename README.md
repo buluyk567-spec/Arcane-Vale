@@ -4,7 +4,7 @@
 
 Arcane Vale adalah petualangan menjelajahi delapan wilayah, menguasai gaya bertarung, dan memulihkan jaringan perjalanan Starway. Pertarungan responsif merupakan inti permainan, dengan cerita emosional, monster berbeda, puzzle singkat dan eksplorasi opsional.
 
-**Status: desain mekanik dan cerita pre-production, 30 Desember 2026.** Belum ada gameplay Roblox, asset runtime, animasi impor ataupun hasil playtest. Gambar adalah referensi visual, angka merupakan target tuning. Seluruh dokumen aktif di branch `main`; tidak perlu membaca versi lama.
+**Status 2 Januari 2027.** [Silverfang R6 dan movement](docs/combat/SILVERFANG.md) sudah memiliki prototipe lokal dengan laporan Play Solo. Repo ini memuat desain dan data acuan. File permainan, animasi dan rekaman tetap di proyek lokal. Ultimate menunggu evaluasi. Setelah Sword, prioritas berikutnya mencoba gameplay di bagian awal Luminara Coast.
 
 ![Peta perjalanan](assets/world/maps/00_Arcane_Vale_Starway_Overview.png)
 

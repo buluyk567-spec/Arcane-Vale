@@ -1,4 +1,6 @@
 # Canonical item data — design-only
+
+WP-SW is [Silverfang](../../docs/combat/SILVERFANG.md). Read skills by available count (two for SW). Null coefficients, timing and range mean unmeasured. Skip derived DPS until measured. The charge is part of M1 hit five.
 [Return](../../docs/items/README.md). JSON is provisional configuration; not runtime scripts.
 
 - [weapons.json](weapons.json): 13 types, 13 active weapon IDs without rarity, all basePower=100, 1 active rune slot; 8 Grimoire spells (3 slots, default 3), original family animation spec.

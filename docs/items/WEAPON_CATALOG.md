@@ -6,7 +6,7 @@ Semua weapon set sama-sama P=100; tidak ada Common Sword, Mythic Sword, weapon t
 ## Perbandingan
 | ID | Senjata / nama dasar | Kelebihan & kelemahan | Reach (studs) | Raw chain P/s* |
 |---|---|---|---:|---:|
-| WP-SW | Sword — Wayfarer's Sword | serbaguna, cepat belajar; bagus duel jarak dekat; tidak paling unggul pada aspek tunggal | 6 | 99.6 |
+| WP-SW | Sword — Silverfang | Lincah, M1 sambil bergerak, tanpa perisai | ukur per aksi | belum diukur |
 | WP-SS | Sword & Shield — Harbor Guard | guard stabil, counter dan keselamatan; lebih lambat dari Sword, pendek, flanking/serangan unblockable | 6 | 97.9 |
 | WP-GS | Greatsword — Waybreaker | burst dan posture besar; startup/recovery panjang, miss berisiko | 9 | 96.9 |
 | WP-DB | Dual Daggers — Twin Needles | hit and run, gerak cepat; pendek, posture rendah, tiap strike kecil | 4.5 | 99.5 |
@@ -23,16 +23,12 @@ Semua weapon set sama-sama P=100; tidak ada Common Sword, Mythic Sword, weapon t
 *Raw chain adalah total coefficient ×100 dibagi durasi nominal chain bila semua hit mengenai dummy tanpa armor. Rentang awal 91.1–103.7 P/s (bow/ranged dan crowd coverage mendapatkan kompensasi reach/target; Fist membutuhkan uptime jarak dekat; angka Revolver termasuk reload setelah dua rangkaian: 5.6P ×100 / 6 detik = 93.3 P/s, bukan 133.3 burst sebelum reload). **Bukan DPS nyata atau bukti seimbang**. Measure startup/recovery, hit confirm, stamina, miss rate, tangible punish, projectile travel, boss moving, guard/posture, skill burst, AoE serta effective uptime. Target single-target mixed rotation 90–110% median dalam kondisi uji seragam, setiap keluarga punya paling sedikit satu kekuatan dan kelemahan nyata. Uji boss fast, slow armor, mobile/ranged, swarm, 3 menit resource/skills, pemain berbeda, keyboard/mobile. Tidak ada senjata wajib atau kategori superior. Adjust coefficient/lag/resource dulu, bukan menambah rarity. Jika ada scaling level karakter global nanti, apply P yang sama ke semua weapons dan rune snapshot; saat ini P tetap 100.
 
 ## Moveset tiap senjata
-### Sword (SW) — Wayfarer's Sword
-- Model/stance: bilah baja sederhana, pegangan kulit; tangan bebas; pedang satu tangan, tangan bebas.
-- Role: serbaguna, cepat belajar; bagus duel jarak dekat; tidak paling unggul pada aspek tunggal.
-- Light combo: diagonal cut (0.55P) → return cut (0.55P) → short thrust (0.64P) → horizontal finisher (0.75P). Durasi total 2.5s.
-- Heavy: Forward Cleave; charge ringan, tebas satu arah (1.25P); guard/defense: weapon parry dan block lemah; dash.
-- Signature: Flow: satu langkah directional setelah finisher yang sukses; tidak menambah i-frame atau free attack.
-- Skill 1/2/3: Cross Step — lunge pendek dan cut; Rising Edge — tebas naik dengan posture sedang; Measured Guard — stance pendek mempersiapkan counter jika valid block/parry.
-- Ultimate: Path of Steel — rangkaian tebas cepat berakhir thrust; telegraph/recovery.
-- Counter: tidak punya shield stability, burst/range tidak sebesar heavy/ranged.
-- Blueprint: W01 setelah M01; M01 free Guild choice; other starter unlock free via workshop.
+### Sword (SW) — Silverfang
+
+- [Acuan build dan bukti](../combat/SILVERFANG.md). R6, tangan kanan, X untuk cabut dan simpan. Pedang di punggung saat disimpan, ujung ke depan agak turun saat siap.
+- Basic V4 lima hit sambil bergerak. Hit 5 berupa putaran rendah, charge lalu tebasan tanpa lompat. Koefisien, durasi rantai dan jangkauan per serangan perlu dibaca dari build.
+- Skill 1 Vacuum Severance V2 tiga hit. Skill 2 Tempest Rush V1 berupa tusukan maju dan sapuan area. Tidak ada skill 3 atau heavy terpisah dalam acuan ini.
+- Ultimate Fallen Sovereign — The Sword Execution masih menunggu hasil uji. Dash untuk mengubah posisi, parry penuh belum terverifikasi.
 
 ### Sword & Shield (SS) — Harbor Guard
 - Model/stance: bilah baja + shield kayu teal; pedang satu tangan + shield terpisah di lengan kiri.
@@ -179,7 +175,7 @@ Semua weapon set sama-sama P=100; tidak ada Common Sword, Mythic Sword, weapon t
 - Weapon skin/model tambahan bukan scope aktif. Hadiah blueprint boss lama tetap bernama sama, dialihkan ke title/motif kosmetik non-weapon, material atau akses crafting/training, bukan weapon asset baru. Tidak perlu membuat pedang Legendary/Mythic. Weapon definition ID tidak berubah berdasarkan rune atau region.
 - Basic combat, skills, ultimate damage/collision/timing sama untuk WP-SW tanpa rune dan WP-SW dengan Fire, Ice, Holy dan sebagainya. Hanya efek rune setelah direct hit sah yang berbeda; aura visual mengikuti anchor weapon. Tidak ada varian skill per element (Grimoire spell library dipilih independen).
 
-Kontrol awal M1 light, heavy, dash, parry/guard, 3 skill dan ultimate; binding aktual mengikuti controller proyek. Same UI across families; mobile/touch fallback. Animasi dibuat original; prinsip fighting-game spacing/momentum dari Shadow Fight dan diferensiasi weapon class Monster Hunter.
+Kontrol mengikuti kemampuan tiap profil. Silverfang memakai X, M1, dash dan dua skill. Heavy, parry/guard, skill ketiga dan ultimate hanya jika tersedia; binding aktual mengikuti controller proyek. Same UI across families; mobile/touch fallback. Animasi dibuat original; prinsip fighting-game spacing/momentum dari Shadow Fight dan diferensiasi weapon class Monster Hunter.
 
 ## Referensi penambahan Fist dan Revolver (original, bukan salinan)
 - [Elden Ring: Shadow of the Erdtree hands-on — PlayStation Blog](https://blog.playstation.com/2024/06/04/elden-ring-shadow-of-the-erdtree-hands-on-report/): hand-to-hand sebagai weapon class dengan pukulan dan tendangan.

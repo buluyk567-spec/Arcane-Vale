@@ -1,48 +1,46 @@
 {
-  "schemaVersion": "0.6-draft-1",
-  "status": "Design-only untested",
+  "schemaVersion": "0.7-silverfang",
+  "status": "Design catalog. Silverfang follows the local R6 prototype. Unmeasured coefficients and durations are null. Other families remain drafts.",
   "sharedBasePower": 100,
   "weaponFamilies": [
     {
       "code": "SW",
       "name": "Sword",
       "role": "Balanced one-handed duelist",
-      "rig": "pedang satu tangan, tangan bebas",
-      "range": 6,
+      "rig": "R6, tangan kanan, Forward Low Guard, simpan diagonal di punggung",
+      "range": null,
       "chain": [
-        "diagonal cut",
-        "return cut",
-        "short thrust",
-        "horizontal finisher"
+        "Silverfang V4 M1-1",
+        "Silverfang V4 M1-2",
+        "Silverfang V4 M1-3",
+        "Silverfang V4 M1-4",
+        "Putaran rendah, tahan, tebas tanpa lompat"
       ],
       "light": [
-        0.55,
-        0.55,
-        0.64,
-        0.75
+        null,
+        null,
+        null,
+        null,
+        null
       ],
-      "chainSec": 2.5,
-      "heavy": "Forward Cleave; charge ringan, tebas satu arah",
-      "heavyCoeff": 1.25,
-      "guard": "weapon parry dan block lemah; dash",
-      "unique": "Flow: satu langkah directional setelah finisher yang sukses; tidak menambah i-frame atau free attack",
+      "chainSec": null,
+      "heavy": null,
+      "heavyCoeff": null,
+      "guard": "Dash posisi. Parry F masih rancangan.",
+      "unique": "Tetap bergerak saat M1. Putaran dan charge menyatu dalam hit 5.",
       "skills": [
         [
-          "Cross Step",
-          "lunge pendek dan cut"
+          "Vacuum Severance",
+          "V2 • tiga kontak, puncak pada hit 3"
         ],
         [
-          "Rising Edge",
-          "tebas naik dengan posture sedang"
-        ],
-        [
-          "Measured Guard",
-          "stance pendek mempersiapkan counter jika valid block/parry"
+          "Tempest Rush",
+          "V1 • charge kamera pendek, tusuk maju dan sapuan area"
         ]
       ],
       "ultimate": [
-        "Path of Steel",
-        "rangkaian tebas cepat berakhir thrust; telegraph/recovery"
+        "Fallen Sovereign — The Sword Execution",
+        "Rancangan. Lempar, dash, tangkap reverse grip, hunjam dan tebasan tertunda."
       ],
       "counter": "tidak punya shield stability, burst/range tidak sebesar heavy/ranged",
       "profile": [
@@ -51,7 +49,8 @@
         4,
         3,
         3
-      ]
+      ],
+      "ultimateStatus": "pending-review"
     },
     {
       "code": "SS",
@@ -695,8 +694,8 @@
     {
       "id": "WP-SW",
       "family": "SW",
-      "name": "Wayfarer's Sword",
-      "visual": "bilah baja sederhana, pegangan kulit; tangan bebas",
+      "name": "Silverfang",
+      "visual": "Pedang lurus satu tangan, tangan bebas tanpa perisai, ujung ke depan agak turun",
       "basePower": 100,
       "unlockAfter": "M01",
       "region": "W01",

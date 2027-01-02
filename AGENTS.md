@@ -1,6 +1,10 @@
 # Arcane Vale — guidance for coding agents
 **Canonical branch: main.** Read the root README and the current task. This is a design-only repository; no shipped game or imported assets are implied. The old review branch is historical, not a second source of truth.
 
+## Current playable reference
+
+Read [Silverfang R6](docs/combat/SILVERFANG.md) first. Preserve WP-SW, five mobile M1 hits, X equipment, Vacuum Severance V2, Tempest Rush V1 and the already shortened dash. Check the actual local build before editing. Do not infer a third skill, heavy, automatic camera lock, active parry or an ultimate binding from planned actions. Unknown Sword values are null. Never convert them to zero. Keep R6 for players and adapt NPC rigs independently.
+
 ## Required reading by task
 - [Game Design Document](docs/GDD.md), [Production Roadmap](docs/production/ROADMAP.md) and [Design Audit](docs/production/DESIGN_AUDIT.md).
 - World: [atlas and visual maps](docs/world/README.md), [layout JSON](data/world/layout_data.json). World IDs stable; normalized coordinates are schematic, not Roblox studs. Do not trace concept art literally. 
@@ -11,7 +15,7 @@
 - Technical reference: [Codex Development Guide](docs/codex-development/README.md); read relevant references/workflow only. [Builder Handbook](docs/builder-handbook/README.md) educates owner; it does not authorize extra tasks.
 
 ## Boundaries
-- P0: one arena, Sword + Grimoire, one common and controlled boss experiment. P1: W01 Luminara, E101–103, D01 B01, M01–M04, six NPC, core HUD/quest/persist. Fire/Water modular test only after playable core and owner approval; RE01/02 if stable; optional wings sandbox after M04. No additional weapon/region/mount/ship/housing/raid until approved. Do not expand scope just because roadmap exists.
+- P0: Silverfang R6 lab. After Sword, prioritize a limited W01 traversal and combat trial on a copy. Grimoire, enemies and full P1 remain planned until requested. P1: W01 Luminara, E101–103, D01 B01, M01–M04, six NPC, core HUD/quest/persist. Fire/Water modular test only after playable core and owner approval; RE01/02 if stable; optional wings sandbox after M04. No additional weapon/region/mount/ship/housing/raid until approved. Do not expand scope just because roadmap exists.
 - Inspect local project and actual tools before modifying code or place. Preserve user work, back up assets, use separate test place/branch. Do not publish, overwrite place, install tools, change sync workflow or upload private assets unexpectedly.
 - Before Roblox code verify [Creator Hub docs for agents](https://create.roblox.com/docs/llms.txt), [best practices](https://create.roblox.com/docs/best-practices.json), [Engine API index](https://create.roblox.com/docs/reference/engine/llms.txt).
 - Prefer typed Luau modules; config/state machine; server authority for action, damage, rewards, quests, travel, save; client effects not authoritative. Runtime path and APIs depend on actual project.

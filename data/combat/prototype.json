@@ -1,11 +1,98 @@
 {
-  "status": "draft untested prototype tuning; not runtime or final frame data",
-  "weapons": ["WP-SW", "WP-TM"],
+  "status": "R6 prototype evidence and design assumptions. See docs/combat/SILVERFANG.md. Resource, parry, power, feedback ranges and buffer remain draft.",
+  "weapons": [
+    "WP-SW"
+  ],
   "sharedBasePower": 100,
-  "avatar": {"maxHP": 100, "staminaMax": 100, "walkStudsPerSec": 10, "sprintStudsPerSec": 21, "staminaRegenPerSec": 18, "staminaRegenDelaySec": 0.8},
-  "swordParry": {"windowSec": 0.18, "missRecoverySec": 0.30, "cooldownSec": 0.65},
-  "focus": {"max": 100, "regenPerSec": 10, "regenDelaySec": 1.2},
-  "combo": {"inputBufferSec": 0.18, "maxQueuedInputs": 1, "swordChainStepSec": [0.60, 0.60, 0.60, 0.70]},
-  "visualFeedback": {"localHitstopMillisRange": [40, 70], "reducedFlashAndShakeOption": true},
-  "rules": ["no physical parry for Grimoire", "no standalone dodge or perfect-dodge action; dash has no automatic invulnerability; dash timing and costs depend on approved imported asset and playtest", "server validates action/damage", "no global slow motion", "no mandatory rune", "tune character and enemy HP/scalar in actual combat lab"]
+  "avatar": {
+    "maxHP": 100,
+    "staminaMax": 100,
+    "walkStudsPerSec": 12,
+    "sprintStudsPerSec": 27,
+    "staminaRegenPerSec": 18,
+    "staminaRegenDelaySec": 0.8,
+    "rig": "R6"
+  },
+  "swordParry": {
+    "windowSec": 0.18,
+    "missRecoverySec": 0.3,
+    "cooldownSec": 0.65
+  },
+  "focus": {
+    "max": 100,
+    "regenPerSec": 10,
+    "regenDelaySec": 1.2
+  },
+  "combo": {
+    "inputBufferSec": 0.18,
+    "maxQueuedInputs": 1,
+    "swordHitCount": 5
+  },
+  "visualFeedback": {
+    "localHitstopMillisRange": [
+      40,
+      70
+    ],
+    "reducedFlashAndShakeOption": true
+  },
+  "rules": [
+    "no physical parry for Grimoire",
+    "Preserve the already shortened dash. No separate dodge or automatic i-frames. Check actual movement against walls and terrain.",
+    "server validates action/damage",
+    "no global slow motion",
+    "no mandatory rune",
+    "tune character and enemy HP/scalar in actual combat lab"
+  ],
+  "dash": {
+    "source": "Animation-Pipeline-Test-V1/Lab.rbxlx",
+    "speedStudsPerSec": 46,
+    "durationSec": 0.5,
+    "backBurstSec": [
+      0.37,
+      0.15
+    ],
+    "inputGateSec": 0.2,
+    "steerable": true,
+    "automaticInvulnerability": false
+  },
+  "silverfang": {
+    "id": "WP-SW",
+    "presence": "V1",
+    "basic": "V4",
+    "skills": [
+      {
+        "action": "Skill1",
+        "name": "Vacuum Severance",
+        "version": "V2",
+        "durationSec": 2.05,
+        "cooldownSec": 8,
+        "contactFrames60": [
+          18,
+          48,
+          98
+        ],
+        "hits": 3
+      },
+      {
+        "action": "Skill2",
+        "name": "Tempest Rush",
+        "version": "V1",
+        "durationSec": 2.1,
+        "maxAdvanceStuds": 11,
+        "sweepRadiusStuds": 9,
+        "hits": 2
+      }
+    ],
+    "playSoloDummyDamageApprox": {
+      "fullM1": 48,
+      "skill1": 38.4,
+      "skill2": 44
+    },
+    "ultimate": {
+      "name": "Fallen Sovereign — The Sword Execution",
+      "status": "pending-review",
+      "targetDurationSec": 5.2,
+      "maxTargetsPlanned": 5
+    }
+  }
 }

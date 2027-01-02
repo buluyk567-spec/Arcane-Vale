@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 1,
-  "status": "draft PC keyboard/mouse defaults; design only, not runtime or playtested",
+  "schemaVersion": 2,
+  "status": "Silverfang R6 local prototype plus planned PC bindings. Only use supported slots.",
   "sourceDoc": "docs/combat/CONTROL_MAP.md",
   "bindings": [
     {
@@ -17,7 +17,8 @@
         "combat"
       ],
       "phase": "P0",
-      "note": "W forward, A left, S backward, D right; hold for continuous camera-relative movement; default Walk."
+      "note": "W forward, A left, S backward, D right; hold for continuous camera-relative movement; default Walk.",
+      "status": "prototype"
     },
     {
       "id": "CameraLook",
@@ -31,7 +32,8 @@
         "flight"
       ],
       "phase": "P0",
-      "note": "Third-person camera; custom combat orientation."
+      "note": "Third-person camera; custom combat orientation.",
+      "status": "prototype"
     },
     {
       "id": "Sprint",
@@ -40,10 +42,12 @@
       ],
       "trigger": "hold",
       "contexts": [
-        "exploration"
+        "exploration",
+        "combat"
       ],
       "phase": "P0",
-      "note": "Hold LeftControl while moving outside combat and legal; release returns to Walk. No normal run mode."
+      "note": "Hold LeftControl with movement. Check controller gates before imposing stamina or combat limits.",
+      "status": "prototype"
     },
     {
       "id": "Jump",
@@ -55,7 +59,8 @@
         "exploration",
         "combat"
       ],
-      "phase": "P0"
+      "phase": "P0",
+      "status": "prototype"
     },
     {
       "id": "Dash",
@@ -68,7 +73,8 @@
         "combat"
       ],
       "phase": "P0",
-      "note": "Direction from movement input, forward if neutral; quick mobility, no automatic i-frames."
+      "note": "Direction from movement input, forward if neutral; quick mobility, no automatic i-frames.",
+      "status": "prototype"
     },
     {
       "id": "CombatCameraToggle",
@@ -77,10 +83,12 @@
       ],
       "trigger": "toggle",
       "contexts": [
-        "exploration"
+        "exploration",
+        "combat"
       ],
       "phase": "P0",
-      "note": "Custom shift-lock-like view only in exploration; combat view activates automatically."
+      "note": "V toggles SmoothShiftLock. Restore prior gameplay view after a shot.",
+      "status": "prototype"
     },
     {
       "id": "LockOn",
@@ -93,7 +101,22 @@
         "combat"
       ],
       "phase": "P0",
-      "note": "Only when a valid target exists; optional."
+      "note": "Only when a valid target exists; optional.",
+      "status": "planned"
+    },
+    {
+      "id": "EquipToggle",
+      "keys": [
+        "X"
+      ],
+      "trigger": "press",
+      "contexts": [
+        "exploration",
+        "combat"
+      ],
+      "phase": "P0",
+      "note": "Draw or stow Silverfang. No attack on X.",
+      "status": "prototype"
     },
     {
       "id": "LightAttack",
@@ -106,7 +129,8 @@
         "combat"
       ],
       "phase": "P0",
-      "note": "Chain input, legal weapon readiness and combat gates."
+      "note": "Chain input, legal weapon readiness and combat gates.",
+      "status": "prototype"
     },
     {
       "id": "HeavyAttack",
@@ -119,7 +143,8 @@
         "combat"
       ],
       "phase": "P0",
-      "note": "Heavy / charge only if the weapon supports it."
+      "note": "Heavy / charge only if the weapon supports it.",
+      "status": "planned"
     },
     {
       "id": "Defense",
@@ -132,7 +157,8 @@
         "combat"
       ],
       "phase": "P0",
-      "note": "Press for a weapon's timed parry/deflect if supported; hold for guard if supported. No physical parry on Grimoire."
+      "note": "Press for a weapon's timed parry/deflect if supported; hold for guard if supported. No physical parry on Grimoire.",
+      "status": "planned"
     },
     {
       "id": "Skill1",
@@ -144,7 +170,8 @@
         "exploration",
         "combat"
       ],
-      "phase": "P0"
+      "phase": "P0",
+      "status": "prototype"
     },
     {
       "id": "Skill2",
@@ -156,7 +183,8 @@
         "exploration",
         "combat"
       ],
-      "phase": "P0"
+      "phase": "P0",
+      "status": "prototype"
     },
     {
       "id": "Skill3",
@@ -168,7 +196,9 @@
         "exploration",
         "combat"
       ],
-      "phase": "P0"
+      "phase": "P0",
+      "status": "planned",
+      "note": "No slot 3 on Silverfang. Reserved for compatible profiles."
     },
     {
       "id": "Ultimate",
@@ -180,7 +210,8 @@
         "exploration",
         "combat"
       ],
-      "phase": "P0"
+      "phase": "P0",
+      "status": "planned"
     },
     {
       "id": "Interact",
@@ -192,7 +223,8 @@
         "exploration"
       ],
       "phase": "P1",
-      "note": "NPC, loot, door, terminal, transport; only current valid prompt."
+      "note": "NPC, loot, door, terminal, transport; only current valid prompt.",
+      "status": "planned"
     },
     {
       "id": "Inventory",
@@ -205,7 +237,8 @@
         "combat"
       ],
       "phase": "P0.5",
-      "note": "Only open when context allows; does not pause the server."
+      "note": "Only open when context allows; does not pause the server.",
+      "status": "planned"
     },
     {
       "id": "Journal",
@@ -217,7 +250,8 @@
         "exploration",
         "combat"
       ],
-      "phase": "P1"
+      "phase": "P1",
+      "status": "planned"
     },
     {
       "id": "Map",
@@ -230,7 +264,8 @@
         "combat"
       ],
       "phase": "P1",
-      "note": "Open discovered map section of journal."
+      "note": "Open discovered map section of journal.",
+      "status": "planned"
     },
     {
       "id": "Reload",
@@ -243,7 +278,8 @@
         "combat"
       ],
       "phase": "later",
-      "note": "Revolver only if approved; do not override Ultimate R."
+      "note": "Revolver only if approved; do not override Ultimate R.",
+      "status": "planned"
     },
     {
       "id": "WingToggle",
@@ -256,7 +292,8 @@
         "flight"
       ],
       "phase": "later",
-      "note": "After M04 and only permitted flight context."
+      "note": "After M04 and only permitted flight context.",
+      "status": "planned"
     },
     {
       "id": "FlightMove",
@@ -270,7 +307,8 @@
       "contexts": [
         "flight"
       ],
-      "phase": "later"
+      "phase": "later",
+      "status": "planned"
     },
     {
       "id": "FlightAscend",
@@ -281,7 +319,8 @@
       "contexts": [
         "flight"
       ],
-      "phase": "later"
+      "phase": "later",
+      "status": "planned"
     },
     {
       "id": "FlightDescend",
@@ -292,7 +331,8 @@
       "contexts": [
         "flight"
       ],
-      "phase": "later"
+      "phase": "later",
+      "status": "planned"
     },
     {
       "id": "FlightBoost",
@@ -303,7 +343,8 @@
       "contexts": [
         "flight"
       ],
-      "phase": "later"
+      "phase": "later",
+      "status": "planned"
     }
   ],
   "contextRules": [
@@ -311,7 +352,7 @@
     "Only active context may dispatch actions; cinematic/dialogue/menu/text input suppress gameplay actions, death/respawn clears held and buffered inputs.",
     "Flight context replaces ground bindings; no attacks, ground dash, or skills while flying.",
     "Honor rebind conflicts within overlapping contexts; render actual resolved bindings in HUD.",
-    "P0 is Sword and Grimoire only. Future bindings are reserved design defaults, not authorization to implement.",
+    "Active lab weapon WP-SW. Grimoire stays in the design catalog. Only bind supported actions.",
     "Ground locomotion uses Walk by default and Sprint only with valid hold; no normal run mode or Alt walk modifier.",
     "No standalone dodge, roll action, or perfect-dodge mechanic; C is unassigned. Dash avoids attacks by repositioning, not by granting automatic invulnerability."
   ],
